@@ -69,17 +69,17 @@ def arrow(ax, a, b, col=INK2):
 
 def fig1():
     fig, ax = plt.subplots(figsize=(6.5, 3.5))
-    ax.set_xlim(-0.005, 1.005)
+    ax.set_xlim(-0.035, 1.035)
     ax.set_ylim(0, 1)
     ax.axis("off")
     w, h = 0.19, 0.13
     xs = [0.0, 0.27, 0.54, 0.81]
-    ax.text(0.0, 0.99, "A  How every 30-s window is tested", fontsize=8.5, fontweight="bold", color=INK, va="top")
+    ax.text(0.0, 0.99, "A  Window-level evaluation", fontsize=8.5, fontweight="bold", color=INK, va="top")
     box(ax, xs[0], 0.74, w, h, "NWS warnings\nchange over time")
     box(ax, xs[1], 0.74, w, h, "Prompt at time t:\nnone, current, or\npast-60-min list")
     box(ax, xs[0], 0.52, w, h, "Broadcast audio\n(30-s window at t)")
     box(ax, xs[1], 0.52, w, h, "Whisper\n(large-v3 or turbo)", fc="#e9f2fc", ec=BLUE)
-    box(ax, xs[2], 0.52, w, h, "Extract place\nnames (Census\n2020 + NWS)")
+    box(ax, xs[2], 0.52, w, h, "Extract location\nmentions")
     box(ax, xs[3], 0.52, w, h, "Score against the\nhuman reference")
     arrow(ax, (xs[0] + w, 0.805), (xs[1], 0.805))
     arrow(ax, (xs[1] + w / 2, 0.74), (xs[1] + w / 2, 0.65))
@@ -88,14 +88,14 @@ def fig1():
     ax.text(xs[3] + w / 2, 0.49, "recall; unmatched\nmentions per hour", ha="center", va="top", fontsize=6.6,
             color=INK2)
     ax.plot([0, 1], [0.41, 0.41], color=GRID, lw=1)
-    ax.text(0.0, 0.385, "B  G2: a fixed selection rule (no training, no learned parameters)", fontsize=8.5,
+    ax.text(0.0, 0.385, "B  G2: training-free transcript selection", fontsize=8.5,
             fontweight="bold", color=INK, va="top")
     box(ax, 0.0, 0.11, 0.15, 0.13, "Same 30-s\naudio window")
-    box(ax, 0.20, 0.20, 0.29, 0.12, "Whisper + fallback,\nprompt: current warnings → P", fc="#e9f2fc", ec=BLUE)
-    box(ax, 0.20, 0.03, 0.29, 0.12, "Whisper + fallback,\nno prompt → U", fc="#e9f2fc", ec=BLUE)
+    box(ax, 0.20, 0.20, 0.29, 0.12, "Whisper + fallback\nCurrent warnings → P", fc="#e9f2fc", ec=BLUE)
+    box(ax, 0.20, 0.03, 0.29, 0.12, "Whisper + fallback\nNo prompt → U", fc="#e9f2fc", ec=BLUE)
     box(ax, 0.55, 0.085, 0.27, 0.18, "Keep the transcript with\nmore timestamped words:\nU if words(U) > words(P),\n"
         "otherwise P (ties → P)", fc="#e6f8f3", ec=AQUA, fs=6.7)
-    box(ax, 0.87, 0.115, 0.13, 0.12, "One transcript\nper window", fs=6.7)
+    box(ax, 0.87, 0.115, 0.13, 0.12, "Selected\ntranscript", fs=6.7)
     arrow(ax, (0.15, 0.20), (0.20, 0.26))
     arrow(ax, (0.15, 0.15), (0.20, 0.09))
     arrow(ax, (0.49, 0.26), (0.55, 0.205))
@@ -125,7 +125,7 @@ def fig2(reg):
                (V3_CORR, con(reg, "e10", "E10b [primary] mitigation, corrected decoder: gate_g2_fb_ab - ab_none_fb (R)")),
                (TU_CORR, con(reg, "final", "E15 [primary] turbo G2 mitigation, corrected: gate_g2_fb_turbo_ab - "
                                            "turbo_ab_none_fb (R)"))]),
-             ("G2 − longest of 2 unprompted\n(same candidates) [R · exploratory]",
+             ("G2 − longest of 2 unprompted\n(same candidate count) [R · exploratory]",
               [(V3_ORIG, con(reg, "ovn", "E8 [primary] candidate-matched: gate_g2_fb - e8_L2 (R)")),
                (V3_CORR, con(reg, "e10", "E10d [key] candidate-matched, corrected: gate_g2_fb_ab - ab_e8_L2 (R)")),
                (TU_CORR, con(reg, "final", "E15 turbo candidate-matched: gate_g2_fb_turbo_ab - turbo_ab_e8_L2 (R)"))]),
@@ -135,8 +135,8 @@ def fig2(reg):
                (TU_CORR, con(reg, "final", "E15 turbo pass-matched: gate_g2_fb_turbo_ab - turbo_ab_e8_L4 (R)"))])]
     fig, (a1, a2) = plt.subplots(2, 1, figsize=(6.5, 5.3), gridspec_kw={"height_ratios": [4, 3], "hspace": 0.42})
     seen = set()
-    for ax, rows, title in ((a1, harms, "A  Context that lowered location recall"),
-                            (a2, gains, "B  G2 against unprompted baselines")):
+    for ax, rows, title in ((a1, harms, "A  Effect of contextual prompting"),
+                            (a2, gains, "B  G2 versus unprompted baselines")):
         for i, (lab, ms) in enumerate(rows):
             for j, (ser, m) in enumerate(ms):
                 off = {V3_ORIG: -0.25, V3_CORR: 0.0, TU_CORR: 0.25}[ser] if len(ms) > 1 else 0.0
@@ -175,7 +175,7 @@ def fig3(reg):
     a1.set_xlim(0, 1)
     a1.set_ylim(0, 1)
     a1.axis("off")
-    a1.set_title("A  How one decoding step can end with no allowed token (masked tokens hatched)", loc="left",
+    a1.set_title("A  All-masked decoding failure (hatched = masked)", loc="left",
                  fontsize=8.4, color=INK, fontweight="bold")
     steps = [("1  Two timestamps in a row:\n    timestamps are masked, so the\n    next token must be text", False, True),
              ("2  Defect B (0.4.3): 'timestamp or\n    text?' is decided on unmasked\n    logits; if timestamps win, "
@@ -193,7 +193,7 @@ def fig3(reg):
             "applied.", fontsize=6.6, color=INK2, va="bottom")
     pols = [("No context", "none"), ("Current warnings", "active_only"), ("Past-60-min list", "accumulate_60m")]
     series = [("FP16, original rules", BLUE, "", d_o, "nonfinite_logprob_windows", None),
-              ("FP32, original rules", BLUE, "fp32_", d_o, "nonfinite_logprob_windows", "////"),
+              ("FP32 cast, original rules", BLUE, "fp32_", d_o, "nonfinite_logprob_windows", "////"),
               ("Fix B only (FP16)", ORANGE, "b_", d_e, "nonfinite_any_constituent", None),
               ("Fix A + B, corrected (FP16)", AQUA, "ab_", d_e, "nonfinite_any_constituent", None)]
     w = 0.19
@@ -258,7 +258,7 @@ def fig4(reg):
     a2.axvline(30, color=INK2, lw=1, ls="--", zorder=1)
     a2.text(31, -0.62, "30 s = audio length (reference only)", fontsize=6.6, color=INK2, va="center")
     a2.set_xlim(0, 75)
-    a2.set_xlabel("Seconds per 30-s window (20 timed windows):\nmedian (marker), to p90 (bar end); max ( | )",
+    a2.set_xlabel("Seconds per 30-s window (40 trials):\nmedian (marker), to p90 (bar end); max ( | )",
                   fontsize=7.4)
     a2.set_title("B  Processing time, MacBook Air M3", loc="left", fontsize=8.4, color=INK, fontweight="bold")
     save(fig, "Fig4_deployment")

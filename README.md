@@ -6,7 +6,7 @@ Prince Subedi · Fall IMLO 2026
 
 This study tests time-varying National Weather Service warning context in Whisper transcription of tornado broadcasts. It investigates contextual interference and numerical decoder failures, then evaluates G2, a training-free selection rule for prompted and unprompted transcripts.
 
-![Research framework and G2](figures/reference/Fig1_framework_and_G2.png)
+![Research framework and G2](figures/publication/Fig1_framework_and_G2.png)
 
 ## Main findings
 
@@ -22,7 +22,7 @@ The original history-aware comparison was inconclusive. G2 is exploratory and ev
 
 ## Reproduce the report figures
 
-From the repository root:
+Use the [figure reproduction notebook](notebooks/Reproduce_Report_Figures.ipynb) in Jupyter or Colab (CPU), or run the following from the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -31,7 +31,7 @@ python analysis/check_report_numbers.py
 python analysis/generate_report_figures.py
 ```
 
-The figures and tables are generated in `figures/generated/` from the saved registry, without model inference. The original figure versions are preserved in `figures/reference/`. The publication plotting copy improves labels; it does not change estimates or confidence intervals. The numeric checker matches intervals against the registry or experiment log; it is not a full statistical reanalysis.
+The figures and tables are generated in `figures/generated/` from the saved registry, without model inference. The reviewed publication figures and tables are in `figures/publication/`; the original figure versions are preserved in `figures/reference/`. The publication plotting copy improves labels; it does not change estimates or confidence intervals. The numeric checker matches intervals against the registry or experiment log; it is not a full statistical reanalysis.
 
 ## Repository guide
 
@@ -40,7 +40,8 @@ The figures and tables are generated in `figures/generated/` from the saved regi
 | [analysis](analysis/) | Figure generation and numerical cross-checks |
 | [experiments](experiments/) | Descriptive experiment entry points, code links and protocols |
 | [results](results/) | Named analysis datasets, per-window scores, diagnostics and evidence registry |
-| [figures](figures/) | Original report figures and generated outputs |
+| [figures](figures/) | Publication figures and tables, plus original reference figures |
+| [notebooks](notebooks/) | Reproduce report figures and tables in Colab or Jupyter |
 | [data](data/) | Archived weather warnings and data-access instructions |
 | [docs](docs/) | Scientific methods, evidence matrix and study history |
 | [reproducibility](reproducibility/) | Original implementation, tests, dependency locks and checksum verification |
