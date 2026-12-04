@@ -1,0 +1,1117 @@
+
+543 
+WWUS54 KMEG 031039
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+439 AM CST Tue Mar 3 2020
+
+MSC003-139-031048-
+/O.EXP.KMEG.SV.W.0055.000000T0000Z-200303T1045Z/
+Tippah MS-Alcorn MS-
+439 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR CENTRAL TIPPAH AND WESTERN
+ALCORN COUNTIES WILL EXPIRE AT 445 AM CST...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Severe Thunderstorm Watch remains in effect until 500 AM CST for
+northeastern Mississippi.
+
+LAT...LON 3476 8855 3475 8856 3475 8905 3487 8900
+      3499 8893 3499 8851
+TIME...MOT...LOC 1038Z 272DEG 45KT 3484 8848 
+
+$$
+
+
+
+414 
+WWUS54 KMEG 031014
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+414 AM CST Tue Mar 3 2020
+
+MSC009-031023-
+/O.CAN.KMEG.SV.W.0055.000000T0000Z-200303T1045Z/
+Benton MS-
+414 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHERN BENTON COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Severe Thunderstorm Watch remains in effect until 500 AM CST for
+northeastern Mississippi.
+
+LAT...LON 3476 8855 3475 8856 3475 8905 3487 8900
+      3499 8893 3499 8851
+TIME...MOT...LOC 1013Z 272DEG 45KT 3485 8886 
+
+$$
+
+MSC003-139-031045-
+/O.CON.KMEG.SV.W.0055.000000T0000Z-200303T1045Z/
+Tippah MS-Alcorn MS-
+414 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 445 AM CST
+FOR CENTRAL TIPPAH AND WESTERN ALCORN COUNTIES...
+
+At 413 AM CST, a severe thunderstorm was located 9 miles northeast of
+Ripley, moving east at 50 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Corinth, Ripley, Hinkle, Theo, Walnut, Falkner, Kossuth, Chalybeate,
+Murry, Allentown, Hightown, Collinstown, Wenasoga, Biggersville,
+Crumtown, Brownfield, Gift, Lone Pine, Peoples and Tiplersville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3476 8855 3475 8856 3475 8905 3487 8900
+      3499 8893 3499 8851
+TIME...MOT...LOC 1013Z 272DEG 45KT 3485 8886 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+726 
+WWUS54 KMEG 030943
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+343 AM CST Tue Mar 3 2020
+
+MSC009-093-TNC047-069-031000-
+/O.CON.KMEG.SV.W.0054.000000T0000Z-200303T1000Z/
+Marshall MS-Benton MS-Fayette TN-Hardeman TN-
+343 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 400 AM CST
+FOR NORTHEASTERN MARSHALL...NORTHERN BENTON...SOUTHEASTERN FAYETTE
+AND SOUTHWESTERN HARDEMAN COUNTIES...
+
+At 343 AM CST, a severe thunderstorm was located near Michigan City,
+or 15 miles northeast of Holly Springs, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Holly Springs, Lamar, Snow Lake Shores, Canaan, Michigan City,
+Ashland, Saulsbury, Atway, Hudsonville, New Canaan, Early Grove and
+Ghost River State Natural Area.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3479 8944 3484 8945 3491 8944 3496 8943
+      3502 8938 3505 8909 3480 8909
+TIME...MOT...LOC 0943Z 265DEG 46KT 3493 8925 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+217 
+WWUS54 KMEG 030929
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+329 AM CST Tue Mar 3 2020
+
+MSC033-030939-
+/O.CAN.KMEG.SV.W.0054.000000T0000Z-200303T1000Z/
+DeSoto MS-
+329 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN DESOTO COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Severe Thunderstorm Watch remains in effect until 500 AM CST for
+northeastern and northwestern Mississippi...and western Tennessee.
+
+LAT...LON 3480 8909 3479 8972 3484 8972 3492 8967
+      3496 8955 3501 8953 3505 8909
+TIME...MOT...LOC 0929Z 265DEG 46KT 3491 8947 
+
+$$
+
+MSC009-093-TNC047-069-031000-
+/O.CON.KMEG.SV.W.0054.000000T0000Z-200303T1000Z/
+Marshall MS-Benton MS-Fayette TN-Hardeman TN-
+329 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 400 AM CST
+FOR NORTHERN MARSHALL...NORTHERN BENTON...SOUTHEASTERN FAYETTE AND
+SOUTHWESTERN HARDEMAN COUNTIES...
+
+At 329 AM CST, a severe thunderstorm was located over Slayden, or 9
+miles north of Holly Springs, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Holly Springs, Lamar, Byhalia, Snow Lake Shores, Canaan, Mt Pleasant,
+Michigan City, Red Banks, Slayden, Ashland, Saulsbury, Coal Oil
+Corner, Victoria, Hudsonville, New Canaan, Early Grove, Taska, Atway,
+Mack and Mahon.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3480 8909 3479 8972 3484 8972 3492 8967
+      3496 8955 3501 8953 3505 8909
+TIME...MOT...LOC 0929Z 265DEG 46KT 3491 8947 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+730 
+WWUS54 KMEG 030922
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+322 AM CST Tue Mar 3 2020
+
+TNC017-033-077-113-030932-
+/O.CAN.KMEG.SV.W.0053.000000T0000Z-200303T0945Z/
+Crockett TN-Henderson TN-Carroll TN-Madison TN-
+322 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN CROCKETT...
+NORTHWESTERN HENDERSON...SOUTHWESTERN CARROLL AND MADISON COUNTIES IS
+CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.
+
+A Severe Thunderstorm Watch remains in effect until 500 AM CST for
+western Tennessee.
+
+LAT...LON 3556 8832 3554 8854 3558 8856 3559 8860
+      3558 8862 3553 8864 3549 8908 3562 8907
+      3579 8901 3580 8892 3579 8871 3582 8870
+      3586 8835
+TIME...MOT...LOC 0920Z 261DEG 44KT 3568 8852 
+
+$$
+
+
+
+109 
+WWUS54 KMEG 030809
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+209 AM CST Tue Mar 3 2020
+
+ARC035-093-TNC157-167-030819-
+/O.CAN.KMEG.SV.W.0052.000000T0000Z-200303T0830Z/
+Mississippi AR-Crittenden AR-Tipton TN-Shelby TN-
+209 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN MISSISSIPPI...
+NORTHEASTERN CRITTENDEN...SOUTHWESTERN TIPTON AND NORTH CENTRAL
+SHELBY COUNTIES IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.
+
+A Severe Thunderstorm Watch remains in effect until 500 AM CST for
+eastern Arkansas...and western Tennessee.
+
+LAT...LON 3558 8996 3540 8982 3532 9028 3542 9031
+TIME...MOT...LOC 0808Z 252DEG 37KT 3544 8999 
+
+$$
+
+
+
+302 
+WWUS54 KMEG 030808
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+208 AM CST Tue Mar 3 2020
+
+TNC005-039-077-030818-
+/O.CAN.KMEG.SV.W.0051.000000T0000Z-200303T0830Z/
+Henderson TN-Benton TN-Decatur TN-
+208 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN HENDERSON...
+SOUTHEASTERN BENTON AND NORTHERN DECATUR COUNTIES IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Severe Thunderstorm Watch remains in effect until 500 AM CST for
+western Tennessee.
+
+LAT...LON 3587 8794 3583 8797 3578 8798 3572 8803
+      3570 8803 3568 8802 3566 8802 3563 8823
+      3576 8833 3582 8825 3582 8818 3585 8818
+      3594 8793 3591 8793
+TIME...MOT...LOC 0806Z 253DEG 38KT 3581 8795 
+
+$$
+
+
+
+504 
+WWUS54 KMEG 030747
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+147 AM CST Tue Mar 3 2020
+
+TNC005-039-077-030830-
+/O.CON.KMEG.SV.W.0051.000000T0000Z-200303T0830Z/
+Henderson TN-Benton TN-Decatur TN-
+147 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 230 AM CST
+FOR NORTHEASTERN HENDERSON...SOUTHEASTERN BENTON AND NORTHERN DECATUR
+COUNTIES...
+
+At 147 AM CST, a severe thunderstorm was located over Natchez Trace
+State Forest, moving east at 45 mph.
+
+HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Natchez Trace State Park, Natchez Trace State Forest, Parsons,
+Darden, Sugar Tree, Busseltown, Jeannette, Hickory Forks, Cozette,
+I-40 Near The Tennessee River and Bible Hill.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+storm shelter or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3587 8794 3583 8797 3578 8798 3572 8803
+      3570 8803 3568 8802 3566 8802 3563 8823
+      3576 8833 3582 8825 3582 8818 3585 8818
+      3594 8793 3591 8793
+TIME...MOT...LOC 0747Z 253DEG 38KT 3574 8822 
+
+TORNADO...POSSIBLE
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+
+
+053 
+WWUS54 KMEG 030645
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1245 AM CST Tue Mar 3 2020
+
+ARC021-031-055-MOC069-030654-
+/O.CAN.KMEG.SV.W.0050.000000T0000Z-200303T0715Z/
+Greene AR-Craighead AR-Clay AR-Dunklin MO-
+1245 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN GREENE...
+NORTHEASTERN CRAIGHEAD...SOUTHEASTERN CLAY AND SOUTHERN DUNKLIN
+COUNTIES IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.  However small hail is
+still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 100 AM CST for eastern
+Arkansas...and southeastern Missouri.
+
+LAT...LON 3621 8996 3612 8996 3583 9071 3599 9082
+      3638 9007
+TIME...MOT...LOC 0644Z 240DEG 43KT 3607 9044 
+
+$$
+
+
+
+957 
+WWUS54 KMEG 030632
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1232 AM CST Tue Mar 3 2020
+
+ARC031-055-030645-
+/O.CON.KMEG.SV.W.0049.000000T0000Z-200303T0645Z/
+Greene AR-Craighead AR-
+1232 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CST
+FOR SOUTH CENTRAL GREENE AND NORTHEASTERN CRAIGHEAD COUNTIES...
+
+At 1232 AM CST, a severe thunderstorm was located over Brookland,
+moving east at 45 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Trained weather spotters.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+Jonesboro, Paragould, Brookland, Farrville, Lester, Schug, Bethel,
+Herndon and Goobertown.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3587 9040 3583 9071 3594 9078 3603 9045
+TIME...MOT...LOC 0632Z 256DEG 37KT 3588 9061 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+
+
+693 
+WWUS54 KMEG 030618
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1218 AM CST Tue Mar 3 2020
+
+ARC031-055-030645-
+/O.CON.KMEG.SV.W.0049.000000T0000Z-200303T0645Z/
+Greene AR-Craighead AR-
+1218 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CST
+FOR SOUTH CENTRAL GREENE AND CENTRAL CRAIGHEAD COUNTIES...
+
+At 1218 AM CST, a severe thunderstorm was located near Bono, moving
+east at 45 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Trained weather spotters.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+Jonesboro, Paragould, Bono, Brookland, Farrville, Dorothy, Lester,
+Herman, Schug, Bethel, Herndon and Goobertown.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3588 9087 3592 9087 3603 9045 3586 9040
+      3578 9084
+TIME...MOT...LOC 0618Z 256DEG 37KT 3584 9079 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+
+
+070 
+WWUS54 KMEG 030527
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1127 PM CST Mon Mar 2 2020
+
+TNC005-030537-
+/O.CAN.KMEG.TO.W.0009.000000T0000Z-200303T0545Z/
+Benton TN-
+1127 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR EAST CENTRAL BENTON COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3606 8799
+      3605 8804 3618 8811 3623 8795 3619 8794
+      3616 8792
+TIME...MOT...LOC 0524Z 267DEG 40KT 3614 8781 
+
+$$
+
+
+
+756 
+WWUS54 KMEG 030526
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1126 PM CST Mon Mar 2 2020
+
+TNC005-030536-
+/O.EXP.KMEG.SV.W.0048.000000T0000Z-200303T0530Z/
+Benton TN-
+1126 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EAST CENTRAL BENTON COUNTY
+WILL EXPIRE AT 1130 PM CST...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning will be allowed to expire.
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3607 8805
+      3618 8811 3622 8795 3621 8794 3618 8793
+      3617 8792
+TIME...MOT...LOC 0526Z 256DEG 33KT 3621 8795 
+
+$$
+
+
+
+202 
+WWUS54 KMEG 030515
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1115 PM CST Mon Mar 2 2020
+
+TNC017-079-030525-
+/O.CAN.KMEG.SV.W.0048.000000T0000Z-200303T0530Z/
+Carroll TN-Henry TN-
+1115 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN CARROLL AND
+SOUTHEASTERN HENRY COUNTIES IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3607 8805
+      3618 8811 3622 8795 3621 8794 3618 8793
+      3617 8792
+TIME...MOT...LOC 0515Z 256DEG 33KT 3619 8806 
+
+$$
+
+TNC005-030530-
+/O.CON.KMEG.SV.W.0048.000000T0000Z-200303T0530Z/
+Benton TN-
+1115 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1130 PM CST
+FOR EAST CENTRAL BENTON COUNTY...
+
+At 1115 PM CST, a severe thunderstorm was located near Springville,
+or 9 miles north of Camden, moving east at 40 mph.
+
+HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Camden and Nathan Bedford Forrest State Park. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3607 8805
+      3618 8811 3622 8795 3621 8794 3618 8793
+      3617 8792
+TIME...MOT...LOC 0515Z 256DEG 33KT 3619 8806 
+
+TORNADO...POSSIBLE
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+
+
+602 
+WWUS54 KMEG 030514
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1114 PM CST Mon Mar 2 2020
+
+TNC079-030524-
+/O.CAN.KMEG.TO.W.0009.000000T0000Z-200303T0545Z/
+Henry TN-
+1114 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR SOUTH CENTRAL HENRY COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3606 8799
+      3605 8804 3618 8811 3623 8795 3619 8794
+      3616 8792
+TIME...MOT...LOC 0514Z 267DEG 40KT 3613 8799 
+
+$$
+
+TNC005-030545-
+/O.CON.KMEG.TO.W.0009.000000T0000Z-200303T0545Z/
+Benton TN-
+1114 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1145 PM CST FOR EAST
+CENTRAL BENTON COUNTY...
+    
+At 1114 PM CST, doppler radar indicated a severe thunderstorm
+producing a tornado was located 7 miles northeast of Camden, moving
+east at 45 mph.
+
+HAZARD...Tornado and ping pong ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Camden and Nathan Bedford Forrest State Park. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3606 8799
+      3605 8804 3618 8811 3623 8795 3619 8794
+      3616 8792
+TIME...MOT...LOC 0514Z 267DEG 40KT 3613 8799 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+
+
+629 
+WWUS54 KMEG 030456
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1056 PM CST Mon Mar 2 2020
+
+TNC005-017-079-030530-
+/O.CON.KMEG.SV.W.0048.000000T0000Z-200303T0530Z/
+Benton TN-Carroll TN-Henry TN-
+1056 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1130 PM CST
+FOR NORTHERN BENTON...NORTHEASTERN CARROLL AND SOUTHEASTERN HENRY
+COUNTIES...
+
+At 1056 PM CST, a severe thunderstorm was located over Vale, or 10
+miles south of Paris, moving east at 40 mph.
+
+HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Camden, Bruceton, Vale, Springville, Hollow Rock, Big Sandy,
+Mansfield, Haigler Ridge, Manleyville, Mixie, Spring Creek, Crews
+Store, Ephesus and Nathan Bedford Forrest State Park.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3603 8834
+      3618 8836 3633 8797 3627 8794 3622 8795
+      3621 8794 3618 8793 3617 8792
+TIME...MOT...LOC 0456Z 256DEG 33KT 3615 8828 
+
+TORNADO...POSSIBLE
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+
+
+247 
+WWUS54 KMEG 030441
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1041 PM CST Mon Mar 2 2020
+
+TNC017-079-183-030451-
+/O.EXP.KMEG.SV.W.0047.000000T0000Z-200303T0445Z/
+Weakley TN-Carroll TN-Henry TN-
+1041 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN WEAKLEY...
+NORTHWESTERN CARROLL AND SOUTHWESTERN HENRY COUNTIES WILL EXPIRE AT
+1045 PM CST...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Tennessee.
+
+LAT...LON 3602 8869 3606 8869 3607 8871 3613 8874
+      3624 8833 3611 8828
+TIME...MOT...LOC 0441Z 250DEG 37KT 3619 8854 
+
+$$
+
+
+
+021 
+WWUS54 KMEG 030427
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1027 PM CST Mon Mar 2 2020
+
+TNC053-030437-
+/O.CAN.KMEG.SV.W.0047.000000T0000Z-200303T0445Z/
+Gibson TN-
+1027 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN GIBSON COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Tennessee.
+
+LAT...LON 3602 8869 3606 8869 3607 8871 3613 8874
+      3624 8833 3611 8828
+TIME...MOT...LOC 0427Z 250DEG 37KT 3615 8868 
+
+$$
+
+TNC017-079-183-030445-
+/O.CON.KMEG.SV.W.0047.000000T0000Z-200303T0445Z/
+Weakley TN-Carroll TN-Henry TN-
+1027 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1045 PM CST
+FOR SOUTHEASTERN WEAKLEY...NORTHWESTERN CARROLL AND SOUTHWESTERN
+HENRY COUNTIES...
+
+At 1027 PM CST, a severe thunderstorm was located near Gleason, or 9
+miles west of McKenzie, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+McKenzie, Henry, Jarrell, Hinkledale, Crowley Store, Staffords Store,
+Mixie, Crews Store, Ephesus, Hico, Wingo and Pillowville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3602 8869 3606 8869 3607 8871 3613 8874
+      3624 8833 3611 8828
+TIME...MOT...LOC 0427Z 250DEG 37KT 3615 8868 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+448 
+WWUS54 KMEG 030418
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1018 PM CST Mon Mar 2 2020
+
+MOC069-030428-
+/O.CAN.KMEG.TO.W.0008.000000T0000Z-200303T0445Z/
+Dunklin MO-
+1018 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN DUNKLIN COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3663 8996 3655 8995 3655 9014 3663 9015
+TIME...MOT...LOC 0416Z 268DEG 44KT 3660 8978 
+
+$$
+
+
+
+384 
+WWUS54 KMEG 030417
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1017 PM CST Mon Mar 2 2020
+
+MOC069-030427-
+/O.CAN.KMEG.SV.W.0046.000000T0000Z-200303T0430Z/
+Dunklin MO-
+1017 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN DUNKLIN COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3655 8995 3655 9014 3662 9015 3663 9015
+      3663 8996
+TIME...MOT...LOC 0416Z 266DEG 30KT 3665 8986 
+
+$$
+
+
+
+209 
+WWUS54 KMEG 030416
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1016 PM CST Mon Mar 2 2020
+
+TNC017-053-079-183-030445-
+/O.CON.KMEG.SV.W.0047.000000T0000Z-200303T0445Z/
+Weakley TN-Gibson TN-Carroll TN-Henry TN-
+1016 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1045 PM CST
+FOR SOUTHERN WEAKLEY...NORTHEASTERN GIBSON...NORTHWESTERN CARROLL AND
+SOUTHWESTERN HENRY COUNTIES...
+
+At 1016 PM CST, a severe thunderstorm was located over Bradford, or
+12 miles northeast of Trenton, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+McKenzie, Greenfield, Gleason, Bradford, Routon, Henry, Jarrell,
+Hico, Skullbone, Hinkledale, Crowley Store, Staffords Store, Mixie,
+Pillowville, Crews Store, Holly Leaf, Ephesus and Wingo.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3599 8883 3616 8888 3631 8836 3611 8828
+TIME...MOT...LOC 0416Z 250DEG 37KT 3611 8881 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+640 
+WWUS54 KMEG 030409
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1009 PM CST Mon Mar 2 2020
+
+MOC069-030430-
+/O.CON.KMEG.SV.W.0046.000000T0000Z-200303T0430Z/
+Dunklin MO-
+1009 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1030 PM CST
+FOR NORTHEASTERN DUNKLIN COUNTY...
+
+At 1009 PM CST, a severe thunderstorm was located over Bernie, moving
+east at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Malden, Brian, Valley Ridge and Townley. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3655 8995 3655 9014 3662 9015 3663 9015
+      3663 8996
+TIME...MOT...LOC 0409Z 266DEG 30KT 3664 8995 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+320 
+WWUS54 KMEG 020126
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+726 PM CST Sun Mar 1 2020
+
+ARC093-MOC069-155-020135-
+/O.CAN.KMEG.SV.W.0045.000000T0000Z-200302T0145Z/
+Mississippi AR-Pemiscot MO-Dunklin MO-
+726 PM CST Sun Mar 1 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHWESTERN MISSISSIPPI...
+SOUTHWESTERN PEMISCOT AND SOUTHEASTERN DUNKLIN COUNTIES IS
+CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled. Additional storms 
+producing small hail will be possible this evening.
+
+LAT...LON 3585 9025 3595 9029 3615 8994 3592 8980
+TIME...MOT...LOC 0123Z 244DEG 31KT 3601 8998 
+
+$$
+
+MJ
+
+
+
+213 
+WWUS54 KMEG 020104
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+704 PM CST Sun Mar 1 2020
+
+ARC031-020114-
+/O.CAN.KMEG.SV.W.0045.000000T0000Z-200302T0145Z/
+Craighead AR-
+704 PM CST Sun Mar 1 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EAST CENTRAL CRAIGHEAD COUNTY
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3585 9025 3595 9029 3615 8994 3592 8980
+TIME...MOT...LOC 0104Z 244DEG 31KT 3593 9019 
+
+$$
+
+ARC093-MOC069-155-020145-
+/O.CON.KMEG.SV.W.0045.000000T0000Z-200302T0145Z/
+Mississippi AR-Pemiscot MO-Dunklin MO-
+704 PM CST Sun Mar 1 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 745 PM CST
+FOR NORTHWESTERN MISSISSIPPI...SOUTHWESTERN PEMISCOT AND SOUTHEASTERN
+DUNKLIN COUNTIES...
+
+At 704 PM CST, a severe thunderstorm was located near Leachville, 
+moving northeast at 35 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+Blytheville, Gosnell, Manila, Leachville, Hornersville, Jolliff
+Store, Calumet, Buckeye, Burton, Woodland Corner, Pawheen, Poplar
+Corner, Garson, Stark City, Yarbro, Rives, Hornersville Junction,
+West Hermondale, New Survey and Gilbert.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3585 9025 3595 9029 3615 8994 3592 8980
+TIME...MOT...LOC 0104Z 244DEG 31KT 3593 9019 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+MJ
+
+

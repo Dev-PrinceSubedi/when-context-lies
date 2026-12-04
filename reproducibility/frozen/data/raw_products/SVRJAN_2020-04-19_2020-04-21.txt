@@ -1,0 +1,1433 @@
+
+135 
+WUUS54 KJAN 200045
+SVRJAN
+MSC035-073-200115-
+/O.NEW.KJAN.SV.W.0175.200420T0045Z-200420T0115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+745 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Forrest County in southeastern Mississippi...
+  Northeastern Lamar County in southeastern Mississippi...
+
+* Until 815 PM CDT.
+
+* At 745 PM CDT, a severe thunderstorm was located over West
+  Hattiesburg, moving east at 55 mph.
+
+  HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...People and animals outdoors will be injured. Expect hail 
+           damage to roofs, siding, windows, and vehicles. Expect 
+           wind damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Oak Grove around 750 PM CDT.
+  Petal and Sunrise around 755 PM CDT.
+  Macedonia around 800 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 900 PM CDT for southeastern
+Mississippi.
+
+LAT...LON 3143 8952 3144 8923 3143 8914 3131 8915
+      3127 8938 3124 8938 3123 8952
+TIME...MOT...LOC 0045Z 259DEG 49KT 3128 8940 
+
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+845 
+WUUS54 KJAN 200040
+SVRJAN
+MSC091-200115-
+/O.NEW.KJAN.SV.W.0174.200420T0040Z-200420T0115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+740 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southern Marion County in south central Mississippi...
+
+* Until 815 PM CDT.
+
+* At 740 PM CDT, a severe thunderstorm was located over Pickwick, or
+  near Sandy Hook, moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Pinebur around 755 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 900 PM CDT for south central
+and southeastern Mississippi.
+
+LAT...LON 3107 8984 3108 8992 3109 8992 3109 8993
+      3111 8993 3111 8994 3113 8994 3113 8996
+      3119 8997 3126 8965 3105 8965 3104 8984
+TIME...MOT...LOC 0040Z 257DEG 35KT 3112 8987 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+718 
+WUUS54 KJAN 192319
+SVRJAN
+MSC037-085-200000-
+/O.NEW.KJAN.SV.W.0173.200419T2319Z-200420T0000Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+619 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southern Lincoln County in south central Mississippi...
+  East central Franklin County in southwestern Mississippi...
+
+* Until 700 PM CDT.
+
+* At 618 PM CDT, a severe thunderstorm was located over Center Point,
+  or 13 miles northwest of Mccomb, moving east at 35 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Bogue Chitto around 640 PM CDT.
+  Enterprise around 645 PM CDT.
+  Ruth around 650 PM CDT.
+  East Lincoln around 655 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Large hail and damaging winds and continuous cloud to ground
+lightning is occurring with this storm. Move indoors immediately.
+Lightning is one of nature's leading killers. Remember, if you can
+hear thunder, you are close enough to be struck by lightning.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for south central
+and southwestern Mississippi.
+
+LAT...LON 3135 9068 3147 9068 3152 9024 3135 9024
+TIME...MOT...LOC 2318Z 255DEG 31KT 3137 9065 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+706 
+WUUS54 KJAN 192244
+SVRJAN
+MSC037-192330-
+/O.NEW.KJAN.SV.W.0172.200419T2244Z-200419T2330Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+544 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southern Franklin County in southwestern Mississippi...
+
+* Until 630 PM CDT.
+
+* At 543 PM CDT, a severe thunderstorm was located near Garden City,
+  or 18 miles northwest of Liberty, moving east at 45 mph.
+
+  HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...People and animals outdoors will be injured. Expect hail 
+           damage to roofs, siding, windows, and vehicles. Expect 
+           wind damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Little Springs around 615 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for south central
+and southwestern Mississippi.
+
+LAT...LON 3137 9111 3144 9093 3147 9063 3135 9063
+      3135 9098 3134 9099 3135 9102 3134 9103
+      3133 9106 3134 9107 3133 9107 3132 9112
+TIME...MOT...LOC 2243Z 248DEG 37KT 3130 9107 
+
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+614 
+WUUS54 KJAN 192227
+SVRJAN
+LAC025-029-041-107-192330-
+/O.NEW.KJAN.SV.W.0171.200419T2227Z-200419T2330Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+527 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Tensas Parish in northeastern Louisiana...
+  Northeastern Concordia Parish in northeastern Louisiana...
+  Catahoula Parish in northeastern Louisiana...
+  Franklin Parish in northeastern Louisiana...
+
+* Until 630 PM CDT.
+
+* At 527 PM CDT, severe thunderstorms were located along a line
+  extending from near Columbia to Rosefield to near Midway, moving
+  east at 60 mph.
+
+  HAZARD...60 mph wind gusts and nickel size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Severe thunderstorms will be near...
+  Sherwood and Rosefield around 530 PM CDT.
+  Enterprise and Liddieville around 535 PM CDT.
+  Manifest and Jigger around 540 PM CDT.
+  Winnsboro and Wisner around 545 PM CDT.
+  Wallace Ridge around 550 PM CDT.
+  Cooter Point around 555 PM CDT.
+  Ferriday, Newlight and Helena around 600 PM CDT.
+  Clayton and Lee Bayou around 605 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Harrisonburg, Gilbert and Sicily Island.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and southwestern and west central Mississippi.
+
+LAT...LON 3193 9201 3193 9190 3203 9190 3207 9193
+      3209 9187 3215 9190 3224 9112 3220 9116
+      3214 9117 3211 9103 3205 9108 3207 9116
+      3201 9108 3197 9118 3186 9127 3181 9126
+      3186 9130 3185 9134 3166 9140 3163 9201
+TIME...MOT...LOC 2227Z 261DEG 53KT 3208 9199 3187 9199 3163 9217 
+
+HAIL...0.88IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+314 
+WUUS54 KJAN 192139
+SVRJAN
+MSC023-061-075-101-192245-
+/O.NEW.KJAN.SV.W.0170.200419T2139Z-200419T2245Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+439 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Jasper County in east central Mississippi...
+  Southeastern Newton County in east central Mississippi...
+  Clarke County in east central Mississippi...
+  Lauderdale County in east central Mississippi...
+
+* Until 545 PM CDT.
+
+* At 439 PM CDT, severe thunderstorms were located along a line
+  extending from near Newton to near Garlandville to 7 miles north of
+  Taylorsville, moving east at 65 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Severe thunderstorms will be near...
+  Rose Hill and Garlandville around 445 PM CDT.
+  Turnerville and Orange around 450 PM CDT.
+  Meehan and Vernon around 455 PM CDT.
+  Meridian, Stonewall, Nellieburg, Savoy and Paulding around 500 PM 
+  CDT.
+  Marion, Heidelberg, Sable, Stafford Springs and Zero around 505 PM 
+  CDT.
+  Barnett, Increase, Goodwater and Middleton around 510 PM CDT.
+  Toomsuba, Alamucha and Snell around 515 PM CDT.
+  Quitman, De Soto and Kewanee around 520 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Pachuta, Chunky, Shubuta and Hickory.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for southeastern
+and east central Mississippi.
+
+LAT...LON 3189 8848 3183 8876 3180 8931 3218 8914
+      3237 8912 3249 8840
+TIME...MOT...LOC 2139Z 264DEG 55KT 3235 8912 3219 8914 3194 8941 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+136 
+WUUS54 KJAN 192100
+SVRJAN
+MSC061-121-127-129-192200-
+/O.NEW.KJAN.SV.W.0169.200419T2100Z-200419T2200Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+400 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Western Jasper County in east central Mississippi...
+  Southeastern Rankin County in central Mississippi...
+  Northeastern Simpson County in central Mississippi...
+  Smith County in central Mississippi...
+
+* Until 500 PM CDT.
+
+* At 400 PM CDT, severe thunderstorms were located along a line
+  extending from Pelahatchie to near Johns to near Piney Woods,
+  moving east at 50 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Severe thunderstorms will be near...
+  Martinville, White Oak and Sanatorium around 415 PM CDT.
+  Magee and Burns around 420 PM CDT.
+  Raleigh around 425 PM CDT.
+  Pineville around 430 PM CDT.
+  Center Ridge around 435 PM CDT.
+  Taylorsville around 440 PM CDT.
+  Bay Springs and Garlandville around 445 PM CDT.
+  Turnerville around 450 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Sylvarena, Mize, Louin, Puckett, Polkville, D'Lo, Montrose and
+Braxton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3202 8920 3180 8931 3179 8955 3197 9011
+      3222 8989 3222 8912
+TIME...MOT...LOC 2100Z 281DEG 44KT 3230 8977 3215 8986 3201 8999 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+620 
+WUUS54 KJAN 192036
+SVRJAN
+MSC023-192115-
+/O.NEW.KJAN.SV.W.0168.200419T2036Z-200419T2115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+336 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Clarke County in east central Mississippi...
+
+* Until 415 PM CDT.
+
+* At 336 PM CDT, a severe thunderstorm was located near Barnett, or 8
+  miles southwest of Quitman, moving east at 35 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Quitman and De Soto around 350 PM CDT.
+  Sykes and Crandall around 405 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Pachuta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3197 8847 3194 8891 3206 8891 3223 8866
+      3223 8843
+TIME...MOT...LOC 2036Z 255DEG 30KT 3197 8885 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+193 
+WUUS54 KJAN 192026
+SVRJAN
+MSC089-121-123-192130-
+/O.NEW.KJAN.SV.W.0167.200419T2026Z-200419T2130Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+326 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Central Rankin County in central Mississippi...
+  Western Scott County in central Mississippi...
+  Southeastern Madison County in central Mississippi...
+
+* Until 430 PM CDT.
+
+* At 326 PM CDT, a severe thunderstorm was located near Ridgeland,
+  moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Flowood around 335 PM CDT.
+  Fannin around 345 PM CDT.
+  Goshen Springs around 350 PM CDT.
+  Pisgah around 355 PM CDT.
+  Pelahatchie and Leesburg around 400 PM CDT.
+  Branch around 405 PM CDT.
+  Morton and Forkville around 410 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3221 9019 3225 9021 3226 9018 3229 9018
+      3229 9015 3231 9016 3234 9011 3238 9010
+      3240 9007 3240 9008 3259 9008 3258 8959
+      3222 8959
+TIME...MOT...LOC 2026Z 269DEG 36KT 3241 9019 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+130 
+WUUS54 KJAN 192011
+SVRJAN
+MSC021-029-049-192115-
+/O.NEW.KJAN.SV.W.0166.200419T2011Z-200419T2115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+311 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Claiborne County in southwestern Mississippi...
+  Southern Hinds County in central Mississippi...
+  Copiah County in central Mississippi...
+
+* Until 415 PM CDT.
+
+* At 311 PM CDT, severe thunderstorms were located along a line
+  extending from near Reganton to Red Lick, moving east at 45 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Severe thunderstorms will be near...
+  Reganton around 315 PM CDT.
+  Utica around 320 PM CDT.
+  Barlow and Dry Grove around 335 PM CDT.
+  Jackson and Terry around 345 PM CDT.
+  Byram and Glancy around 350 PM CDT.
+  Hazlehurst, Martinsville and Gallman around 355 PM CDT.
+  Rockport around 415 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Learned and Georgetown.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southwestern and west central Mississippi.
+
+LAT...LON 3183 9084 3186 9098 3216 9077 3219 9076
+      3221 9019 3218 9024 3215 9025 3209 9025
+      3209 9023 3203 9025 3202 9022 3201 9023
+      3195 9019 3194 9020 3189 9014 3186 9013
+      3184 9016 3182 9014 3179 9014 3179 9085
+TIME...MOT...LOC 2011Z 267DEG 39KT 3217 9074 3180 9096 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+547 
+WUUS54 KJAN 191946
+SVRJAN
+MSC049-089-192045-
+/O.NEW.KJAN.SV.W.0165.200419T1946Z-200419T2045Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+246 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Hinds County in central Mississippi...
+  Southwestern Madison County in central Mississippi...
+
+* Until 345 PM CDT.
+
+* At 246 PM CDT, a severe thunderstorm was located over Flowers, or 8
+  miles southeast of Redwood, moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and nickel size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Edwards around 250 PM CDT.
+  Bolton and Brownsville around 305 PM CDT.
+  Clinton and Flora around 315 PM CDT.
+  Pocahontas around 320 PM CDT.
+  Annandale around 325 PM CDT.
+  Ridgeland around 330 PM CDT.
+  Madison, Canton and Gluckstadt around 335 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southwestern and west central Mississippi.
+
+LAT...LON 3225 9071 3226 9073 3230 9070 3234 9071
+      3234 9063 3237 9064 3245 9059 3248 9061
+      3250 9058 3250 9052 3252 9052 3256 9045
+      3259 9044 3258 9040 3259 9039 3259 9008
+      3239 9008 3225 9021 3221 9019 3220 9073
+TIME...MOT...LOC 1946Z 266DEG 36KT 3242 9067 
+
+HAIL...0.88IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+545 
+WUUS54 KJAN 191941
+SVRJAN
+MSC061-127-129-192030-
+/O.NEW.KJAN.SV.W.0164.200419T1941Z-200419T2030Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+241 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Jasper County in east central Mississippi...
+  Southeastern Simpson County in central Mississippi...
+  Southern Smith County in central Mississippi...
+
+* Until 330 PM CDT.
+
+* At 241 PM CDT, a severe thunderstorm was located near Mount Olive,
+  or 9 miles southeast of Magee, moving northeast at 30 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Taylorsville and Center Ridge around 300 PM CDT.
+  Stringer around 315 PM CDT.
+  Bay Springs around 320 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Sylvarena and Mize.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3177 8975 3183 8982 3207 8962 3207 8936
+      3202 8925 3181 8925
+TIME...MOT...LOC 1941Z 238DEG 28KT 3180 8959 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+489 
+WUUS54 KJAN 191930
+SVRJAN
+LAC065-107-MSC021-149-192015-
+/O.NEW.KJAN.SV.W.0163.200419T1930Z-200419T2015Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+230 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Tensas Parish in northeastern Louisiana...
+  Madison Parish in northeastern Louisiana...
+  Southwestern Warren County in west central Mississippi...
+  Claiborne County in southwestern Mississippi...
+
+* Until 315 PM CDT.
+
+* At 230 PM CDT, a severe thunderstorm was located 8 miles southeast
+  of Bakers, or 15 miles southwest of Tallulah, moving east at 60
+  mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Somerset around 240 PM CDT.
+  Tallulah and Afton around 245 PM CDT.
+  Le Tourneau around 255 PM CDT.
+  Vicksburg around 300 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Mound,
+Delta and Richmond.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and southwestern and west central Mississippi.
+
+LAT...LON 3199 9151 3200 9150 3204 9151 3209 9149
+      3210 9151 3232 9149 3232 9147 3236 9148
+      3235 9146 3236 9145 3239 9148 3242 9148
+      3245 9097 3242 9096 3245 9094 3244 9088
+      3245 9074 3190 9072 3190 9130 3192 9152
+TIME...MOT...LOC 1930Z 262DEG 52KT 3227 9140 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+589 
+WUUS54 KJAN 191908
+SVRJAN
+LAC035-065-MSC055-149-163-192015-
+/O.NEW.KJAN.SV.W.0162.200419T1908Z-200419T2015Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+208 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  South central East Carroll Parish in northeastern Louisiana...
+  Central Madison Parish in northeastern Louisiana...
+  Warren County in west central Mississippi...
+  Southwestern Yazoo County in central Mississippi...
+  Southeastern Issaquena County in west central Mississippi...
+
+* Until 315 PM CDT.
+
+* At 208 PM CDT, a severe thunderstorm was located near Tallulah,
+  moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Eagle Bend around 220 PM CDT.
+  Redwood around 235 PM CDT.
+  Bovina around 240 PM CDT.
+  Oak Ridge around 245 PM CDT.
+  Flowers around 250 PM CDT.
+  Youngton around 255 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Mound,
+Delta and Richmond.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and central and west central Mississippi.
+
+LAT...LON 3257 9125 3259 9043 3258 9045 3257 9045
+      3252 9050 3252 9052 3250 9052 3251 9055
+      3248 9061 3244 9059 3237 9064 3234 9063
+      3235 9069 3234 9071 3230 9070 3228 9071
+      3224 9132
+TIME...MOT...LOC 1908Z 264DEG 35KT 3241 9112 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+453 
+WUUS54 KJAN 191900
+SVRJAN
+MSC101-123-129-192000-
+/O.NEW.KJAN.SV.W.0161.200419T1900Z-200419T2000Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+200 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Western Newton County in east central Mississippi...
+  Northwestern Smith County in central Mississippi...
+  Southern Scott County in central Mississippi...
+
+* Until 300 PM CDT.
+
+* At 200 PM CDT, a severe thunderstorm was located near Pulaski, or 7
+  miles south of Morton, moving northeast at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Morton and Pulaski around 205 PM CDT.
+  Homewood around 215 PM CDT.
+  Forest around 220 PM CDT.
+  Lawrence around 240 PM CDT.
+  Conehatta around 245 PM CDT.
+  Newton around 250 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Polkville and Lake.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3217 8972 3232 8973 3255 8920 3228 8909
+TIME...MOT...LOC 1900Z 245DEG 33KT 3224 8967 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+627 
+WUUS54 KJAN 191852
+SVRJAN
+LAC041-083-192000-
+/O.NEW.KJAN.SV.W.0160.200419T1852Z-200419T2000Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+152 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southern Richland Parish in northeastern Louisiana...
+  Franklin Parish in northeastern Louisiana...
+
+* Until 300 PM CDT.
+
+* At 152 PM CDT, a severe thunderstorm was located near Columbia,
+  moving northeast at 45 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Buckner and Liddieville around 205 PM CDT.
+  Alto around 210 PM CDT.
+  Mangham and Archibald around 215 PM CDT.
+  Crowville around 225 PM CDT.
+  Bakers around 235 PM CDT.
+  Delhi around 240 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Gilbert
+and Baskin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana.
+
+LAT...LON 3240 9199 3249 9149 3240 9149 3236 9145
+      3235 9150 3232 9147 3225 9156 3224 9151
+      3220 9154 3220 9149 3202 9151 3198 9189
+      3207 9193 3209 9187 3212 9187 3217 9190
+      3220 9198 3219 9201 3225 9199 3228 9203
+TIME...MOT...LOC 1852Z 247DEG 40KT 3219 9204 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+480 
+WUUS54 KJAN 191753
+SVRJAN
+MSC029-049-121-191900-
+/O.NEW.KJAN.SV.W.0159.200419T1753Z-200419T1900Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+1253 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Rankin County in central Mississippi...
+  Southeastern Hinds County in central Mississippi...
+  Northwestern Copiah County in central Mississippi...
+
+* Until 200 PM CDT.
+
+* At 1253 PM CDT, a severe thunderstorm was located over Dentville,
+  or 9 miles west of Crystal Springs, moving northeast at 30 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Gallman around 100 PM CDT.
+  Crystal Springs around 105 PM CDT.
+  Dry Grove around 115 PM CDT.
+  Terry around 125 PM CDT.
+  Whites around 130 PM CDT.
+  Jackson and Byram around 135 PM CDT.
+  Florence around 145 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3184 9049 3196 9064 3231 9037 3212 9006
+      3205 9017 3205 9023 3203 9025 3202 9023
+      3202 9022
+TIME...MOT...LOC 1753Z 222DEG 25KT 3196 9051 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+035 
+WUUS54 KJAN 190802
+SVRJAN
+MSC007-079-099-159-190900-
+/O.NEW.KJAN.SV.W.0158.200419T0802Z-200419T0900Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+302 AM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Leake County in central Mississippi...
+  Southeastern Attala County in central Mississippi...
+  Southern Winston County in east central Mississippi...
+  Northern Neshoba County in east central Mississippi...
+
+* Until 400 AM CDT.
+
+* At 302 AM CDT, a severe thunderstorm was located near Singleton, or
+  8 miles northwest of Carthage, moving east at 55 mph.
+
+  HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...People and animals outdoors will be injured. Expect hail 
+           damage to roofs, siding, windows, and vehicles. Expect 
+           wind damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Carthage and Singleton around 305 AM CDT.
+  Renfroe around 310 AM CDT.
+  Edinburg and Zama around 315 AM CDT.
+  Pearl River around 325 AM CDT.
+  Burnside around 330 AM CDT.
+  Stallo around 335 AM CDT.
+  Nanih Waiya around 340 AM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Noxapater and Redwater.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3273 8958 3295 8958 3309 8893 3290 8891
+      3277 8892
+TIME...MOT...LOC 0802Z 264DEG 50KT 3286 8960 
+
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+DB
+
+
+
+995 
+WUUS54 KJAN 190736
+SVRJAN
+MSC007-079-089-190815-
+/O.NEW.KJAN.SV.W.0157.200419T0736Z-200419T0815Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+236 AM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Northwestern Leake County in central Mississippi...
+  Southwestern Attala County in central Mississippi...
+  Northeastern Madison County in central Mississippi...
+
+* Until 315 AM CDT.
+
+* At 235 AM CDT, a severe thunderstorm was located over Vaughan, or
+  14 miles north of Canton, moving east at 45 mph.
+
+  HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...People and animals outdoors will be injured. Expect hail 
+           damage to roofs, siding, windows, and vehicles. Expect 
+           wind damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Cameron around 250 AM CDT.
+  Camden around 255 AM CDT.
+  Thomastown around 305 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3272 8957 3274 9005 3279 9002 3283 9002
+      3283 9000 3284 8999 3289 8996 3289 8995
+      3290 8993 3293 8973 3293 8956
+TIME...MOT...LOC 0735Z 264DEG 38KT 3282 9005 
+
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+NF
+
+
+
+147 
+WUUS54 KJAN 190658
+SVRJAN
+MSC163-190800-
+/O.NEW.KJAN.SV.W.0156.200419T0658Z-200419T0800Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+158 AM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Central Yazoo County in central Mississippi...
+
+* Until 300 AM CDT.
+
+* At 158 AM CDT, a severe thunderstorm was located near Yazoo City,
+  moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Yazoo City around 210 AM CDT.
+  Benton around 220 AM CDT.
+  Vaughan around 240 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3288 8997 3284 8999 3282 9002 3280 9002
+      3274 9005 3273 9007 3270 9010 3270 9013
+      3269 9014 3269 9015 3271 9050 3289 9051
+      3296 9019
+TIME...MOT...LOC 0658Z 262DEG 35KT 3282 9051 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+NF
+
+
+
+554 
+WUUS54 KJAN 190622
+SVRJAN
+MSC055-125-163-190700-
+/O.NEW.KJAN.SV.W.0155.200419T0622Z-200419T0700Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+122 AM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Northwestern Yazoo County in central Mississippi...
+  Central Issaquena County in west central Mississippi...
+  Southern Sharkey County in west central Mississippi...
+
+* Until 200 AM CDT.
+
+* At 122 AM CDT, a severe thunderstorm was located near Onward, or 9
+  miles southwest of Rolling Fork, moving east at 40 mph.
+
+  HAZARD...Quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Damage to vehicles is expected.
+
+* This severe thunderstorm will be near...
+  Holly Bluff around 145 AM CDT.
+
+Other locations impacted by this severe thunderstorm include Cary.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Large hail and damaging winds and continuous cloud to ground
+lightning is occurring with this storm. Move indoors immediately.
+Lightning is one of nature's leading killers. Remember, if you can
+hear thunder, you are close enough to be struck by lightning.
+
+&&
+
+LAT...LON 3292 9065 3292 9050 3271 9049 3271 9101
+      3286 9102
+TIME...MOT...LOC 0622Z 262DEG 33KT 3278 9095 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+595 
+WUUS54 KJAN 190504
+SVRJAN
+MSC061-101-129-190545-
+/O.NEW.KJAN.SV.W.0154.200419T0504Z-200419T0545Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+1204 AM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Jasper County in east central Mississippi...
+  Southwestern Newton County in east central Mississippi...
+  Northeastern Smith County in central Mississippi...
+
+* Until 1245 AM CDT.
+
+* At 1203 AM CDT, a severe thunderstorm was located over Raleigh, or
+  17 miles northeast of Magee, moving northeast at 45 mph.
+
+  This is a very dangerous storm.
+
+  HAZARD...Baseball size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...People and animals outdoors will be severely injured. 
+           Expect shattered windows, extensive damage to roofs, 
+           siding, and vehicles.
+
+* This severe thunderstorm will be near...
+  Pineville around 1215 AM CDT.
+  Roberts around 1230 AM CDT.
+  Garlandville around 1240 AM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Sylvarena, Montrose and Louin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+This is a dangerous storm. Prepare immediately for large destructive
+hail capable of producing significant damage. People outside should
+move to shelter inside a strong building,  and stay away from
+windows.
+
+&&
+
+LAT...LON 3202 8925 3196 8945 3212 8955 3222 8937
+      3222 8932 3225 8932 3235 8915 3208 8898
+TIME...MOT...LOC 0503Z 243DEG 39KT 3204 8950 
+
+HAIL...2.75IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+784 
+WUUS54 KJAN 190428
+SVRJAN
+MSC127-129-190515-
+/O.NEW.KJAN.SV.W.0153.200419T0428Z-200419T0515Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+1128 PM CDT Sat Apr 18 2020
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Simpson County in central Mississippi...
+  Western Smith County in central Mississippi...
+
+* Until 1215 AM CDT.
+
+* At 1128 PM CDT, a severe thunderstorm was located over Pinola,
+  moving northeast at 45 mph.
+
+  HAZARD...Quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Damage to vehicles is expected.
+
+* This severe thunderstorm will be near...
+  Mendenhall around 1140 PM CDT.
+  Magee, Martinville and Sanatorium around 1145 PM CDT.
+  White Oak around 1155 PM CDT.
+  Raleigh around 1205 AM CDT.
+
+Other locations impacted by this severe thunderstorm include D'Lo and
+Mize.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3187 9011 3205 8985 3205 8973 3214 8973
+      3222 8961 3190 8941 3177 8985 3176 9000
+      3176 9004
+TIME...MOT...LOC 0428Z 242DEG 39KT 3187 8996 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+

@@ -1,0 +1,510 @@
+
+611 
+WUUS54 KJAN 250056
+SVRJAN
+MSC069-099-101-250145-
+/O.NEW.KJAN.SV.W.0107.230325T0056Z-230325T0145Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+756 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  North central Newton County in east central Mississippi...
+  Western Kemper County in east central Mississippi...
+  Southeastern Neshoba County in east central Mississippi...
+
+* Until 845 PM CDT.
+
+* At 756 PM CDT, a severe thunderstorm was located near Little Rock,
+  or 10 miles east of Prospect, moving northeast at 50 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  House and Bethsaida around 805 PM CDT.
+  Herbert Springs around 810 PM CDT.
+  Damascus around 815 PM CDT.
+  Liberty around 820 PM CDT.
+  Bluff Springs around 825 PM CDT.
+  De Kalb around 830 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Tucker.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for east central
+Mississippi.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3258 8891 3247 8909 3258 8918 3292 8891
+      3293 8864 3293 8859 3274 8858
+TIME...MOT...LOC 0056Z 233DEG 43KT 3255 8909 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+
+
+777 
+WUUS54 KJAN 250033
+SVRJAN
+LAC035-123-MSC055-250115-
+/O.NEW.KJAN.SV.W.0106.230325T0033Z-230325T0115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+733 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  East Carroll Parish in northeastern Louisiana...
+  Southeastern West Carroll Parish in northeastern Louisiana...
+  Northwestern Issaquena County in west central Mississippi...
+
+* Until 815 PM CDT.
+
+* At 733 PM CDT, a severe thunderstorm was located over Lake
+  Providence, moving northeast at 60 mph.
+
+  HAZARD...60 mph wind gusts and nickel size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Grace around 755 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Mayersville and Pioneer.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Louisiana...and northwestern and west central Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3301 9115 3301 9091 3294 9091 3291 9092
+      3289 9094 3286 9094 3285 9096 3283 9097
+      3272 9097 3258 9144 3275 9145
+TIME...MOT...LOC 0033Z 231DEG 53KT 3280 9122 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.88 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+770 
+WUUS54 KJAN 250028
+SVRJAN
+MSC083-133-250130-
+/O.NEW.KJAN.SV.W.0105.230325T0028Z-230325T0130Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+728 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Sunflower County in northwestern Mississippi...
+  Northern Leflore County in north central Mississippi...
+
+* Until 830 PM CDT.
+
+* At 727 PM CDT, a severe thunderstorm was located near Renova, or
+  near Drew, moving northeast at 55 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Parchman around 740 PM CDT.
+  Rome around 745 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Doddsville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for north
+central and northwestern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3399 9045 3381 9045 3381 9019 3379 9017
+      3377 9018 3376 9020 3376 9025 3375 9030
+      3373 9031 3370 9030 3370 9027 3374 9024
+      3372 9022 3372 9014 3367 9013 3361 9067
+      3362 9066 3399 9066
+TIME...MOT...LOC 0027Z 239DEG 46KT 3382 9065 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+641 
+WUUS54 KJAN 250002
+SVRJAN
+MSC123-250045-
+/O.NEW.KJAN.SV.W.0104.230325T0002Z-230325T0045Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+702 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Scott County in central Mississippi...
+
+* Until 745 PM CDT.
+
+* At 702 PM CDT, a severe thunderstorm was located near Burns, or 11
+  miles south of Morton, moving northeast at 35 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Pulaski around 710 PM CDT.
+  Homewood around 715 PM CDT.
+  Forest around 725 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Lake.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for central and
+east central Mississippi.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3227 8933 3222 8944 3223 8968 3242 8951
+      3242 8932
+TIME...MOT...LOC 0002Z 230DEG 30KT 3219 8962 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+
+
+703 
+WUUS54 KJAN 242344
+SVRJAN
+MSC011-250100-
+/O.NEW.KJAN.SV.W.0103.230324T2344Z-230325T0100Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+644 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Bolivar County in northwestern Mississippi...
+
+* Until 800 PM CDT.
+
+* At 644 PM CDT, a severe thunderstorm was located over Arkansas
+  City, or 11 miles south of Rohwer, moving northeast at 70 mph.
+
+  HAZARD...60 mph wind gusts and penny size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Scott around 650 PM CDT.
+  Benoit around 655 PM CDT.
+  Rosedale around 700 PM CDT.
+  Shelby and Mound Bayou around 715 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Winstonville, Beulah, Pace, Duncan and Merigold.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas...and northwestern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3378 9066 3353 9109 3353 9122 3356 9123
+      3358 9115 3362 9113 3366 9122 3369 9122
+      3371 9116 3366 9109 3368 9103 3372 9106
+      3371 9113 3373 9115 3378 9113 3376 9103
+      3378 9099 3385 9107 3412 9066
+TIME...MOT...LOC 2344Z 232DEG 60KT 3360 9123 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+774 
+WUUS54 KJAN 242322
+SVRJAN
+ARC003-250000-
+/O.NEW.KJAN.SV.W.0102.230324T2322Z-230325T0000Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+622 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Eastern Ashley County in southeastern Arkansas...
+
+* Until 700 PM CDT.
+
+* At 622 PM CDT, a severe thunderstorm was located near Hamburg,
+  moving northeast at 60 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Snyder around 630 PM CDT.
+  Montrose around 635 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3339 9178 3339 9146 3322 9146 3308 9179
+      3310 9191
+TIME...MOT...LOC 2322Z 228DEG 51KT 3324 9172 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+795 
+WUUS54 KJAN 242224
+SVRJAN
+MSC029-077-085-242315-
+/O.NEW.KJAN.SV.W.0101.230324T2224Z-230324T2315Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+524 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Lincoln County in south central Mississippi...
+  Northwestern Lawrence County in south central Mississippi...
+  Southeastern Copiah County in central Mississippi...
+
+* Until 615 PM CDT.
+
+* At 524 PM CDT, a severe thunderstorm was located near Brookhaven,
+  moving northeast at 30 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* This severe thunderstorm will be near...
+  Wesson around 530 PM CDT.
+  Oma around 550 PM CDT.
+  Rockport around 555 PM CDT.
+  Hopewell around 610 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Beauregard and Georgetown.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for central and
+south central Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3163 9050 3199 9021 3195 9019 3194 9020
+      3193 9017 3191 9017 3187 9013 3186 9013
+      3184 9016 3183 9013 3180 9015 3179 9014
+      3179 9011 3177 9011 3178 9012 3177 9013
+      3172 9009 3157 9038
+TIME...MOT...LOC 2224Z 218DEG 28KT 3162 9038 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+
+
+211 
+WUUS54 KJAN 242213
+SVRJAN
+ARC003-LAC067-242330-
+/O.NEW.KJAN.SV.W.0100.230324T2213Z-230324T2330Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Jackson MS
+513 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Jackson has issued a
+
+* Severe Thunderstorm Warning for...
+  Ashley County in southeastern Arkansas...
+  Morehouse Parish in northeastern Louisiana...
+
+* Until 630 PM CDT.
+
+* At 512 PM CDT, severe thunderstorms were located along a line
+  extending from 8 miles northwest of West Crossett to near Huttig to
+  9 miles east of Farmerville, moving northeast at 65 mph.
+
+  HAZARD...60 mph wind gusts and nickel size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Severe thunderstorms will be near...
+  Crossett, West Crossett and Old Milo around 525 PM CDT.
+  North Crossett and Fountain Hill around 530 PM CDT.
+  Beekman around 535 PM CDT.
+  Hamburg around 540 PM CDT.
+  Berlin around 545 PM CDT.
+  Wilmot and Snyder around 550 PM CDT.
+  Montrose and Parkdale around 555 PM CDT.
+  Portland around 600 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3315 9211 3319 9214 3321 9208 3324 9209
+      3328 9204 3331 9198 3335 9199 3338 9196
+      3340 9199 3339 9146 3301 9146 3300 9144
+      3289 9150 3270 9202 3271 9204 3269 9205
+      3284 9206 3287 9208 3301 9207 3309 9214
+TIME...MOT...LOC 2212Z 235DEG 57KT 3323 9213 3297 9217 3278 9224 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.88 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+

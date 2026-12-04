@@ -1,0 +1,12 @@
+# Gate 1 planning targets. These are judgment calls, NOT power calculations.
+# Edit them to your own values, then run `python run_gate1.py preregister`
+# BEFORE `sample`/`score`. The report always uses the first pre-registered copy.
+check1_max_events_missing_new: 0          # events whose first known product is not NEW (per outbreak)
+check2_min_disagreement_minutes: 30       # total feed-disagreement minutes across broadcasts
+check3_min_verified_names: 40             # place names verified by ear inside sampled windows
+check3_stop_below: 15                     # below this, the main experiment cannot be run
+check4_min_verified_changes: 10           # entity changes caused by context (best condition)
+check4_min_outbreaks_with_changes: 2
+check4b_min_p1_verified_changes: 5         # history_aware vs active_only, verified, paired
+check4b_min_p1_outbreaks: 2
+check5_min_outbreaks_confirmatory: 6      # fewer -> P1 is reported as exploratory, not a test

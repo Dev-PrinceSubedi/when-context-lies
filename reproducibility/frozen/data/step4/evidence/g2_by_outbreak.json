@@ -1,0 +1,90 @@
+{
+ "note": "descriptive, not pre-specified; domain estimates (frozen HT estimator, same replicates)",
+ "outbreaks": {
+  "2020-03-03": {
+   "recordings": [
+    "WKRN_2020-03-03_p1",
+    "WKRN_2020-03-03_p2"
+   ],
+   "R_windows": 43,
+   "fallback_recall": {
+    "estimate": 0.7882,
+    "ci95": [
+     0.7022,
+     0.8702
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "g2_recall": {
+    "estimate": 0.839,
+    "ci95": [
+     0.7549,
+     0.9218
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "g2_minus_fallback_recall": {
+    "estimate": 0.0507,
+    "ci95": [
+     -0.0209,
+     0.1177
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "g2_minus_fallback_unsupported_per_hour": {
+    "estimate": 6.0227,
+    "ci95": [
+     -17.4248,
+     23.923
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "2020-04-19": {
+   "recordings": [
+    "WHLT_2020-04-19"
+   ],
+   "R_windows": 37,
+   "fallback_recall": {
+    "estimate": 0.7355,
+    "ci95": [
+     0.6328,
+     0.844
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "g2_recall": {
+    "estimate": 0.8512,
+    "ci95": [
+     0.7885,
+     0.9182
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "g2_minus_fallback_recall": {
+    "estimate": 0.1157,
+    "ci95": [
+     0.0431,
+     0.1894
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "g2_minus_fallback_unsupported_per_hour": {
+    "estimate": -3.4749,
+    "ci95": [
+     -32.9694,
+     16.4835
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  }
+ }
+}

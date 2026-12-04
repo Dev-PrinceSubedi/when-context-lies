@@ -1,0 +1,2189 @@
+{
+ "note": "POST-HOC overnight extension (docs/OVERNIGHT_PROTOCOL.md); frozen estimators and bootstrap",
+ "not_run_or_failed": [],
+ "status": {
+  "run_started_epoch": 1796177448.4939818,
+  "decode_deadline_utc": "2026-12-02T12:10:48Z",
+  "E7": "complete (2.10 h in the last session)",
+  "E8": "complete (1.50 h in the last session)",
+  "E9": "complete (0.54 h in the last session)"
+ },
+ "contrasts": {
+  "E7 P7a [primary] fp32_active_only - fp32_none (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 32.7322,
+     "ci95": [
+      -26.6673,
+      142.0501
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.1091,
+     "ci95": [
+      -0.239,
+      0.0004
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -15.1105,
+     "ci95": [
+      -35.4468,
+      5.1333
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.1303,
+     "ci95": [
+      -0.275,
+      -0.0111
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "12/80"
+   }
+  },
+  "E7 DiD7a [primary] precision x prompt: (fp32_active_only - fp32_none) - (active_only - none) (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 9.6506,
+     "ci95": [
+      0.0,
+      25.4795
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.058,
+     "ci95": [
+      0.0044,
+      0.1339
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 11.3572,
+     "ci95": [
+      0.0,
+      30.0772
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.024,
+     "ci95": [
+      0.0,
+      0.0575
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "12/80"
+   }
+  },
+  "E7 P7b fp32_accumulate_60m - fp32_active_only (zone)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 16.9018,
+     "ci95": [
+      -11.9601,
+      49.3355
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.1946,
+     "ci95": [
+      -0.3396,
+      -0.0726
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 18.3599,
+     "ci95": [
+      -10.0843,
+      52.2149
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.1701,
+     "ci95": [
+      -0.3136,
+      -0.051
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "excluded_windows": "5/55"
+   }
+  },
+  "E7 DiD7b (fp32_accumulate_60m - fp32_active_only) - (accumulate_60m - active_only) (zone)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": -7.6887,
+     "ci95": [
+      -17.9402,
+      0.0
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0043,
+     "ci95": [
+      -0.0102,
+      0.0
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -8.451,
+     "ci95": [
+      -19.726,
+      0.0
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0049,
+     "ci95": [
+      -0.0118,
+      0.0
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "excluded_windows": "5/55"
+   }
+  },
+  "E7 precision effect without prompt: fp32_none - none (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": -3.1741,
+     "ci95": [
+      -10.4237,
+      0.0
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0497,
+     "ci95": [
+      -0.1173,
+      0.0
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -3.3861,
+     "ci95": [
+      -11.0417,
+      0.0
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0179,
+     "ci95": [
+      -0.047,
+      0.0
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "5/80"
+   }
+  },
+  "E7 precision effect with active prompt: fp32_active_only - active_only (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 6.4765,
+     "ci95": [
+      0.0,
+      21.0253
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0084,
+     "ci95": [
+      0.0,
+      0.0213
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 7.0989,
+     "ci95": [
+      0.0,
+      23.2427
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0089,
+     "ci95": [
+      0.0,
+      0.0238
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "7/80"
+   }
+  },
+  "E8 [primary] candidate-matched: gate_g2_fb - e8_L2 (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 4.8912,
+     "ci95": [
+      -11.777,
+      19.2802
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0622,
+     "ci95": [
+      0.0035,
+      0.1157
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 2.3532,
+     "ci95": [
+      -19.8852,
+      20.7315
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0783,
+     "ci95": [
+      0.0188,
+      0.1308
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "23/80"
+   }
+  },
+  "E8 [primary] pass-matched: gate_g2_fb - e8_L4 (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 3.191,
+     "ci95": [
+      -12.3689,
+      16.2912
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0703,
+     "ci95": [
+      -0.0004,
+      0.1429
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -2.3177,
+     "ci95": [
+      -22.9018,
+      15.2494
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0928,
+     "ci95": [
+      0.019,
+      0.1712
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "23/80"
+   }
+  },
+  "E8 tie-matched sensitivity: gate_g2_fb - e8_Lt2 (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 8.1463,
+     "ci95": [
+      -10.0998,
+      25.531
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0707,
+     "ci95": [
+      0.008,
+      0.1279
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 6.9222,
+     "ci95": [
+      -17.9184,
+      29.5234
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0883,
+     "ci95": [
+      0.0241,
+      0.1469
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "23/80"
+   }
+  },
+  "E8 tie-matched sensitivity: gate_g2_fb - e8_Lt4 (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 1.5634,
+     "ci95": [
+      -14.3152,
+      15.0689
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0703,
+     "ci95": [
+      -0.0004,
+      0.1429
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -2.3177,
+     "ci95": [
+      -22.9018,
+      15.2494
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0928,
+     "ci95": [
+      0.019,
+      0.1712
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "23/80"
+   }
+  },
+  "E8 compute alone: e8_L2 - none_fb (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": -0.0321,
+     "ci95": [
+      -4.4159,
+      4.2309
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.038,
+     "ci95": [
+      0.0042,
+      0.0864
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -0.0338,
+     "ci95": [
+      -4.7386,
+      4.4074
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0087,
+     "ci95": [
+      0.0,
+      0.0223
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "4/80"
+   }
+  },
+  "E8 compute alone: e8_L4 - none_fb (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 1.6681,
+     "ci95": [
+      -7.794,
+      10.7411
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.03,
+     "ci95": [
+      -0.0196,
+      0.0862
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 1.7564,
+     "ci95": [
+      -8.3562,
+      11.2189
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0003,
+     "ci95": [
+      -0.0402,
+      0.0372
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "4/80"
+   }
+  },
+  "E8 other rules: gate_g2_fb - e8_P4 (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 4.7865,
+     "ci95": [
+      -9.3843,
+      17.1452
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.1,
+     "ci95": [
+      0.032,
+      0.173
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 2.2063,
+     "ci95": [
+      -16.4226,
+      16.9878
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.073,
+     "ci95": [
+      0.0057,
+      0.1385
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "23/80"
+   }
+  },
+  "E8 other rules: gate_g2_fb - e8_C4 (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 0.0169,
+     "ci95": [
+      -17.168,
+      15.1123
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.079,
+     "ci95": [
+      0.0249,
+      0.1325
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -2.2039,
+     "ci95": [
+      -24.2764,
+      16.3058
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0882,
+     "ci95": [
+      0.0279,
+      0.1454
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "23/80"
+   }
+  },
+  "E9 P9a [primary] turbo_active_only - turbo_none (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 105.1848,
+     "ci95": [
+      -28.8967,
+      385.4387
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0586,
+     "ci95": [
+      -0.1697,
+      0.0535
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 107.8821,
+     "ci95": [
+      -29.8195,
+      396.0696
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0549,
+     "ci95": [
+      -0.1665,
+      0.0583
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "2/80"
+   }
+  },
+  "E9 P9b turbo_accumulate_60m - turbo_active_only (zone)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 489.7484,
+     "ci95": [
+      -119.8187,
+      1288.9759
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0383,
+     "ci95": [
+      -0.1203,
+      0.035
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 240.1686,
+     "ci95": [
+      -228.9092,
+      757.5791
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": -0.0336,
+     "ci95": [
+      -0.1178,
+      0.041
+     ],
+     "boot_valid": 9746,
+     "boot_total": 10000
+    },
+    "excluded_windows": "2/55"
+   }
+  },
+  "E9 DiD model x prompt: (turbo_active_only - turbo_none) - (active_only - none) (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 82.1032,
+     "ci95": [
+      -108.4531,
+      370.0113
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.1085,
+     "ci95": [
+      -0.0344,
+      0.2858
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 150.309,
+     "ci95": [
+      -11.6918,
+      488.4742
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0965,
+     "ci95": [
+      -0.05,
+      0.2805
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "12/80"
+   }
+  },
+  "E9 mitigation replication: gate_g2_fb_turbo - turbo_none_fb (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": -3.2552,
+     "ci95": [
+      -18.2836,
+      10.49
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.1044,
+     "ci95": [
+      0.0443,
+      0.1647
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -3.3386,
+     "ci95": [
+      -18.7226,
+      10.7858
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.1076,
+     "ci95": [
+      0.0451,
+      0.1718
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "2/80"
+   }
+  },
+  "E9 fallback effect: turbo_active_only_fb - turbo_active_only (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": -106.885,
+     "ci95": [
+      -385.3166,
+      21.9794
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.1122,
+     "ci95": [
+      0.0148,
+      0.2158
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": -112.6802,
+     "ci95": [
+      -402.5082,
+      20.881
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.1033,
+     "ci95": [
+      0.0085,
+      0.2105
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "3/80"
+   }
+  },
+  "E9 model effect without prompt: turbo_none - none (R)": {
+   "original": {
+    "unsupported_per_hour": {
+     "estimate": 11.5552,
+     "ci95": [
+      -10.8551,
+      33.9
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.042,
+     "ci95": [
+      -0.0048,
+      0.0857
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    }
+   },
+   "nonfinite_excluded": {
+    "unsupported_per_hour": {
+     "estimate": 12.1666,
+     "ci95": [
+      -11.4657,
+      35.4385
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "recall": {
+     "estimate": 0.0306,
+     "ci95": [
+      -0.0187,
+      0.073
+     ],
+     "boot_valid": 10000,
+     "boot_total": 10000
+    },
+    "excluded_windows": "4/80"
+   }
+  }
+ },
+ "contrasts_not_available": [],
+ "levels_R": {
+  "accumulate_60m": {
+   "unsupported_per_hour": {
+    "estimate": 189.3765,
+    "ci95": [
+     11.6813,
+     438.4731
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.2465,
+    "ci95": [
+     0.1421,
+     0.3584
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "active_only": {
+   "unsupported_per_hour": {
+    "estimate": 95.5373,
+    "ci95": [
+     34.8511,
+     203.8355
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.5442,
+    "ci95": [
+     0.4096,
+     0.6739
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "active_only_fb": {
+   "unsupported_per_hour": {
+    "estimate": 77.308,
+    "ci95": [
+     50.0399,
+     106.9725
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.6942,
+    "ci95": [
+     0.6089,
+     0.7791
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_C2": {
+   "unsupported_per_hour": {
+    "estimate": 75.7109,
+    "ci95": [
+     49.3546,
+     104.9298
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7364,
+    "ci95": [
+     0.661,
+     0.8121
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_C3": {
+   "unsupported_per_hour": {
+    "estimate": 75.7109,
+    "ci95": [
+     49.3546,
+     104.9298
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7406,
+    "ci95": [
+     0.6656,
+     0.8159
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_C4": {
+   "unsupported_per_hour": {
+    "estimate": 80.5531,
+    "ci95": [
+     54.4404,
+     109.8361
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7576,
+    "ci95": [
+     0.6884,
+     0.8269
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_C5": {
+   "unsupported_per_hour": {
+    "estimate": 80.5531,
+    "ci95": [
+     54.4404,
+     109.8361
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.766,
+    "ci95": [
+     0.6992,
+     0.8325
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_L2": {
+   "unsupported_per_hour": {
+    "estimate": 75.6788,
+    "ci95": [
+     48.3644,
+     105.5992
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7744,
+    "ci95": [
+     0.7078,
+     0.8434
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_L3": {
+   "unsupported_per_hour": {
+    "estimate": 78.9255,
+    "ci95": [
+     49.4202,
+     111.106
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7704,
+    "ci95": [
+     0.7051,
+     0.8391
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_L4": {
+   "unsupported_per_hour": {
+    "estimate": 77.379,
+    "ci95": [
+     48.1989,
+     109.7734
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7664,
+    "ci95": [
+     0.6995,
+     0.836
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_L5": {
+   "unsupported_per_hour": {
+    "estimate": 74.3282,
+    "ci95": [
+     48.6025,
+     103.8751
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7074,
+    "ci95": [
+     0.6244,
+     0.7893
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_Lt2": {
+   "unsupported_per_hour": {
+    "estimate": 72.4236,
+    "ci95": [
+     46.1724,
+     101.4398
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7659,
+    "ci95": [
+     0.6982,
+     0.8357
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_Lt3": {
+   "unsupported_per_hour": {
+    "estimate": 78.9255,
+    "ci95": [
+     49.4202,
+     111.106
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7704,
+    "ci95": [
+     0.7051,
+     0.8391
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_Lt4": {
+   "unsupported_per_hour": {
+    "estimate": 79.0066,
+    "ci95": [
+     49.8533,
+     111.7492
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7664,
+    "ci95": [
+     0.6995,
+     0.836
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_Lt5": {
+   "unsupported_per_hour": {
+    "estimate": 74.3282,
+    "ci95": [
+     48.6025,
+     103.8751
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7074,
+    "ci95": [
+     0.6244,
+     0.7893
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_P2": {
+   "unsupported_per_hour": {
+    "estimate": 74.0428,
+    "ci95": [
+     48.8332,
+     102.076
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.732,
+    "ci95": [
+     0.6573,
+     0.8064
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_P3": {
+   "unsupported_per_hour": {
+    "estimate": 70.9008,
+    "ci95": [
+     46.61,
+     97.6201
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7281,
+    "ci95": [
+     0.6503,
+     0.8053
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_P4": {
+   "unsupported_per_hour": {
+    "estimate": 75.7835,
+    "ci95": [
+     50.5179,
+     103.5672
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7366,
+    "ci95": [
+     0.6575,
+     0.8129
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "e8_P5": {
+   "unsupported_per_hour": {
+    "estimate": 77.4111,
+    "ci95": [
+     52.6506,
+     104.5325
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7408,
+    "ci95": [
+     0.6629,
+     0.815
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "fp32_accumulate_60m": {
+   "unsupported_per_hour": {
+    "estimate": 179.66,
+    "ci95": [
+     6.5592,
+     424.6174
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.2217,
+    "ci95": [
+     0.1358,
+     0.3211
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "fp32_active_only": {
+   "unsupported_per_hour": {
+    "estimate": 102.0138,
+    "ci95": [
+     38.7106,
+     212.6068
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.5526,
+    "ci95": [
+     0.4187,
+     0.6817
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "fp32_none": {
+   "unsupported_per_hour": {
+    "estimate": 69.2816,
+    "ci95": [
+     46.3067,
+     94.4231
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.6617,
+    "ci95": [
+     0.571,
+     0.7626
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "gate_g1_d0_turbo": {
+   "unsupported_per_hour": {
+    "estimate": 82.3428,
+    "ci95": [
+     52.9635,
+     114.8785
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.8244,
+    "ci95": [
+     0.7557,
+     0.8912
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "gate_g2_d0_turbo": {
+   "unsupported_per_hour": {
+    "estimate": 189.2278,
+    "ci95": [
+     51.1128,
+     462.8714
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7453,
+    "ci95": [
+     0.6416,
+     0.8486
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "gate_g2_fb": {
+   "unsupported_per_hour": {
+    "estimate": 80.57,
+    "ci95": [
+     51.5842,
+     112.0994
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.8366,
+    "ci95": [
+     0.7842,
+     0.8911
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "gate_g2_fb_turbo": {
+   "unsupported_per_hour": {
+    "estimate": 80.7557,
+    "ci95": [
+     50.9727,
+     113.8745
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.8578,
+    "ci95": [
+     0.7984,
+     0.914
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "none": {
+   "unsupported_per_hour": {
+    "estimate": 72.4557,
+    "ci95": [
+     47.5321,
+     100.8268
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7113,
+    "ci95": [
+     0.6166,
+     0.8017
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "none_fb": {
+   "unsupported_per_hour": {
+    "estimate": 75.7109,
+    "ci95": [
+     49.3546,
+     104.9298
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7364,
+    "ci95": [
+     0.661,
+     0.8121
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "turbo_accumulate_60m": {
+   "unsupported_per_hour": {
+    "estimate": 394.4341,
+    "ci95": [
+     80.6439,
+     794.2434
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7111,
+    "ci95": [
+     0.625,
+     0.8086
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "turbo_active_only": {
+   "unsupported_per_hour": {
+    "estimate": 189.1957,
+    "ci95": [
+     52.3089,
+     463.6874
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.6948,
+    "ci95": [
+     0.5949,
+     0.8086
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "turbo_active_only_fb": {
+   "unsupported_per_hour": {
+    "estimate": 82.3107,
+    "ci95": [
+     51.6591,
+     116.7163
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.807,
+    "ci95": [
+     0.7203,
+     0.8938
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "turbo_none": {
+   "unsupported_per_hour": {
+    "estimate": 84.0109,
+    "ci95": [
+     54.177,
+     116.3092
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7534,
+    "ci95": [
+     0.6758,
+     0.8311
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "turbo_none_fb": {
+   "unsupported_per_hour": {
+    "estimate": 84.0109,
+    "ci95": [
+     54.177,
+     116.3092
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7534,
+    "ci95": [
+     0.6758,
+     0.8311
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "u_s1": {
+   "unsupported_per_hour": {
+    "estimate": 72.4236,
+    "ci95": [
+     46.1724,
+     101.4398
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.7328,
+    "ci95": [
+     0.6496,
+     0.8217
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "u_s2": {
+   "unsupported_per_hour": {
+    "estimate": 70.8282,
+    "ci95": [
+     44.368,
+     99.7981
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.6579,
+    "ci95": [
+     0.5481,
+     0.7693
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "u_s3": {
+   "unsupported_per_hour": {
+    "estimate": 75.7835,
+    "ci95": [
+     49.0271,
+     106.3782
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.6871,
+    "ci95": [
+     0.5908,
+     0.7914
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  },
+  "u_s4": {
+   "unsupported_per_hour": {
+    "estimate": 59.6884,
+    "ci95": [
+     36.5808,
+     86.6074
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   },
+   "recall": {
+    "estimate": 0.5698,
+    "ci95": [
+     0.4387,
+     0.6927
+    ],
+    "boot_valid": 10000,
+    "boot_total": 10000
+   }
+  }
+ },
+ "gates": {
+  "gate_g2_fb": {
+   "windows_using_unprompted": 53,
+   "windows": 120,
+   "equal_word_count_ties": 5
+  },
+  "gate_g1_d0_turbo": {
+   "windows_using_unprompted": 24,
+   "windows": 120
+  },
+  "gate_g2_d0_turbo": {
+   "windows_using_unprompted": 19,
+   "windows": 120
+  },
+  "gate_g2_fb_turbo": {
+   "windows_using_unprompted": 27,
+   "windows": 120
+  }
+ },
+ "e8_selection_frequency": {
+  "e8_L2": {
+   "none_fb": 98,
+   "u_s1": 22
+  },
+  "e8_Lt2": {
+   "u_s1": 111,
+   "none_fb": 9
+  },
+  "e8_P2": {
+   "none_fb": 98,
+   "u_s1": 22
+  },
+  "e8_C2": {
+   "none_fb": 120
+  },
+  "e8_L3": {
+   "u_s2": 25,
+   "none_fb": 75,
+   "u_s1": 20
+  },
+  "e8_Lt3": {
+   "u_s2": 27,
+   "u_s1": 87,
+   "none_fb": 6
+  },
+  "e8_P3": {
+   "none_fb": 78,
+   "u_s2": 25,
+   "u_s1": 17
+  },
+  "e8_C3": {
+   "none_fb": 100,
+   "u_s1": 16,
+   "u_s2": 4
+  },
+  "e8_L4": {
+   "u_s2": 18,
+   "u_s3": 43,
+   "none_fb": 50,
+   "u_s1": 9
+  },
+  "e8_Lt4": {
+   "u_s2": 20,
+   "u_s3": 44,
+   "u_s1": 54,
+   "none_fb": 2
+  },
+  "e8_P4": {
+   "u_s3": 17,
+   "none_fb": 65,
+   "u_s2": 24,
+   "u_s1": 14
+  },
+  "e8_C4": {
+   "u_s3": 11,
+   "none_fb": 98,
+   "u_s1": 8,
+   "u_s2": 3
+  },
+  "e8_L5": {
+   "u_s4": 27,
+   "u_s3": 37,
+   "u_s2": 14,
+   "none_fb": 34,
+   "u_s1": 8
+  },
+  "e8_Lt5": {
+   "u_s4": 27,
+   "u_s3": 37,
+   "u_s2": 14,
+   "u_s1": 40,
+   "none_fb": 2
+  },
+  "e8_P5": {
+   "u_s3": 16,
+   "none_fb": 63,
+   "u_s2": 24,
+   "u_s1": 12,
+   "u_s4": 5
+  },
+  "e8_C5": {
+   "u_s3": 9,
+   "none_fb": 100,
+   "u_s2": 4,
+   "u_s1": 7
+  }
+ },
+ "descriptives": {
+  "none": {
+   "words_per_window": 84.65,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": 7,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": null
+  },
+  "active_only": {
+   "words_per_window": 52.97,
+   "low_logprob_windows": 49,
+   "nonfinite_logprob_windows": 8,
+   "nonfinite_any_constituent": 8,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": null
+  },
+  "accumulate_60m": {
+   "words_per_window": 35.74,
+   "low_logprob_windows": 64,
+   "nonfinite_logprob_windows": 13,
+   "nonfinite_any_constituent": 13,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": null
+  },
+  "none_fb": {
+   "words_per_window": 84.19,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": 7,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 1.075,
+   "model_passes_per_window_R": 1.038,
+   "model_passes_per_window_R_weighted": 1.038,
+   "recorded_seconds_per_window": null
+  },
+  "active_only_fb": {
+   "words_per_window": 71.88,
+   "low_logprob_windows": 14,
+   "nonfinite_logprob_windows": 30,
+   "nonfinite_any_constituent": 30,
+   "model_passes_per_window": 2.383,
+   "model_passes_per_window_R": 2.15,
+   "model_passes_per_window_R_weighted": 2.153,
+   "recorded_seconds_per_window": null
+  },
+  "fp32_none": {
+   "words_per_window": 83.48,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": 8,
+   "nonfinite_any_constituent": 8,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 22.1
+  },
+  "fp32_active_only": {
+   "words_per_window": 50.98,
+   "low_logprob_windows": 51,
+   "nonfinite_logprob_windows": 8,
+   "nonfinite_any_constituent": 8,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 18.63
+  },
+  "fp32_accumulate_60m": {
+   "words_per_window": 36.38,
+   "low_logprob_windows": 62,
+   "nonfinite_logprob_windows": 14,
+   "nonfinite_any_constituent": 14,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 22.15
+  },
+  "u_s1": {
+   "words_per_window": 90.08,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": 7,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 9.98
+  },
+  "u_s2": {
+   "words_per_window": 83.46,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": 7,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 9.55
+  },
+  "u_s3": {
+   "words_per_window": 93.47,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": 7,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 11.68
+  },
+  "u_s4": {
+   "words_per_window": 91.04,
+   "low_logprob_windows": 2,
+   "nonfinite_logprob_windows": 10,
+   "nonfinite_any_constituent": 10,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 11.46
+  },
+  "turbo_none": {
+   "words_per_window": 91.08,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": 0,
+   "nonfinite_any_constituent": 0,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 4.1
+  },
+  "turbo_active_only": {
+   "words_per_window": 103.48,
+   "low_logprob_windows": 1,
+   "nonfinite_logprob_windows": 3,
+   "nonfinite_any_constituent": 3,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 4.89
+  },
+  "turbo_accumulate_60m": {
+   "words_per_window": 100.48,
+   "low_logprob_windows": 4,
+   "nonfinite_logprob_windows": 1,
+   "nonfinite_any_constituent": 1,
+   "model_passes_per_window": 1.0,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 4.69
+  },
+  "turbo_none_fb": {
+   "words_per_window": 90.42,
+   "low_logprob_windows": 1,
+   "nonfinite_logprob_windows": 0,
+   "nonfinite_any_constituent": 0,
+   "model_passes_per_window": 1.042,
+   "model_passes_per_window_R": 1.0,
+   "model_passes_per_window_R_weighted": 1.0,
+   "recorded_seconds_per_window": 4.22
+  },
+  "turbo_active_only_fb": {
+   "words_per_window": 92.09,
+   "low_logprob_windows": 3,
+   "nonfinite_logprob_windows": 3,
+   "nonfinite_any_constituent": 3,
+   "model_passes_per_window": 1.442,
+   "model_passes_per_window_R": 1.488,
+   "model_passes_per_window_R_weighted": 1.488,
+   "recorded_seconds_per_window": 6.06
+  },
+  "gate_g2_fb": {
+   "words_per_window": 93.67,
+   "low_logprob_windows": 2,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 34,
+   "model_passes_per_window": 3.458,
+   "model_passes_per_window_R": 3.188,
+   "model_passes_per_window_R_weighted": 3.191,
+   "recorded_seconds_per_window": null
+  },
+  "gate_g1_d0_turbo": {
+   "words_per_window": 95.73,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 3,
+   "model_passes_per_window": 1.2,
+   "model_passes_per_window_R": 1.225,
+   "model_passes_per_window_R_weighted": 1.225,
+   "recorded_seconds_per_window": 5.77
+  },
+  "gate_g2_d0_turbo": {
+   "words_per_window": 106.73,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 3,
+   "model_passes_per_window": 2.0,
+   "model_passes_per_window_R": 2.0,
+   "model_passes_per_window_R_weighted": 2.0,
+   "recorded_seconds_per_window": 8.99
+  },
+  "gate_g2_fb_turbo": {
+   "words_per_window": 97.7,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 3,
+   "model_passes_per_window": 2.483,
+   "model_passes_per_window_R": 2.488,
+   "model_passes_per_window_R_weighted": 2.488,
+   "recorded_seconds_per_window": 10.28
+  },
+  "e8_L2": {
+   "words_per_window": 90.62,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 2.075,
+   "model_passes_per_window_R": 2.038,
+   "model_passes_per_window_R_weighted": 2.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_Lt2": {
+   "words_per_window": 90.62,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 2.075,
+   "model_passes_per_window_R": 2.038,
+   "model_passes_per_window_R_weighted": 2.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_P2": {
+   "words_per_window": 84.75,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 2.075,
+   "model_passes_per_window_R": 2.038,
+   "model_passes_per_window_R_weighted": 2.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_C2": {
+   "words_per_window": 84.19,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 2.075,
+   "model_passes_per_window_R": 2.038,
+   "model_passes_per_window_R_weighted": 2.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_L3": {
+   "words_per_window": 91.52,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 3.075,
+   "model_passes_per_window_R": 3.038,
+   "model_passes_per_window_R_weighted": 3.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_Lt3": {
+   "words_per_window": 91.52,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 3.075,
+   "model_passes_per_window_R": 3.038,
+   "model_passes_per_window_R_weighted": 3.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_P3": {
+   "words_per_window": 84.82,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 3.075,
+   "model_passes_per_window_R": 3.038,
+   "model_passes_per_window_R_weighted": 3.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_C3": {
+   "words_per_window": 87.0,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 3.075,
+   "model_passes_per_window_R": 3.038,
+   "model_passes_per_window_R_weighted": 3.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_L4": {
+   "words_per_window": 96.89,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 4.075,
+   "model_passes_per_window_R": 4.037,
+   "model_passes_per_window_R_weighted": 4.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_Lt4": {
+   "words_per_window": 96.89,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 4.075,
+   "model_passes_per_window_R": 4.037,
+   "model_passes_per_window_R_weighted": 4.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_P4": {
+   "words_per_window": 85.82,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 4.075,
+   "model_passes_per_window_R": 4.037,
+   "model_passes_per_window_R_weighted": 4.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_C4": {
+   "words_per_window": 89.46,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 7,
+   "model_passes_per_window": 4.075,
+   "model_passes_per_window_R": 4.037,
+   "model_passes_per_window_R_weighted": 4.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_L5": {
+   "words_per_window": 100.42,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 10,
+   "model_passes_per_window": 5.075,
+   "model_passes_per_window_R": 5.038,
+   "model_passes_per_window_R_weighted": 5.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_Lt5": {
+   "words_per_window": 100.42,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 10,
+   "model_passes_per_window": 5.075,
+   "model_passes_per_window_R": 5.038,
+   "model_passes_per_window_R_weighted": 5.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_P5": {
+   "words_per_window": 86.01,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 10,
+   "model_passes_per_window": 5.075,
+   "model_passes_per_window_R": 5.038,
+   "model_passes_per_window_R_weighted": 5.038,
+   "recorded_seconds_per_window": null
+  },
+  "e8_C5": {
+   "words_per_window": 89.78,
+   "low_logprob_windows": 0,
+   "nonfinite_logprob_windows": null,
+   "nonfinite_any_constituent": 10,
+   "model_passes_per_window": 5.075,
+   "model_passes_per_window_R": 5.038,
+   "model_passes_per_window_R_weighted": 5.038,
+   "recorded_seconds_per_window": null
+  }
+ },
+ "timing_subset": {
+  "none_seconds": 6.889,
+  "none_fb_seconds": 6.779,
+  "active_fb_seconds": 12.849,
+  "none_fb_attempts": 1.0,
+  "active_fb_attempts": 2.9
+ },
+ "timing_subset_not_reproducing": 4,
+ "decoding_cost": {
+  "fp32_none.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 2652.2
+  },
+  "fp32_active_only.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 2235.8
+  },
+  "fp32_accumulate_60m.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 2658.3
+  },
+  "u_s1.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 1197.1
+  },
+  "u_s2.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 1146.2
+  },
+  "u_s3.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 1401.2
+  },
+  "u_s4.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 1375.2
+  },
+  "turbo_none.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 492.3
+  },
+  "turbo_active_only.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 586.9
+  },
+  "turbo_accumulate_60m.jsonl": {
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused": 0,
+   "model_passes": 120,
+   "decode_seconds_recorded": 562.2
+  },
+  "turbo_none_fb.jsonl": {
+   "top_level_decode_calls": 1,
+   "cached": 0,
+   "reused": 119,
+   "model_passes": 125,
+   "decode_seconds_recorded": 506.5
+  },
+  "turbo_active_only_fb.jsonl": {
+   "top_level_decode_calls": 24,
+   "cached": 0,
+   "reused": 96,
+   "model_passes": 173,
+   "decode_seconds_recorded": 727.6
+  }
+ }
+}

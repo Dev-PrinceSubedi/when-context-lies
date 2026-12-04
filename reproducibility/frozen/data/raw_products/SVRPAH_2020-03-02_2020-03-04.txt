@@ -1,0 +1,933 @@
+
+713 
+WUUS53 KPAH 030633
+SVRPAH
+KYC035-157-221-030700-
+/O.NEW.KPAH.SV.W.0027.200303T0633Z-200303T0700Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+1233 AM CST Tue Mar 3 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Calloway County in western Kentucky...
+  Southeastern Marshall County in western Kentucky...
+  Southwestern Trigg County in western Kentucky...
+
+* Until 100 AM CST.
+
+* At 1232 AM CST, a severe thunderstorm was located 8 miles north of
+  Murray, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Murray, Land Between The Lakes Area, Canton, Hardin, Aurora and
+  Linton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will send your report to the National Weather Service
+office in Paducah.
+
+&&
+
+LAT...LON 3664 8832 3682 8830 3686 8791 3667 8791
+      3668 8807 3666 8807 3663 8806
+TIME...MOT...LOC 0632Z 260DEG 46KT 3673 8828 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+SP
+
+
+
+430 
+WUUS53 KPAH 030613
+SVRPAH
+KYC035-083-157-030645-
+/O.NEW.KPAH.SV.W.0026.200303T0613Z-200303T0645Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+1213 AM CST Tue Mar 3 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Northwestern Calloway County in western Kentucky...
+  Southwestern Marshall County in western Kentucky...
+  Central Graves County in western Kentucky...
+
+* Until 1245 AM CST.
+
+* At 1212 AM CST, a severe thunderstorm was located near Sedalia, or 
+  near Mayfield, moving east at 40 mph. Another severe storm was 
+  located just east of Fancy Farm.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Murray, Mayfield, Benton, Hardin, Kirksey and Brewers. 
+
+This includes Interstate 69 in Kentucky between Mile Markers 18 and
+42.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3665 8872 3685 8874 3687 8830 3663 8829
+TIME...MOT...LOC 0612Z 263DEG 36KT 3669 8860 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+SP
+
+
+
+518 
+WUUS53 KPAH 030510
+SVRPAH
+MOC133-143-030545-
+/O.NEW.KPAH.SV.W.0025.200303T0510Z-200303T0545Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+1110 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Central Mississippi County in southeastern Missouri...
+  Northeastern New Madrid County in southeastern Missouri...
+
+* Until 1145 PM CST.
+
+* At 1110 PM CST, a severe thunderstorm was located near East
+  Prairie, moving east at 50 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Charleston, East Prairie, Miner, Wyatt, Anniston and Wilson City. 
+
+This includes the following highways...
+ Interstate 57 in Missouri between Mile Markers 2 and 3, and between
+Mile Markers 10 and 11.
+ Interstate 55 between Mile Markers 57 and 66.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will send your report to the National Weather Service
+office in Paducah.
+
+&&
+
+LAT...LON 3674 8955 3687 8955 3688 8951 3689 8950
+      3694 8911 3689 8911 3686 8913 3685 8914
+      3684 8918 3680 8917 3679 8913 3675 8913
+      3676 8917 3674 8920
+TIME...MOT...LOC 0510Z 267DEG 42KT 3682 8946 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+SP
+
+
+
+039 
+WUUS53 KPAH 030332
+SVRPAH
+ILC127-151-KYC007-039-083-105-139-145-157-030415-
+/O.NEW.KPAH.SV.W.0024.200303T0332Z-200303T0415Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+932 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Massac County in southern Illinois...
+  Southeastern Pope County in southern Illinois...
+  Southern Livingston County in western Kentucky...
+  Western Marshall County in western Kentucky...
+  Northeastern Hickman County in western Kentucky...
+  Carlisle County in western Kentucky...
+  McCracken County in western Kentucky...
+  Ballard County in western Kentucky...
+  Northern Graves County in western Kentucky...
+
+* Until 1015 PM CST.
+
+* At 932 PM CST, severe thunderstorms were located along a line
+  extending from 6 miles southeast of Karnak to near Bardwell to near
+  Wyatt, moving east at 45 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Paducah, Mayfield, Metropolis, Calvert City, La Center, Bardwell,
+  Wickliffe, Reidland, Lone Oak, Brookport, Barlow, Barkley Regional
+  Airport, Ledbetter, West Paducah, Lovelaceville, Kevil, Joppa,
+  Arlington, Smithland and Lowes.
+
+This includes the following highways...
+ Interstate 24 in Kentucky between Mile Markers 1 and 23.
+ Interstate 24 in Illinois between Mile Markers 30 and 38.
+ Interstate 69 in Kentucky between Mile Markers 24 and 38.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...western Kentucky...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3678 8912 3679 8912 3680 8917 3684 8918
+      3685 8914 3694 8910 3697 8910 3722 8894
+      3723 8893 3726 8892 3725 8827 3675 8846
+TIME...MOT...LOC 0332Z 278DEG 39KT 3725 8888 3693 8895 3689 8926 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+PS
+
+
+
+982 
+WUUS53 KPAH 030304
+SVRPAH
+ILC003-153-KYC007-039-145-MOC133-201-030345-
+/O.NEW.KPAH.SV.W.0023.200303T0304Z-200303T0345Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+904 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Pulaski County in southern Illinois...
+  Alexander County in southern Illinois...
+  Carlisle County in western Kentucky...
+  Northwestern McCracken County in western Kentucky...
+  Ballard County in western Kentucky...
+  Northern Mississippi County in southeastern Missouri...
+  Southeastern Scott County in southeastern Missouri...
+
+* Until 945 PM CST.
+
+* At 904 PM CST, severe thunderstorms were located along a line
+  extending from near Tamms to near Horseshoe Lake Conservation Area
+  to near Bertrand, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Charleston, Cairo, La Center, Miner, Bardwell, Wickliffe, Bertrand,
+  Mounds, Barlow, Tamms, Mound City, Wyatt, Olive Branch, Horseshoe
+  Lake Conservation Area, Ullin, Kevil, Olmsted, Arlington, New Grand
+  Chain and Pulaski.
+
+This includes the following highways...
+ Interstate 57 in Illinois between Mile Markers 1 and 19.
+ Interstate 57 in Missouri between Mile Markers 3 and 21.
+ Interstate 55 between Mile Markers 68 and 71.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...western Kentucky...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3691 8959 3706 8938 3733 8937 3733 8934
+      3727 8894 3698 8883 3677 8897
+TIME...MOT...LOC 0304Z 268DEG 47KT 3727 8931 3706 8932 3696 8946 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+PS
+
+
+
+422 
+WUUS53 KPAH 030256
+SVRPAH
+MOC023-181-030345-
+/O.NEW.KPAH.SV.W.0022.200303T0256Z-200303T0345Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+856 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Ripley County in southeastern Missouri...
+  Southern Butler County in southeastern Missouri...
+
+* Until 945 PM CST.
+
+* At 856 PM CST, a severe thunderstorm was located over Oxly, or 7
+  miles east of Doniphan, moving east at 35 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Naylor, Neelyville, Qulin, Harviell, Oxly and Fairdealing. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3650 9079 3667 9081 3673 9016 3669 9014
+      3668 9015 3666 9014 3666 9015 3664 9014
+      3660 9018 3655 9018 3654 9021 3650 9022
+TIME...MOT...LOC 0256Z 266DEG 31KT 3659 9070 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+683 
+WUUS53 KPAH 030208
+SVRPAH
+MOC017-031-201-207-030300-
+/O.NEW.KPAH.SV.W.0021.200303T0208Z-200303T0300Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+808 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Bollinger County in southeastern Missouri...
+  Scott County in southeastern Missouri...
+  Northeastern Stoddard County in southeastern Missouri...
+  Southwestern Cape Girardeau County in southeastern Missouri...
+
+* Until 900 PM CST.
+
+* At 808 PM CST, a severe thunderstorm was located over Advance,
+  moving east at 30 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Sikeston, Chaffee, Bloomfield, Advance, Oran, Miner, Benton,
+  Morley, Kelso, Bell City, Hay-Wood City, Vanduser, Blodgett,
+  Diehlstadt, Commerce and Lambert.
+
+This includes the following highways...
+ Interstate 57 in Missouri between Mile Markers 1 and 2.
+ Interstate 55 between Mile Markers 66 and 88.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3689 9011 3715 9004 3721 8947 3714 8943
+      3710 8938 3705 8939 3701 8931 3700 8937
+      3697 8937 3697 8941 3694 8943 3694 8946
+      3691 8947 3691 8950 3688 8950 3687 8952
+      3686 8961
+TIME...MOT...LOC 0208Z 263DEG 28KT 3709 8986 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+PS
+
+
+
+891 
+WUUS53 KPAH 030207
+SVRPAH
+ILC003-181-MOC031-201-030245-
+/O.NEW.KPAH.SV.W.0020.200303T0207Z-200303T0245Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+807 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Union County in southern Illinois...
+  Northwestern Alexander County in southern Illinois...
+  North central Scott County in southeastern Missouri...
+  Central Cape Girardeau County in southeastern Missouri...
+
+* Until 845 PM CST.
+
+* At 806 PM CST, a severe thunderstorm was located near Burfordville,
+  or near Bollinger Mill State Historic Site, moving east at 30 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Cape Girardeau, Jackson, Scott City, Bollinger Mill State Historic
+  Site, Gordonville, Dutchtown, Burfordville, Millersville, Thebes
+  and East Cape Girardeau.
+
+This includes Interstate 55 between Mile Markers 90 and 108.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3730 8985 3748 8981 3742 8932 3716 8939
+TIME...MOT...LOC 0206Z 283DEG 26KT 3738 8974 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DRS
+
+
+
+986 
+WUUS53 KPAH 030144
+SVRPAH
+MOC223-030230-
+/O.NEW.KPAH.SV.W.0019.200303T0144Z-200303T0230Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+744 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Wayne County in southeastern Missouri...
+
+* Until 830 PM CST.
+
+* At 743 PM CST, a severe thunderstorm was located near Greenville,
+  moving east at 35 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Greenville and Shook. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3718 9046 3716 9022 3709 9022 3708 9011
+      3704 9011 3704 9015 3701 9015 3701 9017
+      3699 9017 3699 9018 3698 9019 3698 9020
+      3697 9020 3696 9022 3700 9048
+TIME...MOT...LOC 0143Z 273DEG 31KT 3709 9038 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+PS
+
+
+
+880 
+WUUS53 KPAH 030113
+SVRPAH
+KYC033-047-107-030200-
+/O.NEW.KPAH.SV.W.0018.200303T0113Z-200303T0200Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+713 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Northwestern Christian County in south central Kentucky...
+  Caldwell County in western Kentucky...
+  Southwestern Hopkins County in northwestern Kentucky...
+
+* Until 800 PM CST.
+
+* At 713 PM CST, a severe thunderstorm was located over Princeton,
+  moving east at 30 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Princeton, Dawson Springs, Farmersville and Hawkins. 
+
+This includes Interstate 69 in Kentucky between Mile Markers 74 and
+98.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western, south
+central and northwestern Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will send your report to the National Weather Service
+office in Paducah.
+
+&&
+
+LAT...LON 3698 8761 3699 8771 3700 8773 3699 8775
+      3701 8793 3713 8802 3722 8801 3720 8758
+TIME...MOT...LOC 0113Z 273DEG 27KT 3712 8786 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+091 
+WUUS53 KPAH 030026
+SVRPAH
+KYC033-055-139-143-030115-
+/O.NEW.KPAH.SV.W.0017.200303T0026Z-200303T0115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+626 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Livingston County in western Kentucky...
+  South central Crittenden County in western Kentucky...
+  Western Caldwell County in western Kentucky...
+  Northern Lyon County in western Kentucky...
+
+* Until 715 PM CST.
+
+* At 626 PM CST, a severe thunderstorm was located near Calvert City,
+  moving east at 30 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Princeton, Eddyville, Creswell, Farmersville, Kuttawa, Fredonia,
+  Smithland and Dycusburg.
+
+This includes the following highways...
+ Interstate 24 in Kentucky between Mile Markers 31 and 46.
+ Interstate 69 in Kentucky between Mile Markers 68 and 80.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3706 8834 3707 8836 3705 8840 3705 8844
+      3708 8843 3716 8843 3719 8844 3730 8791
+      3704 8786 3704 8829
+TIME...MOT...LOC 0026Z 261DEG 28KT 3712 8833 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+806 
+WUUS53 KPAH 030005
+SVRPAH
+MOC023-035-223-030045-
+/O.NEW.KPAH.SV.W.0016.200303T0005Z-200303T0045Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+605 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Eastern Carter County in southeastern Missouri...
+  Southwestern Wayne County in southeastern Missouri...
+  Northwestern Butler County in southeastern Missouri...
+
+* Until 645 PM CST.
+
+* At 605 PM CST, a severe thunderstorm was located over Hunter, or 11
+  miles southeast of Van Buren, moving east at 20 mph.
+
+  HAZARD...Quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Damage to vehicles is expected.
+
+* Locations impacted include...
+  Greenville, Ellsinore, Williamsville, Hunter, Brush Arbor and Mill
+  Spring.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3684 9092 3696 9099 3718 9045 3693 9034
+TIME...MOT...LOC 0005Z 255DEG 17KT 3691 9084 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+PS
+
+
+
+155 
+WUUS53 KPAH 022353
+SVRPAH
+ILC127-151-KYC139-145-030030-
+/O.NEW.KPAH.SV.W.0015.200302T2353Z-200303T0030Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+553 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Massac County in southern Illinois...
+  Southeastern Pope County in southern Illinois...
+  Central Livingston County in western Kentucky...
+  Northeastern McCracken County in western Kentucky...
+
+* Until 630 PM CST.
+
+* At 552 PM CST, a severe thunderstorm was located over Brookport, or
+  near Paducah, moving east at 30 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...At 5:50 PM trained weather spotters reported heavy dime 
+           to quarter size hail covering the ground across western 
+           McCracken County, KY. 
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Paducah, Metropolis, Brookport, Smithland and Hamletsburg. 
+
+This includes the following highways...
+ Interstate 24 in Kentucky between Mile Markers 1 and 4.
+ Interstate 24 in Illinois between Mile Markers 36 and 38.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3708 8871 3717 8872 3728 8827 3708 8825
+TIME...MOT...LOC 2352Z 261DEG 25KT 3713 8863 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+465 
+WUUS53 KPAH 022313
+SVRPAH
+ILC127-KYC007-145-030000-
+/O.NEW.KPAH.SV.W.0014.200302T2313Z-200303T0000Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+513 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  South central Massac County in southern Illinois...
+  Central McCracken County in western Kentucky...
+  Central Ballard County in western Kentucky...
+
+* Until 600 PM CST.
+
+* At 512 PM CST, a severe thunderstorm was located over La Center,
+  moving east at 30 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Paducah, Metropolis, La Center, Lone Oak, Brookport, Barlow,
+  Barkley Regional Airport, West Paducah and Kevil.
+
+This includes the following highways...
+ Interstate 24 in Kentucky between Mile Markers 1 and 11.
+ Interstate 24 in Illinois between Mile Markers 35 and 38.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3704 8905 3715 8905 3720 8860 3699 8858
+TIME...MOT...LOC 2312Z 266DEG 25KT 3708 8894 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+912 
+WUUS53 KPAH 022228
+SVRPAH
+ILC003-153-KYC007-MOC133-022315-
+/O.NEW.KPAH.SV.W.0013.200302T2228Z-200302T2315Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Paducah KY
+428 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Severe Thunderstorm Warning for...
+  Central Pulaski County in southern Illinois...
+  Southeastern Alexander County in southern Illinois...
+  Ballard County in western Kentucky...
+  Northeastern Mississippi County in southeastern Missouri...
+
+* Until 515 PM CST.
+
+* At 428 PM CST, a severe thunderstorm was located near Horseshoe
+  Lake Conservation Area, or near Cairo, moving east at 25 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Cairo, La Center, Mounds, Barlow, Mound City, Karnak, Horseshoe
+  Lake Conservation Area, Kevil, Olmsted and New Grand Chain.
+
+This includes the following highways...
+ Interstate 57 in Illinois between Mile Markers 1 and 13.
+ Interstate 57 in Missouri between Mile Markers 17 and 21.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3701 8935 3701 8931 3704 8938 3706 8939
+      3709 8938 3711 8939 3730 8897 3699 8883
+      3696 8932
+TIME...MOT...LOC 2228Z 253DEG 20KT 3704 8928 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+

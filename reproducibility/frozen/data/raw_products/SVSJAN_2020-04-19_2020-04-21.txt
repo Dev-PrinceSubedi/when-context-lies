@@ -1,0 +1,3832 @@
+
+612 
+WWUS54 KJAN 200105
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+805 PM CDT Sun Apr 19 2020
+
+MSC073-200114-
+/O.CAN.KJAN.TO.W.0044.000000T0000Z-200420T0115Z/
+Lamar MS-
+805 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR EAST CENTRAL LAMAR COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 900 PM CDT for southeastern
+Mississippi.
+
+LAT...LON 3128 8935 3131 8915 3118 8915 3115 8935
+TIME...MOT...LOC 0104Z 257DEG 41KT 3121 8925 
+
+$$
+
+MSC035-200115-
+/O.CON.KJAN.TO.W.0044.000000T0000Z-200420T0115Z/
+Forrest MS-
+805 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 815 PM CDT FOR EAST
+CENTRAL FORREST COUNTY...
+    
+At 804 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Mclaurin, or 7 miles southeast of Hattiesburg,
+moving east at 45 mph.
+
+HAZARD...Tornado and half dollar size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+east central Forrest County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3128 8935 3131 8915 3118 8915 3115 8935
+TIME...MOT...LOC 0104Z 257DEG 41KT 3121 8925 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+DC
+
+
+
+566 
+WWUS54 KJAN 200100
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+800 PM CDT Sun Apr 19 2020
+
+MSC091-200115-
+/O.CON.KJAN.SV.W.0174.000000T0000Z-200420T0115Z/
+Marion MS-
+800 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 815 PM CDT
+FOR SOUTHERN MARION COUNTY...
+
+At 759 PM CDT, a severe thunderstorm was located over Pickwick, or
+just south of Columbia, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Pineburr around 810 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 900 PM CDT for south central
+and southeastern Mississippi.
+
+LAT...LON 3107 8984 3108 8992 3109 8992 3109 8993
+      3111 8993 3111 8994 3113 8994 3113 8996
+      3119 8997 3126 8965 3105 8965 3104 8984
+TIME...MOT...LOC 0059Z 258DEG 48KT 3116 8983 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+280 
+WWUS54 KJAN 200058
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+758 PM CDT Sun Apr 19 2020
+
+MSC073-200108-
+/O.CAN.KJAN.SV.W.0175.000000T0000Z-200420T0115Z/
+Lamar MS-
+758 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN LAMAR COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 900 PM CDT for southeastern
+Mississippi.
+
+LAT...LON 3144 8923 3143 8914 3131 8915 3128 8935
+      3144 8935
+TIME...MOT...LOC 0058Z 249DEG 41KT 3134 8925 
+
+$$
+
+MSC035-200115-
+/O.CON.KJAN.SV.W.0175.000000T0000Z-200420T0115Z/
+Forrest MS-
+758 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 815 PM CDT
+FOR NORTHEASTERN FORREST COUNTY...
+
+At 758 PM CDT, a severe thunderstorm was located over Petal, moving
+east at 45 mph.
+
+HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+SOURCE...Trained weather spotters.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+This severe storm will be near...
+  Macedonia around 805 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 900 PM CDT for southeastern
+Mississippi.
+
+LAT...LON 3144 8923 3143 8914 3131 8915 3128 8935
+      3144 8935
+TIME...MOT...LOC 0058Z 249DEG 41KT 3134 8925 
+
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+856 
+WWUS54 KJAN 200056
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+756 PM CDT Sun Apr 19 2020
+
+MSC035-073-200115-
+/O.CON.KJAN.TO.W.0044.000000T0000Z-200420T0115Z/
+Forrest MS-Lamar MS-
+756 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 815 PM CDT FOR EAST
+CENTRAL FORREST AND EAST CENTRAL LAMAR COUNTIES...
+    
+At 755 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Purvis, or 9 miles south of West Hattiesburg, moving
+east at 55 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation. This storm has had a history of 
+         tornadic damage.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Mclaurin around 805 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3109 8939 3127 8938 3131 8915 3112 8915
+TIME...MOT...LOC 0055Z 258DEG 49KT 3118 8936 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+DC
+
+
+
+497 
+WWUS54 KJAN 200040
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+740 PM CDT Sun Apr 19 2020
+
+MSC091-200049-
+/O.CAN.KJAN.TO.W.0043.000000T0000Z-200420T0100Z/
+Marion MS-
+740 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN MARION COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 900 PM CDT for southeastern
+Mississippi.
+
+LAT...LON 3106 8965 3123 8965 3124 8935 3110 8935
+TIME...MOT...LOC 0039Z 259DEG 49KT 3114 8957 
+
+$$
+
+MSC073-200100-
+/O.CON.KJAN.TO.W.0043.000000T0000Z-200420T0100Z/
+Lamar MS-
+740 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR CENTRAL
+LAMAR COUNTY...
+        
+At 739 PM CDT, a confirmed large and extremely dangerous tornado was
+located near Baxterville, or 15 miles northeast of Sandy Hook, moving
+east at 55 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Purvis around 750 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3106 8965 3123 8965 3124 8935 3110 8935
+TIME...MOT...LOC 0039Z 259DEG 49KT 3114 8957 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.50IN
+
+$$
+
+DC
+
+
+
+012 
+WWUS54 KJAN 200030
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+730 PM CDT Sun Apr 19 2020
+
+MSC073-091-200100-
+/O.CON.KJAN.TO.W.0043.000000T0000Z-200420T0100Z/
+Marion MS-Lamar MS-
+730 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR
+SOUTHEASTERN MARION AND SOUTHERN LAMAR COUNTIES...
+        
+At 730 PM CDT, a confirmed large and extremely dangerous tornado was
+located over Pinebur, or 7 miles northeast of Sandy Hook, moving east
+at 45 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Baxterville around 740 PM CDT.
+  Pine Ridge around 750 PM CDT.
+  Purvis around 755 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3101 8950 3101 8955 3100 8955 3100 8983
+      3107 8984 3108 8992 3113 8992 3122 8989
+      3124 8935 3101 8935 3101 8942 3098 8943
+      3098 8947
+TIME...MOT...LOC 0030Z 264DEG 41KT 3111 8972 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.50IN
+
+$$
+
+DC
+
+
+
+818 
+WWUS54 KJAN 200023
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+723 PM CDT Sun Apr 19 2020
+
+MSC073-091-200100-
+/O.CON.KJAN.TO.W.0043.000000T0000Z-200420T0100Z/
+Marion MS-Lamar MS-
+723 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR SOUTHERN
+MARION AND SOUTHERN LAMAR COUNTIES...
+        
+At 722 PM CDT, a confirmed large and extremely dangerous tornado was
+located near Pickwick, or near Sandy Hook, moving east at 45 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Pinebur around 730 PM CDT.
+  Baxterville around 740 PM CDT.
+  Purvis and Pine Ridge around 750 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3101 8950 3101 8955 3100 8955 3100 8983
+      3107 8984 3108 8992 3113 8994 3113 9001
+      3117 9001 3118 9003 3122 9003 3124 8935
+      3101 8935 3101 8942 3098 8943 3098 8947
+TIME...MOT...LOC 0022Z 264DEG 41KT 3110 8980 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.50IN
+
+$$
+
+DC
+
+
+
+865 
+WWUS54 KJAN 200016
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+716 PM CDT Sun Apr 19 2020
+
+MSC073-091-200100-
+/O.CON.KJAN.TO.W.0043.000000T0000Z-200420T0100Z/
+Marion MS-Lamar MS-
+716 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR MARION
+AND LAMAR COUNTIES...
+        
+At 715 PM CDT, a confirmed large and extremely dangerous tornado was
+located near Pickwick, or near Sandy Hook, moving east at 40 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Sandy Hook around 720 PM CDT.
+  Pinebur around 730 PM CDT.
+  Baxterville around 740 PM CDT.
+  Purvis and Pine Ridge around 745 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3101 8950 3101 8955 3100 8955 3100 8983
+      3107 8984 3108 8992 3113 8994 3113 9001
+      3117 9001 3118 9003 3128 9004 3134 8935
+      3101 8935 3101 8942 3098 8943 3098 8947
+TIME...MOT...LOC 0015Z 266DEG 37KT 3110 8988 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.50IN
+
+$$
+
+DC
+
+
+
+640 
+WWUS54 KJAN 200010
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+710 PM CDT Sun Apr 19 2020
+
+MSC073-091-200100-
+/O.CON.KJAN.TO.W.0043.000000T0000Z-200420T0100Z/
+Marion MS-Lamar MS-
+710 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR MARION
+AND LAMAR COUNTIES...
+    
+At 709 PM CDT, a large and extremely dangerous tornado was located
+over Dexter, or 7 miles south of Kokomo, moving east at 50 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Sandy Hook and Pickwick around 720 PM CDT.
+  Pinebur around 730 PM CDT.
+  Baxterville around 735 PM CDT.
+  Purvis and Pine Ridge around 745 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is developing. To protect your life, TAKE COVER NOW! Move to
+a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3101 8950 3101 8955 3100 8955 3100 8983
+      3107 8984 3108 8992 3113 8994 3113 9001
+      3117 9001 3118 9003 3128 9004 3134 8935
+      3101 8935 3101 8942 3098 8943 3098 8947
+TIME...MOT...LOC 0009Z 265DEG 43KT 3110 8996 
+
+TORNADO...RADAR INDICATED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.50IN
+
+$$
+
+DC
+
+
+
+866 
+WWUS54 KJAN 192346
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+646 PM CDT Sun Apr 19 2020
+
+MSC037-085-200000-
+/O.CON.KJAN.SV.W.0173.000000T0000Z-200420T0000Z/
+Lincoln MS-Franklin MS-
+646 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 700 PM CDT
+FOR SOUTHERN LINCOLN AND EAST CENTRAL FRANKLIN COUNTIES...
+
+At 646 PM CDT, a severe thunderstorm was located near Center Point,
+or 11 miles northwest of Mccomb, moving northeast at 50 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Bogue Chitto around 655 PM CDT.
+  Enterprise around 700 PM CDT.
+  Ruth around 705 PM CDT.
+  East Lincoln around 710 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+A Tornado Watch remains in effect until 900 PM CDT for south central
+and southwestern Mississippi.
+
+LAT...LON 3135 9068 3147 9068 3152 9024 3135 9024
+TIME...MOT...LOC 2346Z 241DEG 43KT 3138 9057 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+399 
+WWUS54 KJAN 192330
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+630 PM CDT Sun Apr 19 2020
+
+MSC037-085-200000-
+/O.CON.KJAN.SV.W.0173.000000T0000Z-200420T0000Z/
+Lincoln MS-Franklin MS-
+630 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 700 PM CDT
+FOR SOUTHERN LINCOLN AND EAST CENTRAL FRANKLIN COUNTIES...
+
+At 630 PM CDT, a severe thunderstorm was located over Center Point,
+or 12 miles northwest of Mccomb, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Bogue Chitto around 640 PM CDT.
+  Enterprise around 645 PM CDT.
+  Ruth around 650 PM CDT.
+  East Lincoln around 655 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for south central
+and southwestern Mississippi.
+
+LAT...LON 3135 9068 3147 9068 3152 9024 3135 9024
+TIME...MOT...LOC 2330Z 250DEG 37KT 3140 9057 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+768 
+WWUS54 KJAN 192314 RRA
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+614 PM CDT Sun Apr 19 2020
+
+MSC037-192330-
+/O.CON.KJAN.SV.W.0172.000000T0000Z-200419T2330Z/
+Franklin MS-
+614 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR SOUTHEASTERN FRANKLIN COUNTY...
+
+At 613 PM CDT, a severe thunderstorm was located over Little Springs,
+or 17 miles north of Liberty, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of
+southeastern Franklin County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for south central
+and southwestern Mississippi.
+
+LAT...LON 3144 9091 3147 9063 3135 9063 3135 9094
+TIME...MOT...LOC 2313Z 248DEG 37KT 3141 9075 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+513 
+WWUS54 KJAN 192314
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+614 PM CDT Sun Apr 19 2020
+
+LAC107-192330-
+/O.CON.KJAN.SV.W.0171.000000T0000Z-200419T2330Z/
+Tensas LA-
+614 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR CENTRAL TENSAS PARISH...
+
+At 614 PM CDT, severe thunderstorms were located along a line
+extending from Somerset to near Lake Bruin to near Spokane, moving
+east at 60 mph.
+
+HAZARD...60 mph wind gusts and nickel size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe thunderstorms will remain over mainly rural areas of
+central Tensas Parish.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and southwestern and west central Mississippi.
+
+LAT...LON 3224 9112 3220 9116 3214 9117 3211 9103
+      3208 9108 3205 9108 3208 9114 3206 9116
+      3201 9108 3197 9118 3186 9127 3181 9126
+      3186 9130 3185 9134 3173 9138 3176 9142
+      3221 9127 3221 9124
+TIME...MOT...LOC 2314Z 261DEG 53KT 3218 9121 3197 9121 3173 9139 
+
+HAIL...0.88IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+532 
+WWUS54 KJAN 192306
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+606 PM CDT Sun Apr 19 2020
+
+LAC025-029-041-192315-
+/O.CAN.KJAN.SV.W.0171.000000T0000Z-200419T2330Z/
+Concordia LA-Catahoula LA-Franklin LA-
+606 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN CONCORDIA...
+NORTHEASTERN CATAHOULA AND SOUTHEASTERN FRANKLIN PARISHES IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and southwestern and west central Mississippi.
+
+LAT...LON 3220 9143 3221 9124 3224 9112 3220 9116
+      3214 9117 3211 9103 3208 9108 3205 9108
+      3208 9114 3206 9116 3201 9108 3197 9118
+      3186 9127 3181 9126 3186 9130 3185 9134
+      3173 9138 3176 9142 3175 9154 3176 9155
+TIME...MOT...LOC 2305Z 261DEG 53KT 3216 9134 3195 9134 3171 9152 
+
+$$
+
+LAC107-192330-
+/O.CON.KJAN.SV.W.0171.000000T0000Z-200419T2330Z/
+Tensas LA-
+606 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR TENSAS PARISH...
+
+At 605 PM CDT, severe thunderstorms were located along a line
+extending from 6 miles west of Somerset to near Lake Bruin to
+Clayton, moving east at 60 mph.
+
+HAZARD...60 mph wind gusts and nickel size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Newellton, St. Joseph, Lake Bruin and Somerset around 610 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and southwestern and west central Mississippi.
+
+LAT...LON 3220 9143 3221 9124 3224 9112 3220 9116
+      3214 9117 3211 9103 3208 9108 3205 9108
+      3208 9114 3206 9116 3201 9108 3197 9118
+      3186 9127 3181 9126 3186 9130 3185 9134
+      3173 9138 3176 9142 3175 9154 3176 9155
+TIME...MOT...LOC 2305Z 261DEG 53KT 3216 9134 3195 9134 3171 9152 
+
+HAIL...0.88IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+810 
+WWUS54 KJAN 192259
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+559 PM CDT Sun Apr 19 2020
+
+MSC037-192330-
+/O.CON.KJAN.SV.W.0172.000000T0000Z-200419T2330Z/
+Franklin MS-
+559 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR SOUTHERN FRANKLIN COUNTY...
+
+At 559 PM CDT, a severe thunderstorm was located 7 miles south of
+Bude, or 15 miles north of Liberty, moving northeast at 35 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Little Springs around 615 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for south central
+and southwestern Mississippi.
+
+LAT...LON 3137 9111 3144 9093 3147 9063 3135 9063
+      3135 9098 3134 9099 3135 9102 3134 9103
+      3133 9106 3134 9107 3133 9107 3132 9112
+TIME...MOT...LOC 2259Z 244DEG 30KT 3136 9090 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+553 
+WWUS54 KJAN 192255
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+555 PM CDT Sun Apr 19 2020
+
+LAC025-029-041-107-192330-
+/O.CON.KJAN.SV.W.0171.000000T0000Z-200419T2330Z/
+Tensas LA-Concordia LA-Catahoula LA-Franklin LA-
+555 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR TENSAS...NORTHEASTERN CONCORDIA...NORTHEASTERN CATAHOULA AND
+SOUTHEASTERN FRANKLIN PARISHES...
+
+At 555 PM CDT, severe thunderstorms were located along a line
+extending from near Newlight to Cooter Point to 6 miles north of
+Frogmore, moving east at 60 mph.
+
+HAZARD...60 mph wind gusts and nickel size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Newlight and Helena around 600 PM CDT.
+  Newellton, St. Joseph, Somerset, Lake Bruin and Spokane around 610 
+  PM CDT.
+  Waterproof around 615 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Gilbert and Sicily Island.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and southwestern and west central Mississippi.
+
+LAT...LON 3218 9163 3224 9112 3220 9116 3214 9117
+      3211 9103 3205 9108 3207 9116 3201 9108
+      3197 9118 3186 9127 3181 9126 3186 9130
+      3185 9134 3166 9140 3164 9178
+TIME...MOT...LOC 2255Z 260DEG 54KT 3214 9150 3193 9150 3169 9168 
+
+HAIL...0.88IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+520 
+WWUS54 KJAN 192239
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+539 PM CDT Sun Apr 19 2020
+
+MSC023-192249-
+/O.EXP.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Clarke MS-
+539 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EAST CENTRAL CLARKE COUNTY
+WILL EXPIRE AT 545 PM CDT...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Jackson.
+
+LAT...LON 3196 8865 3207 8854 3222 8844 3191 8848
+TIME...MOT...LOC 2239Z 264DEG 55KT 3239 8812 3204 8825 3196 8842 
+
+$$
+
+DL
+
+
+
+482 
+WWUS54 KJAN 192229
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+529 PM CDT Sun Apr 19 2020
+
+MSC075-192238-
+/O.CAN.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Lauderdale MS-
+529 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN LAUDERDALE COUNTY
+IS CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3196 8865 3207 8854 3222 8844 3191 8848
+TIME...MOT...LOC 2228Z 271DEG 52KT 3237 8831 3202 8844 3194 8861 
+
+$$
+
+MSC023-192245-
+/O.CON.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Clarke MS-
+529 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 545 PM CDT
+FOR EAST CENTRAL CLARKE COUNTY...
+
+At 528 PM CDT, severe thunderstorms were located along a line
+extending from near Kinterbish to 10 miles northwest of Toxey to near
+Crandall, moving east at 60 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Emergency management.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe thunderstorms will remain over mainly rural areas of
+east central Clarke County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3196 8865 3207 8854 3222 8844 3191 8848
+TIME...MOT...LOC 2228Z 271DEG 52KT 3237 8831 3202 8844 3194 8861 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+079 
+WWUS54 KJAN 192222
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+522 PM CDT Sun Apr 19 2020
+
+MSC023-075-192245-
+/O.CON.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Clarke MS-Lauderdale MS-
+522 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 545 PM CDT
+FOR NORTHEASTERN CLARKE AND SOUTHEASTERN LAUDERDALE COUNTIES...
+
+At 521 PM CDT, severe thunderstorms were located along a line
+extending from Alamucha to near Snell to near De Soto, moving east at
+60 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Emergency management. At 455 PM, trees were downed on 
+         Highway 513 in Clarke County.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Kewanee, Alamucha and Snell around 525 PM CDT.
+  Crandall around 535 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3196 8873 3212 8861 3243 8849 3249 8840
+      3191 8848
+TIME...MOT...LOC 2221Z 264DEG 51KT 3236 8844 3220 8847 3195 8874 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+402 
+WWUS54 KJAN 192210
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+510 PM CDT Sun Apr 19 2020
+
+MSC061-192219-
+/O.CAN.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Jasper MS-
+510 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHERN JASPER COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3191 8848 3200 8891 3209 8891 3218 8875
+      3244 8869 3249 8840
+TIME...MOT...LOC 2209Z 266DEG 54KT 3235 8861 3219 8864 3194 8891 
+
+$$
+
+MSC023-075-192245-
+/O.CON.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Clarke MS-Lauderdale MS-
+510 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 545 PM CDT
+FOR CLARKE AND SOUTHEASTERN LAUDERDALE COUNTIES...
+
+At 509 PM CDT, severe thunderstorms were located along a line
+extending from near Zero to near Middleton to near Stafford Springs,
+moving east at 60 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated. At 502 PM, a 54 mph wind gust was reported 
+         at the Meridian Regional Airport.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Snell, Increase, Toomsuba, Middleton and Sykes around 515 PM CDT.
+  Quitman, Alamucha and Kewanee around 520 PM CDT.
+  Crandall around 530 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Pachuta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3191 8848 3200 8891 3209 8891 3218 8875
+      3244 8869 3249 8840
+TIME...MOT...LOC 2209Z 266DEG 54KT 3235 8861 3219 8864 3194 8891 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+581 
+WWUS54 KJAN 192156
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+456 PM CDT Sun Apr 19 2020
+
+MSC061-192206-
+/O.EXP.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Jasper MS-
+456 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHWESTERN JASPER COUNTY
+WILL EXPIRE AT 500 PM CDT...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Jackson.
+
+LAT...LON 3187 8927 3190 8932 3205 8932 3221 8913
+      3222 8912 3202 8920
+TIME...MOT...LOC 2156Z 281DEG 44KT 3212 8905 3197 8914 3183 8931 
+
+$$
+
+DL
+
+
+
+417 
+WWUS54 KJAN 192155
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+455 PM CDT Sun Apr 19 2020
+
+MSC101-192205-
+/O.CAN.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Newton MS-
+455 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN NEWTON COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3189 8848 3194 8924 3218 8892 3240 8891
+      3249 8840
+TIME...MOT...LOC 2155Z 270DEG 53KT 3234 8885 3218 8888 3193 8915 
+
+$$
+
+MSC023-061-075-192245-
+/O.CON.KJAN.SV.W.0170.000000T0000Z-200419T2245Z/
+Jasper MS-Clarke MS-Lauderdale MS-
+455 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 545 PM CDT
+FOR NORTHERN JASPER...CLARKE AND LAUDERDALE COUNTIES...
+
+At 455 PM CDT, severe thunderstorms were located along a line
+extending from Meehan to near Stonewall to 7 miles southeast of
+Turnerville, moving east at 60 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Meridian, Stonewall, Nellieburg, Savoy and Meehan around 500 PM 
+  CDT.
+  Marion, Sable and Zero around 505 PM CDT.
+  Middleton, Goodwater, Barnett and Sykes around 510 PM CDT.
+  Snell, Toomsuba and Increase around 515 PM CDT.
+  Quitman, Alamucha, De Soto and Kewanee around 520 PM CDT.
+  Crandall around 530 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Pachuta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3189 8848 3194 8924 3218 8892 3240 8891
+      3249 8840
+TIME...MOT...LOC 2155Z 270DEG 53KT 3234 8885 3218 8888 3193 8915 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+528 
+WWUS54 KJAN 192150
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+450 PM CDT Sun Apr 19 2020
+
+MSC129-192200-
+/O.CAN.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Smith MS-
+450 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EASTERN SMITH COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3187 8927 3190 8932 3205 8932 3221 8913
+      3222 8912 3202 8920
+TIME...MOT...LOC 2150Z 281DEG 44KT 3213 8911 3198 8920 3184 8937 
+
+$$
+
+MSC061-192200-
+/O.CON.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Jasper MS-
+450 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 500 PM CDT
+FOR NORTHWESTERN JASPER COUNTY...
+
+At 450 PM CDT, severe thunderstorms were located along a line
+extending from near Garlandville to near Turnerville to near
+Taylorsville, moving east at 50 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe thunderstorms will remain over mainly rural areas of
+northwestern Jasper County, including the following locations...
+Louin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3187 8927 3190 8932 3205 8932 3221 8913
+      3222 8912 3202 8920
+TIME...MOT...LOC 2150Z 281DEG 44KT 3213 8911 3198 8920 3184 8937 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+539 
+WWUS54 KJAN 192134
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+434 PM CDT Sun Apr 19 2020
+
+MSC127-192144-
+/O.CAN.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Simpson MS-
+434 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN SIMPSON COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3202 8920 3180 8931 3179 8955 3183 8965
+      3222 8933 3222 8912
+TIME...MOT...LOC 2134Z 281DEG 44KT 3217 8932 3202 8941 3188 8958 
+
+$$
+
+MSC061-129-192200-
+/O.CON.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Jasper MS-Smith MS-
+434 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 500 PM CDT
+FOR WESTERN JASPER AND EASTERN SMITH COUNTIES...
+
+At 434 PM CDT, severe thunderstorms were located along a line
+extending from near Pineville to 6 miles east of Raleigh to 8 miles
+east of Magee, moving east at 50 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Center Ridge around 440 PM CDT.
+  Bay Springs and Garlandville around 445 PM CDT.
+  Turnerville around 450 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Sylvarena, Mize, Montrose and Louin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3202 8920 3180 8931 3179 8955 3183 8965
+      3222 8933 3222 8912
+TIME...MOT...LOC 2134Z 281DEG 44KT 3217 8932 3202 8941 3188 8958 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+113 
+WWUS54 KJAN 192125
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+425 PM CDT Sun Apr 19 2020
+
+MSC121-192134-
+/O.CAN.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Rankin MS-
+425 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN RANKIN COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3202 8920 3180 8931 3179 8955 3188 8983
+      3222 8950 3222 8912
+TIME...MOT...LOC 2124Z 270DEG 44KT 3219 8944 3204 8953 3190 8970 
+
+$$
+
+MSC061-127-129-192200-
+/O.CON.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Jasper MS-Simpson MS-Smith MS-
+425 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 500 PM CDT
+FOR WESTERN JASPER...NORTHEASTERN SIMPSON AND SMITH COUNTIES...
+
+At 424 PM CDT, severe thunderstorms were located along a line
+extending from near Pineville to Raleigh to near Magee, moving east
+at 50 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Pineville around 430 PM CDT.
+  Bay Springs and Center Ridge around 440 PM CDT.
+  Taylorsville and Garlandville around 445 PM CDT.
+  Turnerville around 450 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Sylvarena, Mize, Montrose and Louin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3202 8920 3180 8931 3179 8955 3188 8983
+      3222 8950 3222 8912
+TIME...MOT...LOC 2124Z 270DEG 44KT 3219 8944 3204 8953 3190 8970 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+073 
+WWUS54 KJAN 192120
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+420 PM CDT Sun Apr 19 2020
+
+MSC023-192130-
+/O.EXP.KJAN.TO.W.0042.000000T0000Z-200419T2130Z/
+Clarke MS-
+420 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN CLARKE COUNTY WILL EXPIRE AT
+430 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3209 8845 3207 8852 3218 8852 3220 8843
+TIME...MOT...LOC 2120Z 254DEG 28KT 3213 8841 
+
+$$
+
+DC
+
+
+
+762 
+WWUS54 KJAN 192115
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+415 PM CDT Sun Apr 19 2020
+
+MSC121-123-192125-
+/O.CAN.KJAN.SV.W.0167.000000T0000Z-200419T2130Z/
+Rankin MS-Scott MS-
+415 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EAST CENTRAL RANKIN AND
+SOUTHWESTERN SCOTT COUNTIES IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3222 8989 3237 8978 3238 8959 3222 8959
+TIME...MOT...LOC 2113Z 269DEG 36KT 3227 8965 
+
+$$
+
+TW
+
+
+
+780 
+WWUS54 KJAN 192114 RRA
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+414 PM CDT Sun Apr 19 2020
+
+MSC061-121-127-129-192200-
+/O.CON.KJAN.SV.W.0169.000000T0000Z-200419T2200Z/
+Jasper MS-Rankin MS-Simpson MS-Smith MS-
+414 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 500 PM CDT
+FOR WESTERN JASPER...SOUTHEASTERN RANKIN...NORTHEASTERN SIMPSON AND
+SMITH COUNTIES...
+
+At 414 PM CDT, severe thunderstorms were located along a line
+extending from near Pulaski to White Oak to near Mendenhall, moving
+east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Burns around 420 PM CDT.
+  Raleigh and Pineville around 425 PM CDT.
+  Center Ridge around 435 PM CDT.
+  Bay Springs and Taylorsville around 440 PM CDT.
+  Turnerville and Garlandville around 445 PM CDT.
+
+Other locations impacted by these severe thunderstorms include
+Sylvarena, Polkville, Mize, Montrose, Louin and Puckett.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3202 8920 3180 8931 3179 8955 3192 8996
+      3222 8968 3222 8912
+TIME...MOT...LOC 2114Z 279DEG 48KT 3221 8958 3206 8967 3192 8984 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+657 
+WWUS54 KJAN 192114
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+414 PM CDT Sun Apr 19 2020
+
+MSC023-192130-
+/O.CON.KJAN.TO.W.0042.000000T0000Z-200419T2130Z/
+Clarke MS-
+414 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 430 PM CDT FOR
+NORTHEASTERN CLARKE COUNTY...
+    
+At 414 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Snell, or 14 miles west of Butler, moving northeast
+at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Clarke County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3209 8845 3207 8852 3218 8852 3220 8843
+TIME...MOT...LOC 2114Z 247DEG 38KT 3212 8846 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+DC
+
+
+
+765 
+WWUS54 KJAN 192107
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+407 PM CDT Sun Apr 19 2020
+
+MSC023-192130-
+/O.CON.KJAN.TO.W.0042.000000T0000Z-200419T2130Z/
+Clarke MS-
+407 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 430 PM CDT FOR
+NORTHEASTERN CLARKE COUNTY...
+    
+At 407 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Sykes, or 11 miles east of Quitman, moving east at
+35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Sykes.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3206 8845 3205 8858 3215 8861 3220 8843
+TIME...MOT...LOC 2107Z 250DEG 30KT 3209 8853 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+DC
+
+
+
+275 
+WWUS54 KJAN 192105
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+405 PM CDT Sun Apr 19 2020
+
+MSC121-123-192130-
+/O.CON.KJAN.SV.W.0167.000000T0000Z-200419T2130Z/
+Rankin MS-Scott MS-
+405 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 430 PM CDT
+FOR EAST CENTRAL RANKIN AND SOUTHWESTERN SCOTT COUNTIES...
+
+At 405 PM CDT, a severe thunderstorm was located near Pelahatchie, or
+8 miles southwest of Morton, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe storm will be near...
+  Morton around 415 PM CDT.
+  Pulaski around 420 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3222 8989 3237 8978 3238 8959 3222 8959
+TIME...MOT...LOC 2105Z 269DEG 36KT 3227 8977 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+953 
+WWUS54 KJAN 192055
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+355 PM CDT Sun Apr 19 2020
+
+MSC089-192104-
+/O.CAN.KJAN.SV.W.0167.000000T0000Z-200419T2130Z/
+Madison MS-
+355 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN MADISON COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3221 9005 3234 9005 3256 8989 3256 8987
+      3258 8986 3258 8959 3222 8959
+TIME...MOT...LOC 2054Z 271DEG 48KT 3227 8991 
+
+$$
+
+MSC121-123-192130-
+/O.CON.KJAN.SV.W.0167.000000T0000Z-200419T2130Z/
+Rankin MS-Scott MS-
+355 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 430 PM CDT
+FOR NORTHEASTERN RANKIN AND WESTERN SCOTT COUNTIES...
+
+At 354 PM CDT, a severe thunderstorm was located near Brandon, moving
+east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe storm will be near...
+  Pelahatchie around 400 PM CDT.
+  Morton around 410 PM CDT.
+  Pulaski around 415 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3221 9005 3234 9005 3256 8989 3256 8987
+      3258 8986 3258 8959 3222 8959
+TIME...MOT...LOC 2054Z 271DEG 48KT 3227 8991 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+790 
+WWUS54 KJAN 192054
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+354 PM CDT Sun Apr 19 2020
+
+MSC029-049-192103-
+/O.CAN.KJAN.SV.W.0166.000000T0000Z-200419T2115Z/
+Hinds MS-Copiah MS-
+354 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN HINDS AND
+NORTHEASTERN COPIAH COUNTIES IS CANCELLED...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3194 9045 3220 9034 3221 9019 3218 9024
+      3215 9025 3209 9025 3209 9023 3203 9025
+      3202 9022 3201 9023 3195 9019 3194 9020
+      3193 9019
+TIME...MOT...LOC 2051Z 267DEG 39KT 3220 9008 3186 9039 
+
+$$
+
+TW
+
+
+
+938 
+WWUS54 KJAN 192045
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+345 PM CDT Sun Apr 19 2020
+
+MSC029-049-192115-
+/O.CON.KJAN.SV.W.0166.000000T0000Z-200419T2115Z/
+Hinds MS-Copiah MS-
+345 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 415 PM CDT
+FOR SOUTHEASTERN HINDS AND NORTHEASTERN COPIAH COUNTIES...
+
+At 345 PM CDT, severe thunderstorms were located along a line
+extending from near Richland to near Glancy, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Hopewell around 405 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3194 9045 3220 9034 3221 9019 3218 9024
+      3215 9025 3209 9025 3209 9023 3203 9025
+      3202 9022 3201 9023 3195 9019 3194 9020
+      3193 9019
+TIME...MOT...LOC 2045Z 267DEG 39KT 3220 9016 3186 9047 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+197 
+WWUS54 KJAN 192044
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+344 PM CDT Sun Apr 19 2020
+
+MSC023-192115-
+/O.CON.KJAN.SV.W.0168.000000T0000Z-200419T2115Z/
+Clarke MS-
+344 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 415 PM CDT
+FOR CENTRAL CLARKE COUNTY...
+
+At 344 PM CDT, a severe thunderstorm was located near De Soto, or
+near Quitman, moving east at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Quitman around 350 PM CDT.
+  Sykes and Crandall around 405 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for east central
+Mississippi.
+
+LAT...LON 3194 8884 3208 8883 3223 8866 3223 8843
+      3197 8847
+TIME...MOT...LOC 2044Z 254DEG 31KT 3199 8876 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+731 
+WWUS54 KJAN 192037
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+337 PM CDT Sun Apr 19 2020
+
+MSC021-192047-
+/O.CAN.KJAN.SV.W.0166.000000T0000Z-200419T2115Z/
+Claiborne MS-
+337 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN CLAIBORNE COUNTY
+IS CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3194 9061 3220 9049 3221 9019 3218 9024
+      3215 9025 3209 9025 3209 9023 3203 9025
+      3202 9022 3201 9023 3195 9019 3194 9020
+      3193 9019
+TIME...MOT...LOC 2037Z 268DEG 48KT 3220 9025 3186 9056 
+
+$$
+
+MSC029-049-192115-
+/O.CON.KJAN.SV.W.0166.000000T0000Z-200419T2115Z/
+Hinds MS-Copiah MS-
+337 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 415 PM CDT
+FOR SOUTHEASTERN HINDS AND NORTHERN COPIAH COUNTIES...
+
+At 337 PM CDT, severe thunderstorms were located along a line
+extending from Byram to near Glancy, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  Jackson and Byram around 340 PM CDT.
+  Crystal Springs around 350 PM CDT.
+  Hopewell around 400 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3194 9061 3220 9049 3221 9019 3218 9024
+      3215 9025 3209 9025 3209 9023 3203 9025
+      3202 9022 3201 9023 3195 9019 3194 9020
+      3193 9019
+TIME...MOT...LOC 2037Z 268DEG 48KT 3220 9025 3186 9056 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+700 
+WWUS54 KJAN 192028
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+328 PM CDT Sun Apr 19 2020
+
+MSC049-089-192045-
+/O.CON.KJAN.SV.W.0165.000000T0000Z-200419T2045Z/
+Hinds MS-Madison MS-
+328 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 345 PM CDT
+FOR CENTRAL HINDS AND SOUTHWESTERN MADISON COUNTIES...
+
+At 328 PM CDT, a severe thunderstorm was located over Ridgeland,
+moving east at 40 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of
+central Hinds and southwestern Madison Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3259 9031 3259 9008 3239 9008 3225 9021
+      3221 9019 3220 9049
+TIME...MOT...LOC 2028Z 265DEG 36KT 3242 9016 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+373 
+WWUS54 KJAN 192020
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+320 PM CDT Sun Apr 19 2020
+
+MSC061-129-192030-
+/O.EXP.KJAN.SV.W.0164.000000T0000Z-200419T2030Z/
+Jasper MS-Smith MS-
+320 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN JASPER AND
+SOUTHEASTERN SMITH COUNTIES WILL EXPIRE AT 330 PM CDT...
+        
+The storm which prompted the warning has weakened below severe
+limits, and has exited the warned area. Therefore, the warning will
+be allowed to expire.
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3184 8938 3187 8942 3204 8944 3204 8931
+      3202 8925 3185 8925
+TIME...MOT...LOC 2020Z 238DEG 28KT 3196 8924 
+
+$$
+
+DC
+
+
+
+355 
+WWUS54 KJAN 192007
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+307 PM CDT Sun Apr 19 2020
+
+MSC061-129-192030-
+/O.CON.KJAN.SV.W.0164.000000T0000Z-200419T2030Z/
+Jasper MS-Smith MS-
+307 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 330 PM CDT
+FOR SOUTHWESTERN JASPER AND SOUTHEASTERN SMITH COUNTIES...
+
+At 307 PM CDT, a severe thunderstorm was located near Stringer,
+moving northeast at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Bay Springs around 315 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Sylvarena.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3184 8938 3187 8942 3204 8944 3204 8931
+      3202 8925 3185 8925
+TIME...MOT...LOC 2007Z 243DEG 30KT 3191 8934 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+402 
+WWUS54 KJAN 192000
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+300 PM CDT Sun Apr 19 2020
+
+LAC065-107-MSC021-149-192015-
+/O.CON.KJAN.SV.W.0163.000000T0000Z-200419T2015Z/
+Tensas LA-Madison LA-Warren MS-Claiborne MS-
+300 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 315 PM CDT
+FOR NORTHEASTERN TENSAS AND SOUTHEASTERN MADISON PARISHES...
+SOUTHWESTERN WARREN AND CLAIBORNE COUNTIES...
+
+At 259 PM CDT, a severe thunderstorm was located over Vicksburg,
+moving east at 60 mph.
+
+HAZARD...60 mph wind gusts and penny size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of
+northeastern Tensas and southeastern Madison Parishes, southwestern
+Warren and Claiborne Counties, including the following locations...
+Mound and Delta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and southwestern and west central Mississippi.
+
+LAT...LON 3244 9111 3245 9097 3242 9096 3245 9094
+      3244 9088 3245 9074 3190 9072 3190 9126
+TIME...MOT...LOC 1959Z 262DEG 52KT 3233 9089 
+
+HAIL...0.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+818 
+WWUS54 KJAN 192000 RRA
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+300 PM CDT Sun Apr 19 2020
+
+MSC149-163-192015-
+/O.CON.KJAN.SV.W.0162.000000T0000Z-200419T2015Z/
+Warren MS-Yazoo MS-
+300 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 315 PM CDT
+FOR NORTHEASTERN WARREN AND SOUTHWESTERN YAZOO COUNTIES...
+
+At 300 PM CDT, a severe thunderstorm was located near Brownsville, or
+10 miles northwest of Clinton, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts and penny size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of
+northeastern Warren and southwestern Yazoo Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and central and west central Mississippi.
+
+LAT...LON 3230 9097 3228 9095 3232 9090 3237 9087
+      3244 9086 3245 9074 3258 9065 3259 9044
+      3254 9048 3252 9052 3250 9052 3251 9055
+      3248 9061 3244 9059 3237 9064 3234 9063
+      3235 9069 3234 9071 3228 9071 3227 9098
+TIME...MOT...LOC 2000Z 264DEG 35KT 3242 9050 
+
+HAIL...0.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+650 
+WWUS54 KJAN 191956
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+256 PM CDT Sun Apr 19 2020
+
+MSC101-192006-
+/O.EXP.KJAN.SV.W.0161.000000T0000Z-200419T2000Z/
+Newton MS-
+256 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN NEWTON COUNTY
+WILL EXPIRE AT 300 PM CDT...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Jackson.
+
+LAT...LON 3228 8909 3225 8932 3232 8933 3238 8932
+      3246 8916
+TIME...MOT...LOC 1956Z 245DEG 33KT 3237 8914 
+
+$$
+
+DL
+
+
+
+696 
+WWUS54 KJAN 191953
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+253 PM CDT Sun Apr 19 2020
+
+MSC127-192003-
+/O.CAN.KJAN.SV.W.0164.000000T0000Z-200419T2030Z/
+Simpson MS-
+253 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN SIMPSON COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3179 8947 3187 8965 3203 8966 3204 8964
+      3204 8931 3202 8925 3181 8925
+TIME...MOT...LOC 1953Z 244DEG 31KT 3185 8948 
+
+$$
+
+MSC061-129-192030-
+/O.CON.KJAN.SV.W.0164.000000T0000Z-200419T2030Z/
+Jasper MS-Smith MS-
+253 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 330 PM CDT
+FOR SOUTHWESTERN JASPER AND SOUTHERN SMITH COUNTIES...
+
+At 253 PM CDT, a severe thunderstorm was located near Taylorsville,
+or 12 miles west of Stringer, moving northeast at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Center Ridge around 300 PM CDT.
+  Stringer around 315 PM CDT.
+  Bay Springs around 320 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Sylvarena and Mize.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central,
+southeastern and east central Mississippi.
+
+LAT...LON 3179 8947 3187 8965 3203 8966 3204 8964
+      3204 8931 3202 8925 3181 8925
+TIME...MOT...LOC 1953Z 244DEG 31KT 3185 8948 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DC
+
+
+
+090 
+WWUS54 KJAN 191947
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+247 PM CDT Sun Apr 19 2020
+
+LAC041-192000-
+/O.CON.KJAN.SV.W.0160.000000T0000Z-200419T2000Z/
+Franklin LA-
+247 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 300 PM CDT
+FOR EAST CENTRAL FRANKLIN PARISH...
+
+At 247 PM CDT, a severe thunderstorm was located near Newlight, or 16
+miles east of Winnsboro, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and penny size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of east
+central Franklin Parish, including the following locations...
+Gilbert.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana.
+
+LAT...LON 3221 9161 3225 9156 3224 9151 3220 9154
+      3220 9149 3202 9151 3200 9169 3210 9170
+TIME...MOT...LOC 1947Z 260DEG 38KT 3216 9145 
+
+HAIL...0.75IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+991 
+WWUS54 KJAN 191940
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+240 PM CDT Sun Apr 19 2020
+
+LAC065-MSC055-191949-
+/O.CAN.KJAN.SV.W.0162.000000T0000Z-200419T2015Z/
+Madison LA-Issaquena MS-
+240 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN MADISON PARISH IN
+NORTHEASTERN LOUISIANA AND SOUTHEASTERN ISSAQUENA COUNTIES IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and central and west central Mississippi.
+
+LAT...LON 3230 9097 3228 9095 3231 9091 3237 9087
+      3257 9086 3257 9073 3258 9072 3259 9044
+      3254 9048 3252 9052 3250 9052 3251 9055
+      3248 9061 3244 9059 3237 9064 3234 9063
+      3235 9069 3234 9071 3228 9071 3227 9098
+TIME...MOT...LOC 1939Z 264DEG 35KT 3244 9074 
+
+$$
+
+MSC149-163-192015-
+/O.CON.KJAN.SV.W.0162.000000T0000Z-200419T2015Z/
+Warren MS-Yazoo MS-
+240 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 315 PM CDT
+FOR NORTHEASTERN WARREN AND SOUTHWESTERN YAZOO COUNTIES...
+
+At 239 PM CDT, a severe thunderstorm was located near Oak Ridge, or
+near Redwood, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Flowers around 245 PM CDT.
+  Youngton around 250 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and central and west central Mississippi.
+
+LAT...LON 3230 9097 3228 9095 3231 9091 3237 9087
+      3257 9086 3257 9073 3258 9072 3259 9044
+      3254 9048 3252 9052 3250 9052 3251 9055
+      3248 9061 3244 9059 3237 9064 3234 9063
+      3235 9069 3234 9071 3228 9071 3227 9098
+TIME...MOT...LOC 1939Z 264DEG 35KT 3244 9074 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+539 
+WWUS54 KJAN 191940 RRA
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+240 PM CDT Sun Apr 19 2020
+
+MSC123-191950-
+/O.CAN.KJAN.SV.W.0161.000000T0000Z-200419T2000Z/
+Scott MS-
+240 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN SCOTT COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3228 8909 3225 8932 3232 8933 3238 8932
+      3246 8916
+TIME...MOT...LOC 1940Z 251DEG 30KT 3231 8929 
+
+$$
+
+MSC101-192000-
+/O.CON.KJAN.SV.W.0161.000000T0000Z-200419T2000Z/
+Newton MS-
+240 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 300 PM CDT
+FOR SOUTHWESTERN NEWTON COUNTY...
+
+At 240 PM CDT, a severe thunderstorm was located near Lawrence, or 7
+miles west of Newton, moving east at 35 mph.
+
+HAZARD...60 mph wind gusts and nickel size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe storm will be near...
+  Lawrence around 245 PM CDT.
+  Newton around 300 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3228 8909 3225 8932 3232 8933 3238 8932
+      3246 8916
+TIME...MOT...LOC 1940Z 251DEG 30KT 3231 8929 
+
+TORNADO...POSSIBLE
+HAIL...0.88IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+061 
+WWUS54 KJAN 191931
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+231 PM CDT Sun Apr 19 2020
+
+LAC083-191941-
+/O.CAN.KJAN.SV.W.0160.000000T0000Z-200419T2000Z/
+Richland LA-
+231 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHERN RICHLAND PARISH IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area.Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana.
+
+LAT...LON 3218 9184 3224 9177 3233 9176 3234 9170
+      3237 9170 3240 9163 3240 9149 3236 9145
+      3235 9150 3232 9147 3229 9150 3230 9152
+      3225 9156 3224 9151 3220 9154 3220 9149
+      3202 9151 3198 9189 3209 9187 3216 9189
+TIME...MOT...LOC 1931Z 261DEG 39KT 3215 9164 
+
+$$
+
+LAC041-192000-
+/O.CON.KJAN.SV.W.0160.000000T0000Z-200419T2000Z/
+Franklin LA-
+231 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 300 PM CDT
+FOR FRANKLIN PARISH...
+
+At 231 PM CDT, a severe thunderstorm was located near Winnsboro,
+moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Crowville around 235 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Gilbert
+and Baskin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana.
+
+LAT...LON 3218 9184 3224 9177 3233 9176 3234 9170
+      3237 9170 3240 9163 3240 9149 3236 9145
+      3235 9150 3232 9147 3229 9150 3230 9152
+      3225 9156 3224 9151 3220 9154 3220 9149
+      3202 9151 3198 9189 3209 9187 3216 9189
+TIME...MOT...LOC 1931Z 261DEG 39KT 3215 9164 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+771 
+WWUS54 KJAN 191928
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+228 PM CDT Sun Apr 19 2020
+
+LAC035-191937-
+/O.CAN.KJAN.SV.W.0162.000000T0000Z-200419T2015Z/
+East Carroll LA-
+228 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTH CENTRAL EAST CARROLL
+PARISH IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and central and west central Mississippi.
+
+LAT...LON 3254 9113 3256 9111 3257 9105 3259 9043
+      3258 9045 3257 9045 3252 9050 3252 9052
+      3250 9052 3251 9055 3248 9061 3244 9059
+      3237 9064 3234 9063 3235 9069 3234 9071
+      3230 9070 3228 9071 3226 9106
+TIME...MOT...LOC 1927Z 264DEG 35KT 3243 9089 
+
+$$
+
+LAC065-MSC055-149-163-192015-
+/O.CON.KJAN.SV.W.0162.000000T0000Z-200419T2015Z/
+Madison LA-Warren MS-Yazoo MS-Issaquena MS-
+228 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 315 PM CDT
+FOR NORTHEASTERN MADISON PARISH...WARREN...SOUTHWESTERN YAZOO AND
+SOUTHEASTERN ISSAQUENA COUNTIES...
+
+At 227 PM CDT, a severe thunderstorm was located near Redwood, moving
+east at 40 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Redwood around 235 PM CDT.
+  Bovina around 240 PM CDT.
+  Oak Ridge and Flowers around 245 PM CDT.
+  Youngton around 250 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Mound
+and Delta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for northeastern
+Louisiana...and central and west central Mississippi.
+
+LAT...LON 3254 9113 3256 9111 3257 9105 3259 9043
+      3258 9045 3257 9045 3252 9050 3252 9052
+      3250 9052 3251 9055 3248 9061 3244 9059
+      3237 9064 3234 9063 3235 9069 3234 9071
+      3230 9070 3228 9071 3226 9106
+TIME...MOT...LOC 1927Z 264DEG 35KT 3243 9089 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+TW
+
+
+
+138 
+WWUS54 KJAN 191926
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+226 PM CDT Sun Apr 19 2020
+
+MSC129-191935-
+/O.CAN.KJAN.SV.W.0161.000000T0000Z-200419T2000Z/
+Smith MS-
+226 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTH CENTRAL SMITH COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3228 8909 3222 8942 3223 8952 3239 8953
+      3255 8920
+TIME...MOT...LOC 1925Z 250DEG 33KT 3229 8941 
+
+$$
+
+MSC101-123-192000-
+/O.CON.KJAN.SV.W.0161.000000T0000Z-200419T2000Z/
+Newton MS-Scott MS-
+226 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 300 PM CDT
+FOR WESTERN NEWTON AND SOUTHEASTERN SCOTT COUNTIES...
+
+At 225 PM CDT, a severe thunderstorm was located near Forest, moving
+east at 40 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Lawrence around 240 PM CDT.
+  Conehatta around 245 PM CDT.
+  Newton around 255 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Lake.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3228 8909 3222 8942 3223 8952 3239 8953
+      3255 8920
+TIME...MOT...LOC 1925Z 250DEG 33KT 3229 8941 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+810 
+WWUS54 KJAN 191909
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+209 PM CDT Sun Apr 19 2020
+
+MSC101-123-129-192000-
+/O.CON.KJAN.SV.W.0161.000000T0000Z-200419T2000Z/
+Newton MS-Smith MS-Scott MS-
+209 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 300 PM CDT
+FOR WESTERN NEWTON...NORTH CENTRAL SMITH AND SOUTHERN SCOTT
+COUNTIES...
+
+At 209 PM CDT, a severe thunderstorm was located over Pulaski, or 9
+miles southeast of Morton, moving east at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Homewood around 215 PM CDT.
+  Forest around 225 PM CDT.
+  Newton and Lawrence around 245 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Lake.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central and
+east central Mississippi.
+
+LAT...LON 3218 8967 3234 8969 3255 8920 3228 8909
+TIME...MOT...LOC 1909Z 253DEG 31KT 3224 8958 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+394 
+WWUS54 KJAN 191836
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+136 PM CDT Sun Apr 19 2020
+
+MSC049-121-191846-
+/O.CAN.KJAN.SV.W.0159.000000T0000Z-200419T1900Z/
+Rankin MS-Hinds MS-
+136 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN RANKIN AND
+SOUTHEASTERN HINDS COUNTIES IS CANCELLED...
+        
+The storm which prompted the warning has weakened below severe
+limits, and has exited the warned area. Therefore, the warning has
+been cancelled.  However gusty winds are still possible with this
+thunderstorm.
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Jackson.
+
+LAT...LON 3205 9033 3224 9026 3212 9006 3205 9017
+TIME...MOT...LOC 1834Z 222DEG 25KT 3218 9012 
+
+$$
+
+DL
+
+
+
+176 
+WWUS54 KJAN 191821
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+121 PM CDT Sun Apr 19 2020
+
+MSC029-191831-
+/O.CAN.KJAN.SV.W.0159.000000T0000Z-200419T1900Z/
+Copiah MS-
+121 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTH CENTRAL COPIAH COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3205 9033 3224 9026 3212 9006 3205 9017
+TIME...MOT...LOC 1821Z 238DEG 35KT 3210 9020 
+
+$$
+
+MSC049-121-191900-
+/O.CON.KJAN.SV.W.0159.000000T0000Z-200419T1900Z/
+Rankin MS-Hinds MS-
+121 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 200 PM CDT
+FOR SOUTHWESTERN RANKIN AND SOUTHEASTERN HINDS COUNTIES...
+
+At 121 PM CDT, a severe thunderstorm was located over Whites, or near
+Byram, moving northeast at 40 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Florence around 130 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3205 9033 3224 9026 3212 9006 3205 9017
+TIME...MOT...LOC 1821Z 238DEG 35KT 3210 9020 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+043 
+WWUS54 KJAN 191812
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+112 PM CDT Sun Apr 19 2020
+
+MSC029-049-121-191900-
+/O.CON.KJAN.SV.W.0159.000000T0000Z-200419T1900Z/
+Rankin MS-Hinds MS-Copiah MS-
+112 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 200 PM CDT
+FOR SOUTHWESTERN RANKIN...SOUTHEASTERN HINDS AND NORTH CENTRAL COPIAH
+COUNTIES...
+
+At 112 PM CDT, a severe thunderstorm was located over Crystal
+Springs, moving northeast at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Terry around 120 PM CDT.
+  Byram and Whites around 130 PM CDT.
+  Florence around 140 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+A Tornado Watch remains in effect until 700 PM CDT for central
+Mississippi.
+
+LAT...LON 3194 9035 3203 9050 3230 9036 3212 9006
+      3205 9017 3205 9023 3203 9025 3202 9023
+      3202 9022
+TIME...MOT...LOC 1812Z 234DEG 28KT 3203 9035 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DL
+
+
+
+277 
+WWUS54 KJAN 190832
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+332 AM CDT Sun Apr 19 2020
+
+MSC007-079-190841-
+/O.CAN.KJAN.SV.W.0158.000000T0000Z-200419T0900Z/
+Leake MS-Attala MS-
+332 AM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN LEAKE AND
+SOUTHEASTERN ATTALA COUNTIES IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3283 8931 3298 8930 3309 8893 3290 8891
+      3283 8892
+TIME...MOT...LOC 0831Z 263DEG 48KT 3290 8916 
+
+$$
+
+MSC099-159-190900-
+/O.CON.KJAN.SV.W.0158.000000T0000Z-200419T0900Z/
+Winston MS-Neshoba MS-
+332 AM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 400 AM CDT
+FOR SOUTHERN WINSTON AND NORTHERN NESHOBA COUNTIES...
+
+At 331 AM CDT, a severe thunderstorm was located near Stallo, or 9
+miles north of Philadelphia, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Stallo and Burnside around 335 AM CDT.
+  Nanih Waiya around 345 AM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Noxapater.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3283 8931 3298 8930 3309 8893 3290 8891
+      3283 8892
+TIME...MOT...LOC 0831Z 263DEG 48KT 3290 8916 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DB
+
+
+
+385 
+WWUS54 KJAN 190818
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+318 AM CDT Sun Apr 19 2020
+
+MSC007-079-099-159-190900-
+/O.CON.KJAN.SV.W.0158.000000T0000Z-200419T0900Z/
+Leake MS-Attala MS-Winston MS-Neshoba MS-
+318 AM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 400 AM CDT
+FOR NORTHEASTERN LEAKE...SOUTHEASTERN ATTALA...SOUTHERN WINSTON AND
+NORTHERN NESHOBA COUNTIES...
+
+At 318 AM CDT, a severe thunderstorm was located near Edinburg,
+moving east at 60 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Burnside around 330 AM CDT.
+  Stallo around 335 AM CDT.
+  Nanih Waiya around 340 AM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Noxapater.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3278 8949 3297 8949 3309 8893 3290 8891
+      3277 8892
+TIME...MOT...LOC 0818Z 264DEG 50KT 3288 8934 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DB
+
+
+
+208 
+WWUS54 KJAN 190745
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+245 AM CDT Sun Apr 19 2020
+
+MSC163-190755-
+/O.CAN.KJAN.SV.W.0156.000000T0000Z-200419T0800Z/
+Yazoo MS-
+245 AM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN YAZOO COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Jackson.
+
+LAT...LON 3288 8997 3284 8999 3282 9002 3280 9002
+      3274 9005 3273 9007 3274 9024 3288 9024
+      3293 9010
+TIME...MOT...LOC 0744Z 262DEG 35KT 3283 8995 
+
+$$
+
+NF
+
+
+
+232 
+WWUS54 KJAN 190729
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+229 AM CDT Sun Apr 19 2020
+
+MSC163-190800-
+/O.CON.KJAN.SV.W.0156.000000T0000Z-200419T0800Z/
+Yazoo MS-
+229 AM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 300 AM CDT
+FOR NORTHEASTERN YAZOO COUNTY...
+
+At 229 AM CDT, a severe thunderstorm was located near Vaughan, or 15
+miles northwest of Canton, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Vaughan around 235 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3288 8997 3284 8999 3282 9002 3280 9002
+      3274 9005 3273 9007 3274 9024 3288 9024
+      3293 9010
+TIME...MOT...LOC 0729Z 265DEG 36KT 3281 9014 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+NF
+
+
+
+851 
+WWUS54 KJAN 190646
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+146 AM CDT Sun Apr 19 2020
+
+MSC125-163-190700-
+/O.CON.KJAN.SV.W.0155.000000T0000Z-200419T0700Z/
+Yazoo MS-Sharkey MS-
+146 AM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 200 AM CDT
+FOR NORTHWESTERN YAZOO AND SOUTHEASTERN SHARKEY COUNTIES...
+
+At 146 AM CDT, a severe thunderstorm was located over Holly Bluff, or
+14 miles southeast of Rolling Fork, moving east at 35 mph.
+
+HAZARD...Golf ball size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect damage 
+         to roofs, siding, windows, and vehicles.
+
+This severe thunderstorm will remain over mainly rural areas of
+northwestern Yazoo and southeastern Sharkey Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3292 9065 3292 9050 3271 9049 3275 9076
+      3289 9076
+TIME...MOT...LOC 0646Z 262DEG 30KT 3281 9067 
+
+HAIL...1.75IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+263 
+WWUS54 KJAN 190630
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+130 AM CDT Sun Apr 19 2020
+
+MSC055-190640-
+/O.CAN.KJAN.SV.W.0155.000000T0000Z-200419T0700Z/
+Issaquena MS-
+130 AM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR CENTRAL ISSAQUENA COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3292 9065 3292 9050 3271 9049 3274 9092
+      3283 9094 3288 9092
+TIME...MOT...LOC 0630Z 260DEG 36KT 3280 9084 
+
+$$
+
+MSC125-163-190700-
+/O.CON.KJAN.SV.W.0155.000000T0000Z-200419T0700Z/
+Yazoo MS-Sharkey MS-
+130 AM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 200 AM CDT
+FOR NORTHWESTERN YAZOO AND SOUTHERN SHARKEY COUNTIES...
+
+At 130 AM CDT, a severe thunderstorm was located 7 miles northeast of
+Onward, or 7 miles south of Rolling Fork, moving east at 40 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+This severe storm will be near...
+  Holly Bluff around 140 AM CDT.
+
+Other locations impacted by this severe thunderstorm include Cary.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3292 9065 3292 9050 3271 9049 3274 9092
+      3283 9094 3288 9092
+TIME...MOT...LOC 0630Z 260DEG 36KT 3280 9084 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+915 
+WWUS54 KJAN 190528
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1228 AM CDT Sun Apr 19 2020
+
+MSC129-190537-
+/O.CAN.KJAN.SV.W.0154.000000T0000Z-200419T0545Z/
+Smith MS-
+1228 AM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN SMITH COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3211 8932 3223 8932 3235 8915 3216 8903
+TIME...MOT...LOC 0527Z 241DEG 39KT 3219 8922 
+
+$$
+
+MSC061-101-190545-
+/O.CON.KJAN.SV.W.0154.000000T0000Z-200419T0545Z/
+Jasper MS-Newton MS-
+1228 AM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CDT
+FOR NORTHWESTERN JASPER AND SOUTHWESTERN NEWTON COUNTIES...
+
+At 1227 AM CDT, a severe thunderstorm was located over Roberts, or 9
+miles south of Newton, moving northeast at 45 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+This severe storm will be near...
+  Garlandville around 1235 AM CDT.
+  Newton around 1240 AM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Montrose.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3211 8932 3223 8932 3235 8915 3216 8903
+TIME...MOT...LOC 0527Z 241DEG 39KT 3219 8922 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+644 
+WWUS54 KJAN 190517
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1217 AM CDT Sun Apr 19 2020
+
+MSC061-101-129-190545-
+/O.CON.KJAN.SV.W.0154.000000T0000Z-200419T0545Z/
+Jasper MS-Newton MS-Smith MS-
+1217 AM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CDT
+FOR NORTHERN JASPER...SOUTHWESTERN NEWTON AND NORTHEASTERN SMITH
+COUNTIES...
+
+At 1216 AM CDT, a severe thunderstorm was located near Pineville, or
+17 miles southwest of Newton, moving northeast at 45 mph.
+
+HAZARD...Golf ball size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect damage 
+         to roofs, siding, windows, and vehicles.
+
+This severe storm will be near...
+  Roberts around 1230 AM CDT.
+  Garlandville around 1235 AM CDT.
+  Newton around 1240 AM CDT.
+
+Other locations impacted by this severe thunderstorm include Montrose
+and Louin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3204 8942 3214 8948 3221 8936 3222 8932
+      3225 8932 3235 8915 3210 8899
+TIME...MOT...LOC 0516Z 240DEG 40KT 3213 8935 
+
+HAIL...1.75IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+958 
+WWUS54 KJAN 190457
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1157 PM CDT Sat Apr 18 2020
+
+MSC127-129-190515-
+/O.CON.KJAN.SV.W.0153.000000T0000Z-200419T0515Z/
+Simpson MS-Smith MS-
+1157 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1215 AM CDT
+FOR NORTHEASTERN SIMPSON AND WESTERN SMITH COUNTIES...
+
+At 1157 PM CDT, a severe thunderstorm was located near Raleigh, or 12
+miles northeast of Magee, moving northeast at 45 mph.
+
+This is a very dangerous storm.
+
+HAZARD...Baseball size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be severely injured. 
+         Expect shattered windows, extensive damage to roofs, 
+         siding, and vehicles.
+
+This severe storm will be near...
+  Raleigh and Center Ridge around 1205 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+This is a dangerous storm. Prepare immediately for large destructive
+hail capable of producing significant damage. People outside should
+move to a shelter, inside a strong building and away from windows.
+
+&&
+
+LAT...LON 3205 8973 3211 8966 3219 8959 3191 8942
+      3187 8970 3200 8980
+TIME...MOT...LOC 0457Z 242DEG 39KT 3201 8960 
+
+HAIL...2.75IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+525 
+WWUS54 KJAN 190450
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1150 PM CDT Sat Apr 18 2020
+
+MSC127-129-190515-
+/O.CON.KJAN.SV.W.0153.000000T0000Z-200419T0515Z/
+Simpson MS-Smith MS-
+1150 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1215 AM CDT
+FOR NORTHEASTERN SIMPSON AND WESTERN SMITH COUNTIES...
+
+At 1150 PM CDT, a severe thunderstorm was located near Martinville,
+or 7 miles northeast of Magee, moving northeast at 45 mph.
+
+HAZARD...Ping pong ball size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect damage 
+         to roofs, siding, windows, and vehicles.
+
+This severe storm will be near...
+  Raleigh and Center Ridge around 1205 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3205 8973 3214 8973 3222 8961 3190 8941
+      3183 8974 3200 8985
+TIME...MOT...LOC 0450Z 243DEG 40KT 3197 8968 
+
+HAIL...1.50IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+
+
+137 
+WWUS54 KJAN 190439
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1139 PM CDT Sat Apr 18 2020
+
+MSC127-129-190515-
+/O.CON.KJAN.SV.W.0153.000000T0000Z-200419T0515Z/
+Simpson MS-Smith MS-
+1139 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1215 AM CDT
+FOR EASTERN SIMPSON AND WESTERN SMITH COUNTIES...
+
+At 1139 PM CDT, a severe thunderstorm was located near Sanatorium, or
+near Mendenhall, moving northeast at 45 mph.
+
+HAZARD...Ping pong ball size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect damage 
+         to roofs, siding, windows, and vehicles.
+
+This severe storm will be near...
+  White Oak around 1155 PM CDT.
+  Raleigh around 1205 AM CDT.
+
+Other locations impacted by this severe thunderstorm include D'Lo and
+Mize.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3205 8985 3205 8973 3214 8973 3222 8961
+      3190 8941 3179 8989 3195 9000
+TIME...MOT...LOC 0439Z 242DEG 41KT 3193 8982 
+
+HAIL...1.50IN
+WIND...<50MPH
+ 
+$$
+
+NF
+
+

@@ -1,0 +1,108 @@
+{
+ "device_memory_bytes": 17179869184,
+ "mlx": "0.32.5",
+ "configs": {
+  "v3_fp16_frozen_path": {
+   "ok": true,
+   "stored_dtypes": {
+    "mlx.core.float16": 1258,
+    "mlx.core.int64": 1
+   },
+   "param_dtypes": {
+    "mlx.core.float16": 1258,
+    "mlx.core.int64": 1
+   },
+   "checks": {
+    "none_identical_twice": true,
+    "none_words_spell_text": true,
+    "none_finite_logprob": true,
+    "none_gt20_words": true,
+    "short_identical_twice": true,
+    "short_words_spell_text": true,
+    "short_finite_logprob": true,
+    "short_gt20_words": true,
+    "none_reproduces_frozen_probe": true,
+    "short_reproduces_frozen_probe": true,
+    "window0_none_reproduces_frozen": true,
+    "window0_active_only_reproduces_frozen": true,
+    "window1_none_reproduces_frozen": true,
+    "window1_active_only_reproduces_frozen": true,
+    "window2_none_reproduces_frozen": true,
+    "window2_active_only_reproduces_frozen": true,
+    "sample_identical_with_same_seed": true,
+    "sample_words_spell_text": true,
+    "fallback_reproduces_frozen_probe": true
+   },
+   "seconds_per_decode": 4.67,
+   "peak_memory_bytes": 3857484858,
+   "memory_measured": true
+  },
+  "v3_fp32": {
+   "ok": true,
+   "stored_dtypes": {
+    "mlx.core.float16": 1258,
+    "mlx.core.int64": 1
+   },
+   "param_dtypes": {
+    "mlx.core.float32": 1258,
+    "mlx.core.int64": 1
+   },
+   "checks": {
+    "none_identical_twice": true,
+    "none_words_spell_text": true,
+    "none_finite_logprob": true,
+    "none_gt20_words": true,
+    "short_identical_twice": true,
+    "short_words_spell_text": true,
+    "short_finite_logprob": true,
+    "short_gt20_words": true,
+    "all_float_params_float32": true,
+    "encoder_output_float32": true,
+    "decoder_output_float32": true
+   },
+   "seconds_per_decode": 8.15,
+   "peak_memory_bytes": 7223428254,
+   "memory_measured": true
+  },
+  "turbo_fp16": {
+   "ok": true,
+   "stored_dtypes": {
+    "mlx.core.float16": 586,
+    "mlx.core.int64": 1
+   },
+   "param_dtypes": {
+    "mlx.core.float16": 586,
+    "mlx.core.int64": 1
+   },
+   "checks": {
+    "none_identical_twice": true,
+    "none_words_spell_text": true,
+    "none_finite_logprob": true,
+    "none_gt20_words": true,
+    "short_identical_twice": true,
+    "short_words_spell_text": true,
+    "short_finite_logprob": true,
+    "short_gt20_words": true,
+    "same_vocab_languages_text_ctx_as_v3": true
+   },
+   "seconds_per_decode": 2.44,
+   "peak_memory_bytes": 2145758682,
+   "memory_measured": true
+  }
+ },
+ "v3_text_dims": [
+  51866,
+  100,
+  448
+ ],
+ "feasible": {
+  "E7": true,
+  "E8": true,
+  "E9": true
+ },
+ "estimated_hours_rough": {
+  "E7": 0.82,
+  "E8": 0.7,
+  "E9": 0.61
+ }
+}

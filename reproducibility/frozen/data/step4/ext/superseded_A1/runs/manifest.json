@@ -1,0 +1,25 @@
+{
+ "files": {
+  "none_d2.jsonl": {
+   "rows": 120,
+   "sha256": "b193bafbd5db9275a0b64e1119e66a89f4fd9a42e2a92ae23ab2dc4547636890",
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused_frozen": 0,
+   "internal_attempts": null,
+   "check_failures": [
+    {
+     "window": "WHLT_2020-04-19/181",
+     "words_match_text": false,
+     "word_times_ok": true
+    },
+    {
+     "window": "WKRN_2020-03-03_p2/114",
+     "words_match_text": false,
+     "word_times_ok": true
+    }
+   ],
+   "provenance_sha256": "c88c7087d6abbbf3222e39dcb2f38431069b9fa2ec49cde0b0e5d5860e77c6c1"
+  }
+ }
+}

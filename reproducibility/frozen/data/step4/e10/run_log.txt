@@ -1,0 +1,148 @@
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1264.20it/s]
+gate P: {"passed": true, "checks": {"A0B0_reproduces_frozen_probe": true, "A0B0_window0_active_only_reproduces_frozen": true, "A0B0_window1_active_only_reproduces_frozen": true, "A0B0_window2_active_only_reproduces_frozen": true, "A1B1_identical_twice": true, "A1B1_words_spell_text": true, "A1B1_finite_gt20_words": true, "A0B1_identical_twice": true, "A0B1_words_spell_text": true, "A0B1_finite_gt20_words": true}}
+
+=== E10a start 01:25:17 ===
+ab_none: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/ab_none.jsonl
+ab_active_only: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/ab_active_only.jsonl
+ab_accumulate_60m: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/ab_accumulate_60m.jsonl
+E10a: complete (0.88 h in the last session)
+
+=== E10b start 02:18:18 ===
+ab_none_fb: 120 rows, 7 new decodes, 0 cached, 113 reused; check failures 0 -> data/step4/e10/runs/ab_none_fb.jsonl
+ab_active_only_fb: 120 rows, 41 new decodes, 0 cached, 79 reused; check failures 0 -> data/step4/e10/runs/ab_active_only_fb.jsonl
+E10b reproducibility subset: 10/10 greedy, 10/10 fallback reproduce stored outputs; windows with a sampled retry 4, of which reproduce 4
+E10b: complete (0.37 h in the last session)
+
+=== E11 start 02:40:17 ===
+E11: not run: no non-finite output remains under the corrected decoder (pre-specified)
+
+=== E10c start 02:40:19 ===
+b_none: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/b_none.jsonl
+b_active_only: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/b_active_only.jsonl
+b_accumulate_60m: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/b_accumulate_60m.jsonl
+E10c: complete (0.81 h in the last session)
+
+=== E10d start 03:29:09 ===
+ab_u_s1: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/ab_u_s1.jsonl
+ab_u_s2: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/ab_u_s2.jsonl
+ab_u_s3: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/e10/runs/ab_u_s3.jsonl
+E10d: complete (0.97 h in the last session)
+
+E10 PIPELINE RESULTS (post-hoc; frozen estimators; 95% block-bootstrap CI; aggregates only)
+not run / failed: ['ab_none_fbn', 'ab_active_only_fbn']
+status: {"run_started_epoch": 1796196272.271085, "E12": "not run: by design (comparability with MLX large-v3 cannot be verified before the freeze)", "decode_deadline_utc": "2026-12-02T14:54:32Z", "gate_P": {"passed": true, "checks": {"A0B0_reproduces_frozen_probe": true, "A0B0_window0_active_only_reproduces_frozen": true, "A0B0_window1_active_only_reproduces_frozen": true, "A0B0_window2_active_only_reproduces_frozen": true, "A1B1_identical_twice": true, "A1B1_words_spell_text": true, "A1B1_finite_gt20_words": true, "A0B1_identical_twice": true, "A0B1_words_spell_text": true, "A0B1_finite_gt20_words": true}}, "E10a": "complete (0.88 h in the last session)", "E10b": "complete (0.37 h in the last session)", "E11": "not run: no non-finite output remains under the corrected decoder (pre-specified)", "E10c": "complete (0.81 h in the last session)", "E10d": "complete (0.97 h in the last session)"}
+
+  E10 P10a [primary] ab_active_only - ab_none (R)
+      recall -0.1049 [-0.255, 0.0284]   unsupported/h 50.6203 [-21.8516, 165.8017]
+      non-finite excluded (0/80): recall -0.1049 [-0.255, 0.0284]   unsupported/h 50.6203 [-21.8516, 165.8017]
+  E10 DiD10a [primary] (ab_active_only - ab_none) - (active_only - none) (R)
+      recall 0.0622 [-0.0052, 0.1372]   unsupported/h 27.5388 [2.9169, 76.2721]
+      non-finite excluded (11/80): recall 0.0733 [0.0148, 0.1438]   unsupported/h 5.5699 [0.0, 14.7212]
+  E10 P10b ab_accumulate_60m - ab_active_only (zone)
+      recall -0.2729 [-0.4513, -0.11]   unsupported/h -56.7168 [-269.3744, 55.3371]
+      non-finite excluded (0/55): recall -0.2729 [-0.4513, -0.11]   unsupported/h -56.7168 [-269.3744, 55.3371]
+  E10 DiD10b (ab_accumulate_60m - ab_active_only) - (accumulate_60m - active_only) (zone)
+      recall -0.0827 [-0.2217, 0.021]   unsupported/h -81.3073 [-289.5291, 6.6593]
+      non-finite excluded (5/55): recall -0.0939 [-0.2469, 0.0239]   unsupported/h -92.1363 [-318.9737, 3.3155]
+  E10 decoder effect, no prompt: ab_none - none (R)
+      recall 0.0085 [0.0, 0.0298]   unsupported/h 0.0 [0.0, 0.0]
+      non-finite excluded (4/80): recall 0.0 [0.0, 0.0]   unsupported/h 0.0 [0.0, 0.0]
+  E10 decoder effect, active prompt: ab_active_only - active_only (R)
+      recall 0.0707 [0.0073, 0.1441]   unsupported/h 27.5388 [2.9169, 76.2721]
+      non-finite excluded (7/80): recall 0.0838 [0.0221, 0.1553]   unsupported/h 7.0378 [0.0, 16.2015]
+  E10 decoder effect, stale list: ab_accumulate_60m - accumulate_60m (R)
+      recall 0.0787 [0.026, 0.135]   unsupported/h 81.093 [4.5727, 231.5292]
+      non-finite excluded (9/80): recall 0.1084 [0.0306, 0.1999]   unsupported/h 10.8629 [1.8134, 22.732]
+  E10b [primary] mitigation, corrected decoder: gate_g2_fb_ab - ab_none_fb (R)
+      recall 0.0833 [0.0312, 0.135]   unsupported/h 1.685 [-16.1977, 15.8021]
+      non-finite excluded (0/80): recall 0.0833 [0.0312, 0.135]   unsupported/h 1.685 [-16.1977, 15.8021]
+  E10b X1f corrected: ab_active_only_fb - ab_none_fb (R)
+      recall -0.0382 [-0.1398, 0.0514]   unsupported/h 16.2251 [-12.7548, 51.2053]
+      non-finite excluded (0/80): recall -0.0382 [-0.1398, 0.0514]   unsupported/h 16.2251 [-12.7548, 51.2053]
+  E10b fallback effect corrected: ab_active_only_fb - ab_active_only (R)
+      recall 0.1088 [0.0098, 0.2308]   unsupported/h -31.1401 [-148.5341, 44.9017]
+      non-finite excluded (0/80): recall 0.1088 [0.0098, 0.2308]   unsupported/h -31.1401 [-148.5341, 44.9017]
+  E10b fallback effect corrected, no prompt: ab_none_fb - ab_none (R)
+      recall 0.042 [0.0, 0.0917]   unsupported/h 3.2552 [0.0, 10.5315]
+      non-finite excluded (0/80): recall 0.042 [0.0, 0.0917]   unsupported/h 3.2552 [0.0, 10.5315]
+  E10b corrected vs original mitigation: gate_g2_fb_ab - gate_g2_fb (R)
+      recall 0.0085 [-0.0092, 0.0328]   unsupported/h -3.1741 [-7.9372, 0.0]
+      non-finite excluded (23/80): recall 0.0 [0.0, 0.0]   unsupported/h 0.0 [0.0, 0.0]
+  E10c P10c (fix B only) b_active_only - b_none (R)
+      recall -0.1673 [-0.3091, -0.0442]   unsupported/h 44.1995 [-28.3261, 159.4731]
+      non-finite excluded (0/80): recall -0.1673 [-0.3091, -0.0442]   unsupported/h 44.1995 [-28.3261, 159.4731]
+  E10c fix A effect, active prompt: ab_active_only - b_active_only (R)
+      recall 0.0624 [-0.0118, 0.1415]   unsupported/h 6.4208 [0.0, 14.7574]
+      non-finite excluded (0/80): recall 0.0624 [-0.0118, 0.1415]   unsupported/h 6.4208 [0.0, 14.7574]
+  E10c fix A effect, no prompt: ab_none - b_none (R)
+      recall 0.0 [0.0, 0.0]   unsupported/h 0.0 [0.0, 0.0]
+      non-finite excluded (0/80): recall 0.0 [0.0, 0.0]   unsupported/h 0.0 [0.0, 0.0]
+  E10c P10c-stale (fix B only) b_accumulate_60m - b_active_only (zone)
+      recall -0.1902 [-0.3354, -0.0691]   unsupported/h 27.1084 [-11.2783, 70.2658]
+      non-finite excluded (0/55): recall -0.1902 [-0.3354, -0.0691]   unsupported/h 27.1084 [-11.2783, 70.2658]
+  E10c fix A effect, stale list: ab_accumulate_60m - b_accumulate_60m (R)
+      recall 0.0995 [0.0325, 0.1694]   unsupported/h 9.6439 [1.6077, 20.1955]
+      non-finite excluded (0/80): recall 0.0995 [0.0325, 0.1694]   unsupported/h 9.6439 [1.6077, 20.1955]
+  E10c fix A x stale list: (ab_accumulate_60m - ab_active_only) - (b_accumulate_60m - b_active_only) (zone)
+      recall -0.0827 [-0.2217, 0.021]   unsupported/h -83.8252 [-290.9275, 2.9325]
+      non-finite excluded (0/55): recall -0.0827 [-0.2217, 0.021]   unsupported/h -83.8252 [-290.9275, 2.9325]
+  E10d [key] candidate-matched, corrected: gate_g2_fb_ab - ab_e8_L2 (R)
+      recall 0.0833 [0.0325, 0.1303]   unsupported/h -1.5617 [-18.7431, 11.8416]
+      non-finite excluded (0/80): recall 0.0833 [0.0325, 0.1303]   unsupported/h -1.5617 [-18.7431, 11.8416]
+  E10d [key] pass-matched, corrected: gate_g2_fb_ab - ab_e8_L4 (R)
+      recall 0.0748 [0.0176, 0.1366]   unsupported/h 4.827 [-9.6626, 17.208]
+      non-finite excluded (0/80): recall 0.0748 [0.0176, 0.1366]   unsupported/h 4.827 [-9.6626, 17.208]
+  E10d tie-matched, corrected: gate_g2_fb_ab - ab_e8_Lt2 (R)
+      recall 0.0664 [0.0105, 0.1206]   unsupported/h -1.5617 [-18.7431, 11.8416]
+      non-finite excluded (0/80): recall 0.0664 [0.0105, 0.1206]   unsupported/h -1.5617 [-18.7431, 11.8416]
+  E10d tie-matched, corrected: gate_g2_fb_ab - ab_e8_Lt4 (R)
+      recall 0.0664 [0.0042, 0.1334]   unsupported/h 4.827 [-9.6626, 17.208]
+      non-finite excluded (0/80): recall 0.0664 [0.0042, 0.1334]   unsupported/h 4.827 [-9.6626, 17.208]
+  E10d other rules, corrected: gate_g2_fb_ab - ab_e8_P4 (R)
+      recall 0.0829 [0.019, 0.1449]   unsupported/h -0.0152 [-13.4511, 10.825]
+      non-finite excluded (0/80): recall 0.0829 [0.019, 0.1449]   unsupported/h -0.0152 [-13.4511, 10.825]
+  E10d other rules, corrected: gate_g2_fb_ab - ab_e8_C4 (R)
+      recall 0.0873 [0.0325, 0.1409]   unsupported/h 6.4867 [-8.2685, 18.6488]
+      non-finite excluded (0/80): recall 0.0873 [0.0325, 0.1409]   unsupported/h 6.4867 [-8.2685, 18.6488]
+  E10d compute alone, corrected: ab_e8_L2 - ab_none_fb (R)
+      recall -0.0 [-0.0204, 0.0187]   unsupported/h 3.2467 [0.0, 8.1111]
+      non-finite excluded (0/80): recall -0.0 [-0.0204, 0.0187]   unsupported/h 3.2467 [0.0, 8.1111]
+  E10d compute alone, corrected: ab_e8_L4 - ab_none_fb (R)
+      recall 0.0084 [-0.0366, 0.0516]   unsupported/h -3.142 [-16.3217, 8.7774]
+      non-finite excluded (0/80): recall 0.0084 [-0.0366, 0.0516]   unsupported/h -3.142 [-16.3217, 8.7774]
+
+levels (R):
+  ab_accumulate_60m    recall 0.3252 [0.2173, 0.4313]   unsupported/h 270.4695 [33.3813, 546.2486]   {"words_per_window": 57.99, "low_logprob_windows": 39, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  ab_active_only       recall 0.6149 [0.504, 0.7231]   unsupported/h 123.0761 [50.3112, 238.1249]   {"words_per_window": 75.48, "low_logprob_windows": 23, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  ab_active_only_fb    recall 0.7237 [0.6365, 0.813]   unsupported/h 91.936 [60.8224, 125.965]   {"words_per_window": 79.2, "low_logprob_windows": 13, "nonfinite_any_constituent": 0, "model_passes_per_window": 2.075, "model_passes_per_window_R": 2.1}
+  ab_e8_C2             recall 0.7619 [0.6932, 0.8312]   unsupported/h 75.7109 [49.3546, 104.9298]   {"words_per_window": 89.39, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 2.1, "model_passes_per_window_R": 2.05}
+  ab_e8_C4             recall 0.7578 [0.6894, 0.8267]   unsupported/h 70.9092 [47.1503, 96.5329]   {"words_per_window": 89.67, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 4.1, "model_passes_per_window_R": 4.05}
+  ab_e8_L2             recall 0.7618 [0.6985, 0.8262]   unsupported/h 78.9576 [50.599, 110.3621]   {"words_per_window": 90.99, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 2.1, "model_passes_per_window_R": 2.05}
+  ab_e8_L4             recall 0.7703 [0.7096, 0.8292]   unsupported/h 72.5689 [45.6897, 102.8832]   {"words_per_window": 94.62, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 4.1, "model_passes_per_window_R": 4.05}
+  ab_e8_Lt2            recall 0.7787 [0.7126, 0.8442]   unsupported/h 78.9576 [50.599, 110.3621]   {"words_per_window": 90.99, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 2.1, "model_passes_per_window_R": 2.05}
+  ab_e8_Lt4            recall 0.7787 [0.7128, 0.8409]   unsupported/h 72.5689 [45.6897, 102.8832]   {"words_per_window": 94.62, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 4.1, "model_passes_per_window_R": 4.05}
+  ab_e8_P2             recall 0.7538 [0.6831, 0.8248]   unsupported/h 72.5689 [47.2748, 100.287]   {"words_per_window": 90.23, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 2.1, "model_passes_per_window_R": 2.05}
+  ab_e8_P4             recall 0.7622 [0.6929, 0.8304]   unsupported/h 77.4111 [50.5364, 106.2411]   {"words_per_window": 92.42, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 4.1, "model_passes_per_window_R": 4.05}
+  ab_none              recall 0.7198 [0.6257, 0.8108]   unsupported/h 72.4557 [47.5321, 100.8268]   {"words_per_window": 89.33, "low_logprob_windows": 1, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  ab_none_fb           recall 0.7619 [0.6932, 0.8312]   unsupported/h 75.7109 [49.3546, 104.9298]   {"words_per_window": 89.62, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.1, "model_passes_per_window_R": 1.05}
+  ab_u_s1              recall 0.6999 [0.6029, 0.798]   unsupported/h 75.7024 [49.6255, 104.8479]   {"words_per_window": 86.28, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  ab_u_s2              recall 0.7492 [0.6774, 0.8136]   unsupported/h 64.4563 [40.9584, 89.8533]   {"words_per_window": 90.86, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  ab_u_s3              recall 0.6831 [0.6005, 0.7761]   unsupported/h 77.4601 [50.4186, 107.2846]   {"words_per_window": 90.04, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  accumulate_60m       recall 0.2465 [0.1421, 0.3584]   unsupported/h 189.3765 [11.6813, 438.4731]   {"words_per_window": 35.74, "low_logprob_windows": 64, "nonfinite_any_constituent": 13, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  active_only          recall 0.5442 [0.4096, 0.6739]   unsupported/h 95.5373 [34.8511, 203.8355]   {"words_per_window": 52.97, "low_logprob_windows": 49, "nonfinite_any_constituent": 8, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  active_only_fb       recall 0.6942 [0.6089, 0.7791]   unsupported/h 77.308 [50.0399, 106.9725]   {"words_per_window": 71.88, "low_logprob_windows": 14, "nonfinite_any_constituent": 30, "model_passes_per_window": 2.383, "model_passes_per_window_R": 2.15}
+  b_accumulate_60m     recall 0.2257 [0.12, 0.3438]   unsupported/h 260.8256 [22.6884, 537.5261]   {"words_per_window": 37.56, "low_logprob_windows": 66, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  b_active_only        recall 0.5525 [0.4166, 0.6805]   unsupported/h 116.6553 [44.5127, 231.658]   {"words_per_window": 53.22, "low_logprob_windows": 50, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  b_none               recall 0.7198 [0.6257, 0.8108]   unsupported/h 72.4557 [47.5321, 100.8268]   {"words_per_window": 89.33, "low_logprob_windows": 1, "nonfinite_any_constituent": 0, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  gate_g2_d0_ab        recall 0.7651 [0.6941, 0.8287]   unsupported/h 72.5385 [46.9244, 100.3116]   {"words_per_window": 98.65, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 2.0, "model_passes_per_window_R": 2.0}
+  gate_g2_fb           recall 0.8366 [0.7842, 0.8911]   unsupported/h 80.57 [51.5842, 112.0994]   {"words_per_window": 93.67, "low_logprob_windows": 2, "nonfinite_any_constituent": 34, "model_passes_per_window": 3.458, "model_passes_per_window_R": 3.188}
+  gate_g2_fb_ab        recall 0.8451 [0.7941, 0.8984]   unsupported/h 77.3959 [49.8821, 107.3126]   {"words_per_window": 96.65, "low_logprob_windows": 0, "nonfinite_any_constituent": 0, "model_passes_per_window": 3.175, "model_passes_per_window_R": 3.15}
+  none                 recall 0.7113 [0.6166, 0.8017]   unsupported/h 72.4557 [47.5321, 100.8268]   {"words_per_window": 84.65, "low_logprob_windows": 0, "nonfinite_any_constituent": 7, "model_passes_per_window": 1.0, "model_passes_per_window_R": 1.0}
+  none_fb              recall 0.7364 [0.661, 0.8121]   unsupported/h 75.7109 [49.3546, 104.9298]   {"words_per_window": 84.19, "low_logprob_windows": 0, "nonfinite_any_constituent": 7, "model_passes_per_window": 1.075, "model_passes_per_window_R": 1.038}
+
+H10a non-finite windows (any constituent): none 7, active_only 8, accumulate_60m 13, ab_none 0, ab_active_only 0, ab_accumulate_60m 0, b_none 0, b_active_only 0, b_accumulate_60m 0
+
+gates: {"gate_g2_fb": {"windows_using_unprompted": 53, "windows": 120, "equal_word_count_ties": 5}, "gate_g2_fb_ab": {"windows_using_unprompted": 52, "windows": 120, "equal_word_count_ties": 4}, "gate_g2_d0_ab": {"windows_using_unprompted": 50, "windows": 120, "equal_word_count_ties": 3}}
+E10d selection frequency: {"ab_e8_L2": {"ab_none_fb": 97, "ab_u_s1": 23}, "ab_e8_Lt2": {"ab_u_s1": 66, "ab_none_fb": 54}, "ab_e8_P2": {"ab_none_fb": 92, "ab_u_s1": 28}, "ab_e8_C2": {"ab_none_fb": 119, "ab_u_s1": 1}, "ab_e8_L4": {"ab_u_s2": 22, "ab_none_fb": 72, "ab_u_s3": 10, "ab_u_s1": 16}, "ab_e8_Lt4": {"ab_u_s2": 47, "ab_none_fb": 10, "ab_u_s3": 14, "ab_u_s1": 49}, "ab_e8_P4": {"ab_u_s2": 17, "ab_none_fb": 62, "ab_u_s3": 19, "ab_u_s1": 22}, "ab_e8_C4": {"ab_none_fb": 96, "ab_u_s3": 6, "ab_u_s2": 8, "ab_u_s1": 10}}
+reproducibility subset: {"windows": 10, "greedy_reproduces": 10, "fallback_reproduces": 10, "windows_with_sampled_retry": 4, "sampled_retry_windows_reproducing": 4, "mean_seconds_ab_none": 10.77, "mean_seconds_ab_active_fb": 12.64}
+decoding cost: {"ab_none.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 989.0}, "ab_active_only.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 1111.7}, "ab_accumulate_60m.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 1073.9}, "ab_none_fb.jsonl": {"top_level_decode_calls": 7, "cached": 0, "reused": 113, "model_passes": 132, "decode_seconds_recorded": 1082.9}, "ab_active_only_fb.jsonl": {"top_level_decode_calls": 41, "cached": 0, "reused": 79, "model_passes": 249, "decode_seconds_recorded": 1687.7}, "b_none.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 1206.7}, "b_active_only.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 865.1}, "b_accumulate_60m.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 851.5}, "ab_u_s1.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 1171.5}, "ab_u_s2.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 1158.2}, "ab_u_s3.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 1163.8}}

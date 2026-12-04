@@ -1,0 +1,615 @@
+
+019 
+WUUS54 KMEG 030955
+SVRMEG
+MSC003-009-139-031045-
+/O.NEW.KMEG.SV.W.0055.200303T0955Z-200303T1045Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+355 AM CST Tue Mar 3 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Central Tippah County in northeastern Mississippi...
+  Northern Benton County in northeastern Mississippi...
+  Western Alcorn County in northeastern Mississippi...
+
+* Until 445 AM CST.
+
+* At 354 AM CST, a severe thunderstorm was located near Snow Lake
+  Shores, or 14 miles northwest of Ripley, moving east at 50 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Corinth, Ripley, Snow Lake Shores, Canaan, Hinkle, Theo,
+  Gravestown, Walnut, Ashland, Falkner, Kossuth, Chalybeate, Murry,
+  Brody, Collinstown, Wenasoga, Biggersville, New Canaan, Whitten
+  Town and Hamilton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3476 8855 3475 8856 3475 8930 3481 8930
+      3499 8921 3499 8851
+TIME...MOT...LOC 0954Z 272DEG 45KT 3486 8916 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+261 
+WUUS54 KMEG 030911
+SVRMEG
+MSC009-033-093-TNC047-069-031000-
+/O.NEW.KMEG.SV.W.0054.200303T0911Z-200303T1000Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+311 AM CST Tue Mar 3 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern DeSoto County in northwestern Mississippi...
+  Northern Marshall County in northwestern Mississippi...
+  Northern Benton County in northeastern Mississippi...
+  Southern Fayette County in western Tennessee...
+  Southwestern Hardeman County in western Tennessee...
+
+* Until 400 AM CST.
+
+* At 311 AM CST, a severe thunderstorm was located near Lewisburg, or
+  near Olive Branch, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Olive Branch, Holly Springs, Lamar, Byhalia, Snow Lake Shores,
+  Canaan, Mt Pleasant, Lewisburg, Michigan City, Red Banks, Slayden,
+  Piperton, Ashland, Grand Junction, Saulsbury, Coal Oil Corner,
+  Cayce, Cockrum, Watson and Cedarview.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3480 8909 3478 8993 3499 8984 3499 8965
+      3501 8964 3505 8909
+TIME...MOT...LOC 0911Z 265DEG 46KT 3489 8975 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+752 
+WUUS54 KMEG 030853
+SVRMEG
+TNC017-033-077-113-030945-
+/O.NEW.KMEG.SV.W.0053.200303T0853Z-200303T0945Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+253 AM CST Tue Mar 3 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Crockett County in western Tennessee...
+  Northwestern Henderson County in western Tennessee...
+  Southwestern Carroll County in western Tennessee...
+  Madison County in western Tennessee...
+
+* Until 345 AM CST.
+
+* At 253 AM CST, a severe thunderstorm was located near Adair, or 7
+  miles west of Jackson, moving east at 50 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Jackson, Humboldt, Lexington, Fairview, Three Way, Bemis, Blue
+  Goose, Parkers Crossroads, Adair, Bargerton, Wildersville, Carroll,
+  Gadsden, Clarksburg, Hickory Flat, Neely, Cedar Grove,
+  Huntersville, Beech Bluff and Westover.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3556 8832 3554 8854 3558 8856 3559 8860
+      3558 8862 3553 8864 3549 8908 3562 8907
+      3579 8901 3580 8892 3579 8871 3582 8870
+      3586 8835
+TIME...MOT...LOC 0853Z 261DEG 44KT 3562 8896 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+081 
+WUUS54 KMEG 030750
+SVRMEG
+ARC035-093-TNC157-167-030830-
+/O.NEW.KMEG.SV.W.0052.200303T0750Z-200303T0830Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+150 AM CST Tue Mar 3 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Mississippi County in eastern Arkansas...
+  Northeastern Crittenden County in eastern Arkansas...
+  Southwestern Tipton County in western Tennessee...
+  North central Shelby County in western Tennessee...
+
+* Until 230 AM CST.
+
+* At 150 AM CST, a severe thunderstorm was located near Gilmore, or 9
+  miles west of Meeman Shelby Forest State Park, moving east at 45
+  mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Munford, Gilmore, Dixonville, Atoka, Turrell, St Thomas, Shawnee,
+  Menesha, Quito, Wilkinsville, Lambethville, Stacy, Pecan Point,
+  Drummonds, Frenchmans Bayou and Wapanocca National Wildlife Refuge.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3558 8996 3540 8982 3532 9028 3542 9031
+TIME...MOT...LOC 0750Z 252DEG 37KT 3538 9022 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+858 
+WUUS54 KMEG 030738
+SVRMEG
+TNC005-039-077-030830-
+/O.NEW.KMEG.SV.W.0051.200303T0738Z-200303T0830Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+138 AM CST Tue Mar 3 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Henderson County in western Tennessee...
+  Southeastern Benton County in western Tennessee...
+  Northern Decatur County in western Tennessee...
+
+* Until 230 AM CST.
+
+* At 138 AM CST, a severe thunderstorm was located near Natchez Trace
+  State Forest, moving east at 45 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Lexington, Natchez Trace State Park, Natchez Trace State Forest,
+  Parsons, Darden, Parkers Crossroads, Busseltown, Jeannette, I-40
+  Near The Tennessee River, Rock Hill, Sugar Tree, Timberlake,
+  Hickory Forks, Cozette, Bible Hill and Chesterfield.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3587 8794 3583 8797 3578 8798 3572 8803
+      3570 8803 3568 8802 3566 8802 3561 8840
+      3575 8844 3582 8825 3582 8818 3585 8818
+      3594 8793 3591 8793
+TIME...MOT...LOC 0738Z 253DEG 38KT 3571 8834 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+
+
+209 
+WUUS54 KMEG 030625
+SVRMEG
+ARC021-031-055-MOC069-030715-
+/O.NEW.KMEG.SV.W.0050.200303T0625Z-200303T0715Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+1225 AM CST Tue Mar 3 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Greene County in eastern Arkansas...
+  Northeastern Craighead County in eastern Arkansas...
+  Southeastern Clay County in eastern Arkansas...
+  Southern Dunklin County in southeastern Missouri...
+
+* Until 115 AM CST.
+
+* At 1225 AM CST, a severe thunderstorm was located over Lake
+  Frierson State Park, moving northeast at 50 mph.
+
+  HAZARD...Half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Damage to vehicles is expected.
+
+* Locations impacted include...
+  Jonesboro, Paragould, Kennett, Rector, Senath, Brookland,
+  Marmaduke, Crowleys Ridge State Park, Lake Frierson State Park, Oak
+  Grove Heights, Cardwell, Arbyrd, Walcott, Nimmons, Mounds,
+  Halliday, West Kennett, Leonard, Bethel and Finch.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for eastern
+Arkansas...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3621 8996 3612 8996 3583 9071 3599 9082
+      3638 9007
+TIME...MOT...LOC 0625Z 240DEG 43KT 3595 9069 
+
+HAIL...1.25IN
+WIND...<50MPH
+ 
+$$
+
+
+
+646 
+WUUS54 KMEG 030556
+SVRMEG
+ARC031-055-030645-
+/O.NEW.KMEG.SV.W.0049.200303T0556Z-200303T0645Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+1156 PM CST Mon Mar 2 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  South central Greene County in eastern Arkansas...
+  Craighead County in eastern Arkansas...
+
+* Until 1245 AM CST.
+
+* At 1155 PM CST, a severe thunderstorm was located near Swifton, or
+  13 miles northeast of Newport, moving east at 45 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Jonesboro, Paragould, Bono, Lake City, Bay, Brookland, Cash, Egypt,
+  Hergett, Apt, Valley View, Schug, Gum Point, Farrville, Dorothy,
+  Lester, Winesburg, Bethel, Lache Lake and Herndon.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3588 9103 3589 9102 3588 9087 3592 9087
+      3603 9045 3577 9038 3570 9090 3571 9104
+TIME...MOT...LOC 0555Z 256DEG 37KT 3578 9108 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+620 
+WUUS54 KMEG 030445
+SVRMEG
+TNC005-017-079-030530-
+/O.NEW.KMEG.SV.W.0048.200303T0445Z-200303T0530Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+1045 PM CST Mon Mar 2 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Benton County in western Tennessee...
+  Northeastern Carroll County in western Tennessee...
+  Southern Henry County in western Tennessee...
+
+* Until 1130 PM CST.
+
+* At 1045 PM CST, a severe thunderstorm was located near McKenzie,
+  moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  McKenzie, Huntingdon, Camden, Bruceton, Vale, Springville, Hollow
+  Rock, Big Sandy, Henry, Mansfield, Haigler Ridge, Manleyville,
+  Hico, Van Dyke, Mixie, Spring Creek, Crews Store, Ephesus and
+  Nathan Bedford Forrest State Park.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3601 8847
+      3618 8853 3633 8797 3627 8794 3622 8795
+      3621 8794 3618 8793 3617 8792
+TIME...MOT...LOC 0445Z 256DEG 33KT 3612 8841 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+179 
+WUUS54 KMEG 030401
+SVRMEG
+TNC017-053-079-183-030445-
+/O.NEW.KMEG.SV.W.0047.200303T0401Z-200303T0445Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+1001 PM CST Mon Mar 2 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southern Weakley County in western Tennessee...
+  Central Gibson County in western Tennessee...
+  Northwestern Carroll County in western Tennessee...
+  Southwestern Henry County in western Tennessee...
+
+* Until 1045 PM CST.
+
+* At 1001 PM CST, a severe thunderstorm was located over Dyer, or
+  near Trenton, moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  McKenzie, Trenton, Dresden, Dyer, Greenfield, Gleason, Rutherford,
+  Bradford, Routon, Henry, Yorkville, Sandhill, Tuckers Corner,
+  Grizzard, Good Luck, Como, Currie, Staffords Store, Vaughns Grove
+  and Barrons Corner.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3594 8903 3611 8911 3637 8839 3611 8828
+TIME...MOT...LOC 0401Z 250DEG 37KT 3606 8899 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+356 
+WUUS54 KMEG 030339
+SVRMEG
+MOC069-030430-
+/O.NEW.KMEG.SV.W.0046.200303T0339Z-200303T0430Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+939 PM CST Mon Mar 2 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Dunklin County in southeastern Missouri...
+
+* Until 1030 PM CST.
+
+* At 939 PM CST, a severe thunderstorm was located over Qulin, or 9
+  miles north of Chalk Bluff Natural Area, moving east at 35 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Malden, Glennonville, Brian, Valley Ridge, Providence, Morris State
+  Park and Townley.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3663 8996 3654 8995 3651 8996 3652 9022
+      3654 9021 3655 9019 3657 9018 3659 9019
+      3660 9017 3661 9017 3662 9016 3661 9016
+      3662 9015 3663 9015
+TIME...MOT...LOC 0339Z 266DEG 30KT 3662 9026 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+945 
+WUUS54 KMEG 020055
+SVRMEG
+ARC031-093-MOC069-155-020145-
+/O.NEW.KMEG.SV.W.0045.200302T0055Z-200302T0145Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+655 PM CST Sun Mar 1 2020
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  East central Craighead County in eastern Arkansas...
+  Northwestern Mississippi County in eastern Arkansas...
+  Southwestern Pemiscot County in southeastern Missouri...
+  Southeastern Dunklin County in southeastern Missouri...
+
+* Until 745 PM CST.
+
+* At 654 PM CST, a severe thunderstorm was located over Monette,
+  moving northeast at 35 mph.
+
+  HAZARD...Quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Damage to vehicles is expected.
+
+* Locations impacted include...
+  Blytheville, Gosnell, Manila, Leachville, Monette, Hornersville,
+  Jolliff Store, Happy Corners, Delfore, Calumet, Vail, Macey, Big
+  Lake, Carmi, Whisp, Buckeye, Burton, Arkmo, Woodland Corner and
+  Walters.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3581 9031 3593 9039 3621 8997 3592 8980
+TIME...MOT...LOC 0054Z 244DEG 31KT 3589 9029 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+MJ
+
+

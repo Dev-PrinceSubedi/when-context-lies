@@ -1,0 +1,3551 @@
+
+939 
+WWUS54 KJAN 250337
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1037 PM CDT Fri Mar 24 2023
+
+MSC025-250347-
+/O.CAN.KJAN.TO.W.0031.000000T0000Z-230325T0400Z/
+Clay MS-
+1037 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHWESTERN CLAY COUNTY IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.  However gusty winds are
+still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until midnight CDT for north
+central and northeastern Mississippi.
+
+LAT...LON 3381 8872 3374 8872 3372 8903 3374 8904
+      3375 8903 3376 8896 3376 8893 3381 8893
+TIME...MOT...LOC 0334Z 244DEG 43KT 3383 8879 
+
+$$
+
+19
+
+
+
+152 
+WWUS54 KJAN 250326
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1026 PM CDT Fri Mar 24 2023
+
+MSC155-250336-
+/O.CAN.KJAN.TO.W.0031.000000T0000Z-230325T0400Z/
+Webster MS-
+1026 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN WEBSTER COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for north
+central and northeastern Mississippi.
+
+LAT...LON 3381 8872 3374 8872 3372 8903 3374 8904
+      3375 8903 3376 8896 3376 8893 3381 8893
+TIME...MOT...LOC 0326Z 251DEG 47KT 3377 8893 
+
+$$
+
+MSC025-250400-
+/O.CON.KJAN.TO.W.0031.000000T0000Z-230325T0400Z/
+Clay MS-
+1026 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1100 PM CDT FOR
+NORTHWESTERN CLAY COUNTY...
+    
+At 1026 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Montpelier, moving east at 55 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northwestern Clay County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3381 8872 3374 8872 3372 8903 3374 8904
+      3375 8903 3376 8896 3376 8893 3381 8893
+TIME...MOT...LOC 0326Z 251DEG 47KT 3377 8893 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+516 
+WWUS54 KJAN 250319
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1019 PM CDT Fri Mar 24 2023
+
+MSC025-155-250400-
+/O.CON.KJAN.TO.W.0031.000000T0000Z-230325T0400Z/
+Webster MS-Clay MS-
+1019 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1100 PM CDT FOR
+NORTHEASTERN WEBSTER AND NORTHWESTERN CLAY COUNTIES...
+    
+At 1019 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Montpelier, moving east at 60 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Webster and northwestern Clay Counties, including the
+following locations... Mantee.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3374 8872 3366 8909 3374 8913 3374 8904
+      3375 8903 3376 8893 3381 8893 3381 8872
+TIME...MOT...LOC 0319Z 254DEG 50KT 3373 8904 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+630 
+WWUS54 KJAN 250310
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1010 PM CDT Fri Mar 24 2023
+
+MSC025-155-250400-
+/O.CON.KJAN.TO.W.0031.000000T0000Z-230325T0400Z/
+Webster MS-Clay MS-
+1010 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1100 PM CDT FOR
+NORTHEASTERN WEBSTER AND NORTHWESTERN CLAY COUNTIES...
+    
+At 1010 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Clarkson, or 14 miles west of Montpelier, moving
+northeast at 60 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Montpelier around 1025 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Mantee.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3374 8872 3359 8918 3372 8921 3372 8919
+      3374 8919 3374 8904 3375 8903 3376 8893
+      3381 8893 3381 8872
+TIME...MOT...LOC 0310Z 246DEG 53KT 3367 8919 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+405 
+WWUS54 KJAN 250300
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+1000 PM CDT Fri Mar 24 2023
+
+MSC097-155-250315-
+/O.CON.KJAN.TO.W.0030.000000T0000Z-230325T0315Z/
+Webster MS-Montgomery MS-
+1000 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR
+NORTHWESTERN WEBSTER AND NORTHWESTERN MONTGOMERY COUNTIES...
+    
+At 1000 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Bellefontaine, or 22 miles west of Montpelier,
+moving northeast at 55 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northwestern Webster and northwestern Montgomery Counties, including
+the following locations... Walthall.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3345 8978 3363 8979 3368 8951 3372 8941
+      3372 8919 3374 8919 3358 8915
+TIME...MOT...LOC 0300Z 243DEG 50KT 3365 8933 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+115 
+WWUS54 KJAN 250257
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+957 PM CDT Fri Mar 24 2023
+
+MSC015-250307-
+/O.CAN.KJAN.TO.W.0030.000000T0000Z-230325T0315Z/
+Carroll MS-
+957 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN CARROLL COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for central and
+north central Mississippi.
+
+LAT...LON 3353 8914 3353 8922 3340 8970 3340 8971
+      3342 8972 3342 8978 3363 8979 3368 8967
+      3368 8951 3372 8951 3372 8919 3374 8919
+TIME...MOT...LOC 0257Z 241DEG 42KT 3363 8940 
+
+$$
+
+MSC097-155-250315-
+/O.CON.KJAN.TO.W.0030.000000T0000Z-230325T0315Z/
+Webster MS-Montgomery MS-
+957 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR WEBSTER
+AND MONTGOMERY COUNTIES...
+    
+At 957 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Embry, or 21 miles northeast of Winona, moving
+northeast at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Bellefontaine around 1005 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Walthall.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3353 8914 3353 8922 3340 8970 3340 8971
+      3342 8972 3342 8978 3363 8979 3368 8967
+      3368 8951 3372 8951 3372 8919 3374 8919
+TIME...MOT...LOC 0257Z 241DEG 42KT 3363 8940 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+917 
+WWUS54 KJAN 250243
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+943 PM CDT Fri Mar 24 2023
+
+MSC015-097-155-250315-
+/O.CON.KJAN.TO.W.0030.000000T0000Z-230325T0315Z/
+Carroll MS-Webster MS-Montgomery MS-
+943 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR
+NORTHEASTERN CARROLL...WEBSTER AND MONTGOMERY COUNTIES...
+        
+At 942 PM CDT, a confirmed large and extremely dangerous tornado was
+located near Lodi, or 10 miles northeast of Winona, moving northeast
+at 65 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Embry around 955 PM CDT.
+  Bellefontaine around 1000 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Walthall.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3353 8914 3353 8922 3350 8932 3335 8989
+      3358 8989 3368 8967 3368 8951 3372 8951
+      3372 8919 3374 8919
+TIME...MOT...LOC 0242Z 242DEG 56KT 3355 8957 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+742 
+WWUS54 KJAN 250232
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+932 PM CDT Fri Mar 24 2023
+
+MSC015-097-155-250315-
+/O.CON.KJAN.TO.W.0030.000000T0000Z-230325T0315Z/
+Carroll MS-Webster MS-Montgomery MS-
+932 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR WINONA...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR EASTERN
+CARROLL...WEBSTER AND MONTGOMERY COUNTIES...
+        
+At 932 PM CDT, a confirmed large and destructive tornado was located
+over Winona, moving northeast at 60 mph.
+
+TORNADO EMERGENCY for WINONA! This is a PARTICULARLY DANGEROUS 
+SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Kilmichael around 940 PM CDT.
+  Lodi and Sweatman around 945 PM CDT.
+  Eupora, Bellefontaine and Embry around 1000 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Walthall.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3353 8914 3353 8922 3350 8932 3347 8934
+      3347 8936 3344 8941 3344 8945 3342 8945
+      3327 8989 3358 8989 3368 8967 3368 8951
+      3372 8951 3372 8919 3374 8919
+TIME...MOT...LOC 0232Z 242DEG 50KT 3346 8975 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+584 
+WWUS54 KJAN 250227
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+927 PM CDT Fri Mar 24 2023
+
+MSC015-097-155-250315-
+/O.CON.KJAN.TO.W.0030.000000T0000Z-230325T0315Z/
+Carroll MS-Webster MS-Montgomery MS-
+927 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR WINONA...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR EASTERN
+CARROLL...WEBSTER AND MONTGOMERY COUNTIES...
+        
+At 926 PM CDT, a confirmed large and destructive tornado was located
+near Coila, or 9 miles southwest of Winona, moving northeast at 50
+mph.
+
+TORNADO EMERGENCY for WINONA! This is a PARTICULARLY DANGEROUS 
+SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Vaiden around 930 PM CDT.
+  Winona around 935 PM CDT.
+  Kilmichael around 945 PM CDT.
+  Lodi and Sweatman around 955 PM CDT.
+  Embry around 1005 PM CDT.
+  Eupora and Bellefontaine around 1010 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Walthall.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3353 8914 3353 8922 3350 8932 3347 8934
+      3347 8936 3344 8941 3344 8945 3342 8945
+      3327 8989 3358 8989 3368 8967 3368 8951
+      3372 8951 3372 8919 3374 8919
+TIME...MOT...LOC 0226Z 243DEG 43KT 3341 8986 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+786 
+WWUS54 KJAN 250220
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+920 PM CDT Fri Mar 24 2023
+
+MSC015-051-250230-
+/O.CON.KJAN.TO.W.0029.000000T0000Z-230325T0230Z/
+Holmes MS-Carroll MS-
+920 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 930 PM CDT FOR
+NORTHWESTERN HOLMES AND WESTERN CARROLL COUNTIES...
+        
+At 920 PM CDT, a confirmed large and extremely dangerous tornado was
+located over Coila, or near Black Hawk, moving northeast at 60 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northwestern Holmes and western Carroll Counties, including the
+following locations... Carrollton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3359 8987 3332 8987 3316 9033 3328 9033
+      3333 9018 3339 9017
+TIME...MOT...LOC 0220Z 244DEG 51KT 3337 8993 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+251 
+WWUS54 KJAN 250210
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+910 PM CDT Fri Mar 24 2023
+
+MSC015-051-250230-
+/O.CON.KJAN.TO.W.0029.000000T0000Z-230325T0230Z/
+Holmes MS-Carroll MS-
+910 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 930 PM CDT FOR NORTHERN
+HOLMES AND WESTERN CARROLL COUNTIES...
+        
+At 910 PM CDT, a confirmed large and extremely dangerous tornado was
+located near Black Hawk, moving northeast at 55 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Emory around 915 PM CDT.
+  Coila around 920 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Carrollton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3359 8987 3326 8987 3312 9033 3328 9033
+      3333 9018 3340 9017
+TIME...MOT...LOC 0210Z 242DEG 47KT 3331 9008 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+575 
+WWUS54 KJAN 250201
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+901 PM CDT Fri Mar 24 2023
+
+MSC053-083-250211-
+/O.CAN.KJAN.TO.W.0029.000000T0000Z-230325T0230Z/
+Leflore MS-Humphreys MS-
+901 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SOUTHERN LEFLORE AND EAST CENTRAL
+HUMPHREYS COUNTIES IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has !moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for central and
+north central Mississippi.
+
+LAT...LON 3359 8987 3326 8987 3312 9033 3330 9033
+      3332 9030 3331 9031 3331 9029 3333 9029
+      3335 9025 3333 9018 3340 9017
+TIME...MOT...LOC 0201Z 238DEG 44KT 3325 9021 
+
+$$
+
+MSC015-051-250230-
+/O.CON.KJAN.TO.W.0029.000000T0000Z-230325T0230Z/
+Holmes MS-Carroll MS-
+901 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 930 PM CDT FOR NORTHERN
+HOLMES AND WESTERN CARROLL COUNTIES...
+        
+At 901 PM CDT, a confirmed large and extremely dangerous tornado was
+located near Tchula, or 12 miles southwest of Black Hawk, moving
+northeast at 50 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Black Hawk and Seven Pines around 915 PM CDT.
+  Coila around 920 PM CDT.
+  North Carrollton around 930 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Cruger
+and Carrollton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3359 8987 3326 8987 3312 9033 3330 9033
+      3332 9030 3331 9031 3331 9029 3333 9029
+      3335 9025 3333 9018 3340 9017
+TIME...MOT...LOC 0201Z 238DEG 44KT 3325 9021 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+019 
+WWUS54 KJAN 250155
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+855 PM CDT Fri Mar 24 2023
+
+MSC053-250204-
+/O.EXP.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-
+855 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR HUMPHREYS COUNTY WILL EXPIRE AT 900 PM
+CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until midnight CDT for central,
+north central, northwestern and west central Mississippi.
+
+LAT...LON 3314 9033 3310 9035 3313 9038 3308 9037
+      3311 9043 3305 9043 3297 9065 3309 9066
+      3310 9070 3311 9068 3317 9068 3330 9045
+      3326 9044 3324 9037 3331 9034
+TIME...MOT...LOC 0154Z 237DEG 49KT 3321 9030 
+
+$$
+
+CME
+
+
+
+712 
+WWUS54 KJAN 250153
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+853 PM CDT Fri Mar 24 2023
+
+MSC015-051-053-083-250230-
+/O.CON.KJAN.TO.W.0029.000000T0000Z-230325T0230Z/
+Holmes MS-Carroll MS-Leflore MS-Humphreys MS-
+853 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR TCHULA...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 930 PM CDT FOR NORTHERN
+HOLMES...WESTERN CARROLL...SOUTHERN LEFLORE AND EAST CENTRAL
+HUMPHREYS COUNTIES...
+        
+At 853 PM CDT, a confirmed large and destructive tornado was located
+near Tchula, or 8 miles north of Thornton, moving northeast at 45
+mph.
+
+TORNADO EMERGENCY for TCHULA! This is a PARTICULARLY DANGEROUS 
+SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Seven Pines around 915 PM CDT.
+  Black Hawk around 920 PM CDT.
+  Coila around 925 PM CDT.
+  North Carrollton around 935 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Cruger
+and Carrollton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3331 9041 3363 8987 3326 8987 3307 9040
+TIME...MOT...LOC 0153Z 240DEG 40KT 3320 9032 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+473 
+WWUS54 KJAN 250147
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+847 PM CDT Fri Mar 24 2023
+
+MSC053-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-
+847 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR TCHULA...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+COUNTY...
+        
+At 847 PM CDT, a confirmed large and destructive tornado was located
+near Belzoni, moving northeast at 60 mph.
+
+TORNADO EMERGENCY for TCHULA!. This is a PARTICULARLY DANGEROUS 
+SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Belzoni, Midnight and Silver City. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3314 9033 3310 9035 3313 9038 3308 9037
+      3311 9043 3305 9043 3297 9065 3309 9066
+      3310 9070 3311 9068 3317 9068 3330 9045
+      3326 9044 3324 9037 3331 9034
+TIME...MOT...LOC 0147Z 237DEG 51KT 3317 9038 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+196 
+WWUS54 KJAN 250142
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+842 PM CDT Fri Mar 24 2023
+
+MSC015-051-053-083-250230-
+/O.CON.KJAN.TO.W.0029.000000T0000Z-230325T0230Z/
+Holmes MS-Carroll MS-Leflore MS-Humphreys MS-
+842 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR TCHULA...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 930 PM CDT FOR NORTHERN
+HOLMES...WESTERN CARROLL...SOUTHERN LEFLORE AND EAST CENTRAL
+HUMPHREYS COUNTIES...
+        
+At 841 PM CDT, a confirmed large and destructive tornado was located
+near Belzoni, moving northeast at 45 mph.
+
+TORNADO EMERGENCY for TCHULA! This is a PARTICULARLY DANGEROUS 
+SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Thornton around 850 PM CDT.
+  Tchula and Howard around 900 PM CDT.
+  Seven Pines around 915 PM CDT.
+  Black Hawk around 920 PM CDT.
+  Coila and Emory around 925 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Cruger
+and Carrollton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3331 9041 3363 8987 3326 8987 3301 9040
+TIME...MOT...LOC 0141Z 243DEG 39KT 3312 9046 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+536 
+WWUS54 KJAN 250137
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+837 PM CDT Fri Mar 24 2023
+
+MSC125-250147-
+/O.CAN.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Sharkey MS-
+837 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SHARKEY COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for central,
+north central, northwestern and west central Mississippi.
+
+LAT...LON 3314 9033 3310 9035 3313 9038 3308 9037
+      3311 9043 3305 9043 3305 9040 3301 9037
+      3301 9045 3292 9045 3292 9065 3309 9066
+      3310 9070 3311 9068 3317 9068 3330 9045
+      3326 9044 3324 9037 3331 9034
+TIME...MOT...LOC 0137Z 237DEG 49KT 3311 9048 
+
+$$
+
+MSC053-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-
+837 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR SILVER CITY...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+COUNTY...
+        
+At 837 PM CDT, a confirmed large and destructive tornado was located
+near Belzoni, moving northeast at 55 mph.
+
+TORNADO EMERGENCY for SILVER CITY! This is a PARTICULARLY DANGEROUS 
+SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Belzoni, Midnight, Silver City and Louise. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3314 9033 3310 9035 3313 9038 3308 9037
+      3311 9043 3305 9043 3305 9040 3301 9037
+      3301 9045 3292 9045 3292 9065 3309 9066
+      3310 9070 3311 9068 3317 9068 3330 9045
+      3326 9044 3324 9037 3331 9034
+TIME...MOT...LOC 0137Z 237DEG 49KT 3311 9048 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+465 
+WWUS54 KJAN 250135
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+835 PM CDT Fri Mar 24 2023
+
+MSC099-250145-
+/O.CAN.KJAN.SV.W.0107.000000T0000Z-230325T0145Z/
+Neshoba MS-
+835 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN NESHOBA COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for east central
+Mississippi.
+
+LAT...LON 3276 8875 3292 8875 3293 8859 3280 8859
+TIME...MOT...LOC 0135Z 233DEG 43KT 3284 8864 
+
+$$
+
+MSC069-250145-
+/O.CON.KJAN.SV.W.0107.000000T0000Z-230325T0145Z/
+Kemper MS-
+835 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 845 PM CDT
+FOR NORTH CENTRAL KEMPER COUNTY...
+
+At 835 PM CDT, a severe thunderstorm was located near De Kalb, or 11
+miles east of Preston, moving northeast at 50 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of north
+central Kemper County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for east central
+Mississippi.
+
+A tornado watch remains in effect for the warned area. Tornadoes can
+develop quickly from severe thunderstorms. Although a tornado is not
+immediately likely, if one is spotted act quickly and move to a place
+of safety inside a sturdy structure, such as a basement or small
+interior room.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3276 8875 3292 8875 3293 8859 3280 8859
+TIME...MOT...LOC 0135Z 233DEG 43KT 3284 8864 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+
+
+662 
+WWUS54 KJAN 250133
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+833 PM CDT Fri Mar 24 2023
+
+MSC053-125-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-Sharkey MS-
+833 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR MIDNIGHT AND SILVER CITY...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+AND SHARKEY COUNTIES...
+        
+At 833 PM CDT, a confirmed large and destructive tornado was located
+near Midnight, or 7 miles south of Belzoni, moving northeast at 55
+mph.
+
+TORNADO EMERGENCY for MIDNIGHT AND SILVER CITY! This is a 
+PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+Humphreys and Sharkey Counties, including the following locations...
+Silver City, Cary and Louise.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3330 9033 3314 9033 3309 9035 3312 9038
+      3308 9037 3311 9043 3310 9043 3301 9037
+      3301 9045 3292 9045 3292 9066 3285 9075
+      3279 9096 3305 9091 3310 9082 3310 9069
+      3317 9068 3330 9045 3324 9037 3331 9034
+TIME...MOT...LOC 0133Z 237DEG 49KT 3308 9054 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+938 
+WWUS54 KJAN 250123
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+823 PM CDT Fri Mar 24 2023
+
+MSC053-125-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-Sharkey MS-
+823 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR MIDNIGHT AND SILVER CITY...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+AND SHARKEY COUNTIES...
+        
+At 822 PM CDT, a confirmed large and destructive tornado was located
+7 miles southwest of Midnight, or 12 miles northeast of Rolling Fork,
+moving northeast at 50 mph.
+
+TORNADO EMERGENCY for MIDNIGHT AND SILVER CITY. This is a 
+PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Midnight around 830 PM CDT.
+  Belzoni around 845 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Silver
+City, Cary and Louise.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3330 9033 3314 9033 3309 9035 3312 9038
+      3308 9037 3311 9043 3310 9043 3301 9037
+      3301 9045 3292 9045 3292 9066 3285 9075
+      3279 9096 3305 9091 3310 9082 3310 9069
+      3317 9068 3330 9045 3324 9037 3331 9034
+TIME...MOT...LOC 0122Z 235DEG 44KT 3300 9069 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+292 
+WWUS54 KJAN 250120
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+820 PM CDT Fri Mar 24 2023
+
+MSC083-133-250130-
+/O.EXP.KJAN.SV.W.0105.000000T0000Z-230325T0130Z/
+Sunflower MS-Leflore MS-
+820 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN SUNFLOWER AND
+NORTHWESTERN LEFLORE COUNTIES WILL EXPIRE AT 830 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until midnight CDT for north
+central and northwestern Mississippi.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Jackson.
+
+LAT...LON 3399 9045 3381 9045 3381 9019 3379 9017
+      3377 9018 3376 9020 3376 9025 3375 9030
+      3373 9031 3367 9066 3399 9066
+TIME...MOT...LOC 0120Z 239DEG 46KT 3416 8996 
+
+$$
+
+DL
+
+
+
+519 
+WWUS54 KJAN 250116
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+816 PM CDT Fri Mar 24 2023
+
+MSC053-125-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-Sharkey MS-
+816 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR LOUISE, MIDNIGHT, AND SILVER CITY...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+AND SHARKEY COUNTIES...
+        
+At 815 PM CDT, a confirmed large and destructive tornado was located
+near Anguilla, or near Rolling Fork, moving northeast at 55 mph.
+
+TORNADO EMERGENCY for Louise, Midnight, and Silver City!  This is a 
+PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Midnight around 830 PM CDT.
+  Belzoni around 840 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Silver
+City, Cary and Louise.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3330 9033 3314 9033 3309 9035 3312 9038
+      3308 9037 3311 9043 3310 9043 3301 9037
+      3301 9045 3292 9045 3292 9066 3285 9075
+      3279 9096 3305 9091 3310 9082 3310 9069
+      3317 9068 3330 9045 3324 9037 3331 9034
+TIME...MOT...LOC 0115Z 240DEG 46KT 3295 9078 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+676 
+WWUS54 KJAN 250112
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+812 PM CDT Fri Mar 24 2023
+
+MSC053-125-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-Sharkey MS-
+812 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR ANGUILLA AND LOUISE...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+AND SHARKEY COUNTIES...
+        
+At 811 PM CDT, a confirmed large and destructive tornado was located
+over Anguilla, or near Rolling Fork, moving northeast at 55 mph.
+
+TORNADO EMERGENCY for Anguilla and Louise! This is a PARTICULARLY 
+DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Delta City around 820 PM CDT.
+  Midnight around 830 PM CDT.
+  Belzoni around 840 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Silver
+City, Cary and Louise.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3330 9033 3314 9033 3309 9035 3312 9038
+      3308 9037 3311 9043 3310 9043 3301 9037
+      3301 9045 3292 9045 3292 9066 3285 9075
+      3279 9096 3305 9091 3310 9082 3310 9069
+      3317 9068 3330 9045 3324 9037 3331 9034
+TIME...MOT...LOC 0111Z 240DEG 46KT 3293 9082 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+19
+
+
+
+084 
+WWUS54 KJAN 250111
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+811 PM CDT Fri Mar 24 2023
+
+MSC101-250120-
+/O.CAN.KJAN.SV.W.0107.000000T0000Z-230325T0145Z/
+Newton MS-
+811 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTH CENTRAL NEWTON COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for east central
+Mississippi.
+
+LAT...LON 3258 8892 3270 8908 3292 8891 3293 8859
+      3274 8858
+TIME...MOT...LOC 0110Z 233DEG 43KT 3265 8893 
+
+$$
+
+MSC069-099-250145-
+/O.CON.KJAN.SV.W.0107.000000T0000Z-230325T0145Z/
+Kemper MS-Neshoba MS-
+811 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 845 PM CDT
+FOR WESTERN KEMPER AND SOUTHEASTERN NESHOBA COUNTIES...
+
+At 810 PM CDT, a severe thunderstorm was located near Herbert
+Springs, or 13 miles southeast of Philadelphia, moving northeast at
+50 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe storm will be near...
+  Damascus and Forestdale around 815 PM CDT.
+  Liberty around 820 PM CDT.
+  Bluff Springs around 825 PM CDT.
+  De Kalb around 830 PM CDT.
+
+Other locations impacted by this severe thunderstorm include Tucker.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for east central
+Mississippi.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3258 8892 3270 8908 3292 8891 3293 8859
+      3274 8858
+TIME...MOT...LOC 0110Z 233DEG 43KT 3265 8893 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+
+
+234 
+WWUS54 KJAN 250108
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+808 PM CDT Fri Mar 24 2023
+
+MSC055-250118-
+/O.CAN.KJAN.TO.W.0027.000000T0000Z-230325T0145Z/
+Issaquena MS-
+808 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHWESTERN ISSAQUENA COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Louisiana...and northwestern and west central Mississippi.
+
+LAT...LON 3292 9113 3290 9115 3285 9112 3286 9111
+      3290 9106 3295 9108 3301 9098 3301 9092
+      3294 9091 3286 9094 3283 9097 3278 9096
+      3275 9116 3281 9116 3286 9113 3289 9115
+      3290 9117
+TIME...MOT...LOC 0106Z 235DEG 45KT 3294 9086 
+
+$$
+
+19
+
+
+
+740 
+WWUS54 KJAN 250107
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+807 PM CDT Fri Mar 24 2023
+
+MSC053-125-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-Sharkey MS-
+807 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR ROLLING FORK AND ANGUILLA...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+AND SHARKEY COUNTIES...
+        
+At 806 PM CDT, a confirmed large and destructive tornado was located
+over Rolling Fork, moving northeast at 50 mph.
+
+TORNADO EMERGENCY for Rolling Fork and Anguilla! This is a 
+PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Anguilla around 810 PM CDT.
+  Nitta Yuma around 815 PM CDT.
+  Delta City around 820 PM CDT.
+  Midnight around 830 PM CDT.
+  Belzoni around 840 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Silver
+City, Cary and Louise.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3330 9033 3314 9033 3309 9035 3312 9038
+      3308 9037 3311 9043 3310 9043 3301 9037
+      3301 9045 3292 9045 3292 9066 3285 9075
+      3279 9096 3305 9091 3310 9082 3310 9069
+      3317 9068 3330 9045 3324 9037 3331 9034
+TIME...MOT...LOC 0106Z 243DEG 45KT 3292 9089 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+19
+
+
+
+260 
+WWUS54 KJAN 250106
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+806 PM CDT Fri Mar 24 2023
+
+MSC083-133-250130-
+/O.CON.KJAN.SV.W.0105.000000T0000Z-230325T0130Z/
+Sunflower MS-Leflore MS-
+806 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 830 PM CDT
+FOR NORTHEASTERN SUNFLOWER AND NORTHWESTERN LEFLORE COUNTIES...
+
+At 806 PM CDT, a severe thunderstorm was located near Crowder, or
+near Charleston, moving northeast at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of
+northeastern Sunflower and northwestern Leflore Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for north
+central and northwestern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3399 9045 3381 9045 3381 9019 3379 9017
+      3377 9018 3376 9020 3376 9025 3375 9030
+      3373 9031 3367 9066 3399 9066
+TIME...MOT...LOC 0106Z 239DEG 46KT 3408 9013 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DL
+
+
+
+198 
+WWUS54 KJAN 250105
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+805 PM CDT Fri Mar 24 2023
+
+MSC133-250115-
+/O.CAN.KJAN.TO.W.0026.000000T0000Z-230325T0145Z/
+Sunflower MS-
+805 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN SUNFLOWER COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for north
+central and northwestern Mississippi.
+
+LAT...LON 3378 9045 3374 9059 3382 9062 3399 9051
+      3399 9045
+TIME...MOT...LOC 0104Z 236DEG 46KT 3393 9032 
+
+$$
+
+DL
+
+
+
+397 
+WWUS54 KJAN 250104
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+804 PM CDT Fri Mar 24 2023
+
+MSC053-125-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-Sharkey MS-
+804 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR ROLLING FORK AND ANGUILLA...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+AND SHARKEY COUNTIES...
+        
+At 803 PM CDT, a confirmed large and destructive tornado was located
+over Rolling Fork, moving northeast at 50 mph.
+
+TORNADO EMERGENCY for ROLLING FORK AND ANGUILLA. This is a 
+PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Anguilla around 810 PM CDT.
+  Nitta Yuma around 815 PM CDT.
+  Delta City around 820 PM CDT.
+  Midnight around 830 PM CDT.
+  Belzoni around 840 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Silver
+City, Cary and Louise.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3330 9033 3314 9033 3309 9035 3312 9038
+      3308 9037 3311 9043 3310 9043 3301 9037
+      3301 9045 3292 9045 3292 9066 3285 9075
+      3279 9096 3305 9091 3310 9082 3310 9069
+      3317 9068 3330 9045 3324 9037 3331 9034
+TIME...MOT...LOC 0103Z 241DEG 43KT 3290 9092 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+19
+
+
+
+252 
+WWUS54 KJAN 250103
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+803 PM CDT Fri Mar 24 2023
+
+MSC055-250145-
+/O.CON.KJAN.TO.W.0027.000000T0000Z-230325T0145Z/
+Issaquena MS-
+803 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 845 PM CDT FOR
+NORTHWESTERN ISSAQUENA COUNTY...
+        
+At 803 PM CDT, a confirmed large and extremely dangerous tornado was
+located near Rolling Fork, moving northeast at 50 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northwestern Issaquena County, including the following locations...
+Mayersville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3292 9113 3290 9115 3285 9112 3286 9111
+      3290 9106 3295 9108 3301 9098 3301 9092
+      3294 9091 3286 9094 3283 9097 3278 9096
+      3275 9116 3281 9116 3286 9113 3289 9115
+      3290 9117
+TIME...MOT...LOC 0103Z 237DEG 45KT 3290 9093 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...2.00 IN
+
+$$
+
+19
+
+
+
+292 
+WWUS54 KJAN 250059
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+759 PM CDT Fri Mar 24 2023
+
+MSC053-125-250200-
+/O.CON.KJAN.TO.W.0028.000000T0000Z-230325T0200Z/
+Humphreys MS-Sharkey MS-
+759 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR HUMPHREYS
+AND SHARKEY COUNTIES...
+    
+At 759 PM CDT, a large and extremely dangerous tornado was located 8
+miles west of Rolling Fork, moving northeast at 40 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Rolling Fork around 810 PM CDT.
+  Anguilla, Nitta Yuma and Panther Burn around 820 PM CDT.
+  Delta City around 830 PM CDT.
+  Midnight around 845 PM CDT.
+  Belzoni around 900 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Silver
+City, Cary and Louise.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is developing. To protect your life, TAKE COVER NOW! Move to
+a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3330 9033 3314 9033 3309 9035 3312 9038
+      3308 9037 3311 9043 3310 9043 3301 9037
+      3301 9045 3292 9045 3292 9066 3285 9075
+      3279 9096 3305 9091 3310 9082 3310 9069
+      3317 9068 3330 9045 3324 9037 3331 9034
+TIME...MOT...LOC 0059Z 238DEG 33KT 3287 9102 
+
+TORNADO...RADAR INDICATED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+19
+
+
+
+496 
+WWUS54 KJAN 250058
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+758 PM CDT Fri Mar 24 2023
+
+MSC055-250145-
+/O.CON.KJAN.TO.W.0027.000000T0000Z-230325T0145Z/
+Issaquena MS-
+758 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 845 PM CDT FOR
+NORTHWESTERN ISSAQUENA COUNTY...
+    
+At 758 PM CDT, a large and extremely dangerous tornado was located 7
+miles west of Rolling Fork, moving northeast at 50 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Grace around 805 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Mayersville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is developing. To protect your life, TAKE COVER NOW! Move to
+a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3292 9113 3290 9115 3285 9112 3286 9111
+      3290 9106 3295 9108 3301 9098 3301 9092
+      3294 9091 3286 9094 3283 9097 3273 9096
+      3268 9110 3270 9106 3272 9105 3275 9116
+      3281 9116 3286 9113 3289 9115 3290 9117
+TIME...MOT...LOC 0058Z 242DEG 43KT 3287 9100 
+
+TORNADO...RADAR INDICATED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+19
+
+
+
+145 
+WWUS54 KJAN 250056
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+756 PM CDT Fri Mar 24 2023
+
+LAC035-250105-
+/O.CAN.KJAN.TO.W.0027.000000T0000Z-230325T0145Z/
+East Carroll LA-
+756 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR CENTRAL EAST CARROLL PARISH IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Louisiana...and northwestern and west central Mississippi.
+
+LAT...LON 3292 9113 3290 9115 3285 9112 3286 9111
+      3290 9106 3295 9108 3301 9098 3301 9092
+      3294 9091 3286 9094 3283 9097 3273 9096
+      3268 9110 3270 9106 3272 9105 3275 9116
+      3281 9116 3286 9113 3289 9115 3290 9117
+TIME...MOT...LOC 0055Z 232DEG 48KT 3285 9101 
+
+$$
+
+MSC055-250145-
+/O.CON.KJAN.TO.W.0027.000000T0000Z-230325T0145Z/
+Issaquena MS-
+756 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 845 PM CDT FOR
+NORTHWESTERN ISSAQUENA COUNTY...
+    
+At 755 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 8 miles southwest of Rolling Fork, moving northeast at 55
+mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Grace around 805 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Mayersville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3292 9113 3290 9115 3285 9112 3286 9111
+      3290 9106 3295 9108 3301 9098 3301 9092
+      3294 9091 3286 9094 3283 9097 3273 9096
+      3268 9110 3270 9106 3272 9105 3275 9116
+      3281 9116 3286 9113 3289 9115 3290 9117
+TIME...MOT...LOC 0055Z 232DEG 48KT 3285 9101 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+19
+
+
+
+295 
+WWUS54 KJAN 250053
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+753 PM CDT Fri Mar 24 2023
+
+MSC133-250145-
+/O.CON.KJAN.TO.W.0026.000000T0000Z-230325T0145Z/
+Sunflower MS-
+753 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 845 PM CDT FOR
+NORTHEASTERN SUNFLOWER COUNTY...
+    
+At 753 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Drew, moving northeast at 50 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Drew, Parchman and Rome. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3378 9045 3374 9059 3382 9062 3399 9051
+      3399 9045
+TIME...MOT...LOC 0053Z 240DEG 45KT 3384 9048 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+DL
+
+
+
+400 
+WWUS54 KJAN 250051
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+751 PM CDT Fri Mar 24 2023
+
+MSC011-250101-
+/O.EXP.KJAN.TO.W.0025.000000T0000Z-230325T0100Z/
+Bolivar MS-
+751 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SOUTHEASTERN BOLIVAR COUNTY WILL EXPIRE AT
+800 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.  However gusty
+winds are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until midnight CDT for northwestern
+Mississippi.
+
+To report severe weather, contact your nearest law enforcement
+agency. They will relay your report to the National Weather Service
+Jackson.
+
+LAT...LON 3362 9066 3362 9076 3353 9100 3353 9104
+      3356 9109 3367 9104 3368 9103 3378 9099
+      3402 9066
+TIME...MOT...LOC 0051Z 232DEG 44KT 3386 9063 
+
+$$
+
+DL
+
+
+
+253 
+WWUS54 KJAN 250041
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+741 PM CDT Fri Mar 24 2023
+
+LAC123-250051-
+/O.CAN.KJAN.SV.W.0106.000000T0000Z-230325T0115Z/
+West Carroll LA-
+741 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN WEST CARROLL
+PARISH IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Louisiana...and northwestern and west central Mississippi.
+
+LAT...LON 3260 9143 3261 9139 3262 9140 3269 9140
+      3269 9138 3272 9137 3275 9134 3284 9135
+      3301 9115 3301 9091 3291 9092 3289 9094
+      3286 9094 3283 9097 3272 9097 3258 9144
+TIME...MOT...LOC 0041Z 232DEG 48KT 3285 9113 
+
+$$
+
+LAC035-MSC055-250115-
+/O.CON.KJAN.SV.W.0106.000000T0000Z-230325T0115Z/
+East Carroll LA-Issaquena MS-
+741 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 815 PM CDT
+FOR EAST CARROLL PARISH IN NORTHEASTERN LOUISIANA AND NORTHWESTERN
+ISSAQUENA COUNTIES...
+
+At 741 PM CDT, a severe thunderstorm was located near Lake
+Providence, moving northeast at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Grace around 755 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Mayersville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Louisiana...and northwestern and west central Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3260 9143 3261 9139 3262 9140 3269 9140
+      3269 9138 3272 9137 3275 9134 3284 9135
+      3301 9115 3301 9091 3291 9092 3289 9094
+      3286 9094 3283 9097 3272 9097 3258 9144
+TIME...MOT...LOC 0041Z 232DEG 48KT 3285 9113 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+094 
+WWUS54 KJAN 250040
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+740 PM CDT Fri Mar 24 2023
+
+MSC123-250050-
+/O.EXP.KJAN.SV.W.0104.000000T0000Z-230325T0045Z/
+Scott MS-
+740 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN SCOTT COUNTY WILL
+EXPIRE AT 745 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until midnight CDT for central and
+east central Mississippi.
+
+LAT...LON 3230 8933 3226 8945 3238 8955 3242 8951
+      3242 8932
+TIME...MOT...LOC 0040Z 230DEG 34KT 3240 8931 
+
+$$
+
+DC
+
+
+
+505 
+WWUS54 KJAN 250024
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+724 PM CDT Fri Mar 24 2023
+
+MSC011-250100-
+/O.CON.KJAN.TO.W.0025.000000T0000Z-230325T0100Z/
+Bolivar MS-
+724 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR
+SOUTHEASTERN BOLIVAR COUNTY...
+    
+At 724 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Benoit, or 10 miles northwest of Shaw, moving
+northeast at 50 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Cleveland, Renova and Boyle around 740 PM CDT.
+  Mound Bayou around 745 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Winstonville, Pace and Merigold.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3362 9066 3362 9076 3353 9100 3353 9104
+      3356 9109 3367 9104 3368 9103 3378 9099
+      3402 9066
+TIME...MOT...LOC 0024Z 232DEG 44KT 3366 9094 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+19
+
+
+
+827 
+WWUS54 KJAN 250023
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+723 PM CDT Fri Mar 24 2023
+
+MSC011-250100-
+/O.CON.KJAN.TO.W.0025.000000T0000Z-230325T0100Z/
+Bolivar MS-
+723 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR
+SOUTHEASTERN BOLIVAR COUNTY...
+    
+At 723 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Benoit, or 10 miles west of Shaw, moving northeast
+at 50 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Cleveland, Renova and Boyle around 740 PM CDT.
+  Mound Bayou around 745 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Winstonville, Pace and Merigold.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3362 9066 3362 9076 3353 9100 3353 9104
+      3356 9109 3367 9104 3368 9103 3378 9099
+      3402 9066
+TIME...MOT...LOC 0023Z 232DEG 44KT 3365 9095 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+652 
+WWUS54 KJAN 250022
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+722 PM CDT Fri Mar 24 2023
+
+MSC123-250045-
+/O.CON.KJAN.SV.W.0104.000000T0000Z-230325T0045Z/
+Scott MS-
+722 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 745 PM CDT
+FOR SOUTHEASTERN SCOTT COUNTY...
+
+At 722 PM CDT, a severe thunderstorm was located near Forest, moving
+northeast at 45 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of
+southeastern Scott County, including the following locations... Lake.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for central and
+east central Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3230 8933 3226 8945 3238 8955 3242 8951
+      3242 8932
+TIME...MOT...LOC 0022Z 229DEG 37KT 3233 8942 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+
+
+954 
+WWUS54 KJAN 250014
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+714 PM CDT Fri Mar 24 2023
+
+MSC151-250024-
+/O.CAN.KJAN.TO.W.0025.000000T0000Z-230325T0100Z/
+Washington MS-
+714 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHWESTERN WASHINGTON COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northwestern
+Mississippi.
+
+LAT...LON 3362 9066 3362 9076 3353 9100 3353 9120
+      3356 9123 3362 9113 3363 9115 3367 9117
+      3367 9104 3368 9103 3378 9099 3383 9105
+      3412 9066
+TIME...MOT...LOC 0014Z 231DEG 66KT 3358 9106 
+
+$$
+
+MSC011-250100-
+/O.CON.KJAN.TO.W.0025.000000T0000Z-230325T0100Z/
+Bolivar MS-
+714 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR BOLIVAR
+COUNTY...
+    
+At 714 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Scott, or 12 miles north of Greenville, moving
+northeast at 75 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Cleveland and Boyle around 730 PM CDT.
+  Mound Bayou and Renova around 735 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Winstonville, Beulah, Pace, Duncan and Merigold.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3362 9066 3362 9076 3353 9100 3353 9120
+      3356 9123 3362 9113 3363 9115 3367 9117
+      3367 9104 3368 9103 3378 9099 3383 9105
+      3412 9066
+TIME...MOT...LOC 0014Z 231DEG 66KT 3358 9106 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+384 
+WWUS54 KJAN 250011
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+711 PM CDT Fri Mar 24 2023
+
+ARC017-250021-
+/O.CAN.KJAN.TO.W.0024.000000T0000Z-230325T0030Z/
+Chicot AR-
+711 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHERN CHICOT COUNTY IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas...and northwestern Mississippi.
+
+LAT...LON 3356 9124 3350 9118 3345 9123 3344 9123
+      3343 9120 3344 9118 3350 9117 3346 9112
+      3345 9107 3345 9112 3344 9113 3342 9120
+      3341 9121 3339 9119 3328 9146 3339 9146
+      3352 9135 3352 9125
+TIME...MOT...LOC 0011Z 228DEG 51KT 3357 9112 
+
+$$
+
+19
+
+
+
+921 
+WWUS54 KJAN 250010
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+710 PM CDT Fri Mar 24 2023
+
+MSC129-250020-
+/O.EXP.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Smith MS-
+710 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHWESTERN SMITH COUNTY WILL EXPIRE AT
+715 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.  However gusty
+winds are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until midnight CDT for central
+Mississippi.
+
+LAT...LON 3222 8946 3210 8965 3210 8973 3222 8973
+TIME...MOT...LOC 0010Z 229DEG 38KT 3222 8957 
+
+$$
+
+DC
+
+
+
+012 
+WWUS54 KJAN 242356
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+656 PM CDT Fri Mar 24 2023
+
+MSC121-250006-
+/O.CAN.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Rankin MS-
+656 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SOUTHEASTERN RANKIN COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for central
+Mississippi.
+
+LAT...LON 3222 8946 3210 8965 3210 8973 3222 8973
+TIME...MOT...LOC 2356Z 232DEG 30KT 3214 8967 
+
+$$
+
+MSC129-250015-
+/O.CON.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Smith MS-
+656 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR
+NORTHWESTERN SMITH COUNTY...
+    
+At 656 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near White Oak, or 14 miles south of Morton, moving
+northeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Polkville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3222 8946 3210 8965 3210 8973 3222 8973
+TIME...MOT...LOC 2356Z 232DEG 30KT 3214 8967 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+DC
+
+
+
+392 
+WWUS54 KJAN 242354
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+654 PM CDT Fri Mar 24 2023
+
+ARC003-250004-
+/O.CAN.KJAN.TO.W.0024.000000T0000Z-230325T0030Z/
+Ashley AR-
+654 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN ASHLEY COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas...and northwestern Mississippi.
+
+LAT...LON 3356 9124 3350 9118 3345 9123 3344 9123
+      3343 9120 3344 9118 3350 9117 3346 9112
+      3345 9107 3345 9112 3344 9113 3342 9120
+      3341 9121 3339 9119 3328 9146 3339 9146
+      3352 9135 3352 9125
+TIME...MOT...LOC 2354Z 227DEG 21KT 3340 9134 
+
+$$
+
+ARC017-250030-
+/O.CON.KJAN.TO.W.0024.000000T0000Z-230325T0030Z/
+Chicot AR-
+654 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 730 PM CDT FOR NORTHERN
+CHICOT COUNTY...
+    
+At 654 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Mcmillan Corner, or near Lake Village, moving
+northeast at 25 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northern Chicot County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3356 9124 3350 9118 3345 9123 3344 9123
+      3343 9120 3344 9118 3350 9117 3346 9112
+      3345 9107 3345 9112 3344 9113 3342 9120
+      3341 9121 3339 9119 3328 9146 3339 9146
+      3352 9135 3352 9125
+TIME...MOT...LOC 2354Z 227DEG 21KT 3340 9134 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+051 
+WWUS54 KJAN 242349
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+649 PM CDT Fri Mar 24 2023
+
+MSC127-242359-
+/O.CAN.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Simpson MS-
+649 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN SIMPSON COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for central
+Mississippi.
+
+LAT...LON 3205 8968 3205 8980 3215 8982 3222 8974
+      3222 8943
+TIME...MOT...LOC 2349Z 234DEG 32KT 3211 8970 
+
+$$
+
+MSC121-129-250015-
+/O.CON.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Rankin MS-Smith MS-
+649 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR
+SOUTHEASTERN RANKIN AND NORTHWESTERN SMITH COUNTIES...
+    
+At 649 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near White Oak, or 14 miles northeast of Mendenhall,
+moving northeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+southeastern Rankin and northwestern Smith Counties, including the
+following locations... Polkville and Puckett.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3205 8968 3205 8980 3215 8982 3222 8974
+      3222 8943
+TIME...MOT...LOC 2349Z 234DEG 32KT 3211 8970 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+DC
+
+
+
+453 
+WWUS54 KJAN 242339
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+639 PM CDT Fri Mar 24 2023
+
+ARC003-017-250030-
+/O.CON.KJAN.TO.W.0024.000000T0000Z-230325T0030Z/
+Chicot AR-Ashley AR-
+639 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 730 PM CDT FOR NORTHERN
+CHICOT AND NORTHEASTERN ASHLEY COUNTIES...
+    
+At 639 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Montrose, or 15 miles west of Lake Village, moving
+northeast at 45 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Lake Village around 655 PM CDT.
+  Mcmillan Corner around 700 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3339 9161 3339 9146 3356 9145 3356 9135
+      3352 9135 3352 9125 3356 9124 3350 9118
+      3345 9123 3344 9123 3344 9118 3350 9117
+      3345 9112 3345 9107 3342 9120 3341 9121
+      3339 9119 3315 9164 3334 9166
+TIME...MOT...LOC 2339Z 230DEG 39KT 3329 9154 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+19
+
+
+
+113 
+WWUS54 KJAN 242335
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+635 PM CDT Fri Mar 24 2023
+
+MSC121-127-129-250015-
+/O.CON.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Rankin MS-Simpson MS-Smith MS-
+635 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR
+SOUTHEASTERN RANKIN...NORTHEASTERN SIMPSON AND NORTHWESTERN SMITH
+COUNTIES...
+    
+At 635 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Cato, or near Mendenhall, moving northeast at 40
+mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Johns around 640 PM CDT.
+  White Oak around 650 PM CDT.
+  Burns around 700 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Polkville and Puckett.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3197 8984 3206 8992 3222 8974 3222 8941
+      3208 8947 3205 8954
+TIME...MOT...LOC 2335Z 229DEG 33KT 3203 8983 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+DC
+
+
+
+437 
+WWUS54 KJAN 242327
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+627 PM CDT Fri Mar 24 2023
+
+MSC121-127-129-250015-
+/O.CON.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Rankin MS-Simpson MS-Smith MS-
+627 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR
+SOUTHEASTERN RANKIN...NORTHEASTERN SIMPSON AND NORTHWESTERN SMITH
+COUNTIES...
+    
+At 627 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Mendenhall, moving northeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Cato around 635 PM CDT.
+  Martinville and Johns around 640 PM CDT.
+  White Oak around 650 PM CDT.
+  Burns around 705 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Polkville, D'Lo, Braxton and Puckett.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3190 8988 3202 9001 3222 8980 3222 8941
+      3208 8947
+TIME...MOT...LOC 2327Z 234DEG 31KT 3197 8988 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+DC
+
+
+
+499 
+WWUS54 KJAN 242317
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+617 PM CDT Fri Mar 24 2023
+
+MSC121-127-129-250015-
+/O.CON.KJAN.TO.W.0023.000000T0000Z-230325T0015Z/
+Rankin MS-Simpson MS-Smith MS-
+617 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR
+SOUTHEASTERN RANKIN...NORTHERN SIMPSON AND NORTHWESTERN SMITH
+COUNTIES...
+    
+At 617 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Pinola, moving northeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Mendenhall around 630 PM CDT.
+  Cato around 635 PM CDT.
+  Martinville and Johns around 640 PM CDT.
+  White Oak around 650 PM CDT.
+  Burns around 705 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include
+Polkville, D'Lo, Braxton and Puckett.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3186 8999 3198 9012 3222 8990 3222 8941
+      3208 8947
+TIME...MOT...LOC 2317Z 232DEG 31KT 3192 8997 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+DC
+
+
+
+989 
+WWUS54 KJAN 242311
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+611 PM CDT Fri Mar 24 2023
+
+ARC003-242330-
+/O.CON.KJAN.SV.W.0100.000000T0000Z-230324T2330Z/
+Ashley AR-
+611 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR CENTRAL ASHLEY COUNTY...
+
+At 611 PM CDT, a severe thunderstorm was located near North Crossett,
+moving northeast at 60 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Hamburg around 620 PM CDT.
+  Snyder around 630 PM CDT.
+  Montrose around 635 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3340 9178 3339 9146 3317 9146 3301 9191
+      3301 9201
+TIME...MOT...LOC 2311Z 227DEG 54KT 3315 9185 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+837 
+WWUS54 KJAN 242308
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+608 PM CDT Fri Mar 24 2023
+
+MSC029-242317-
+/O.EXP.KJAN.SV.W.0101.000000T0000Z-230324T2315Z/
+Copiah MS-
+608 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN COPIAH COUNTY
+WILL EXPIRE AT 615 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until midnight CDT for central and
+south central Mississippi.
+
+LAT...LON 3179 9032 3199 9021 3195 9019 3194 9020
+      3193 9017 3191 9017 3188 9014 3186 9013
+      3184 9016 3183 9013 3180 9015 3179 9014
+      3179 9011 3177 9011 3178 9012 3175 9012
+      3172 9022
+TIME...MOT...LOC 2307Z 218DEG 28KT 3189 9007 
+
+$$
+
+DC
+
+
+
+359 
+WWUS54 KJAN 242306
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+606 PM CDT Fri Mar 24 2023
+
+LAC067-242315-
+/O.CAN.KJAN.SV.W.0100.000000T0000Z-230324T2330Z/
+Morehouse LA-
+606 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR MOREHOUSE PARISH IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas.
+
+LAT...LON 3312 9212 3340 9178 3339 9146 3317 9146
+      3301 9191 3301 9206 3308 9214
+TIME...MOT...LOC 2305Z 229DEG 51KT 3308 9194 
+
+$$
+
+ARC003-242330-
+/O.CON.KJAN.SV.W.0100.000000T0000Z-230324T2330Z/
+Ashley AR-
+606 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR ASHLEY COUNTY...
+
+At 605 PM CDT, a severe thunderstorm was located near Crossett,
+moving northeast at 60 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Berlin around 615 PM CDT.
+  Hamburg around 620 PM CDT.
+  Portland and Snyder around 630 PM CDT.
+  Montrose around 635 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3312 9212 3340 9178 3339 9146 3317 9146
+      3301 9191 3301 9206 3308 9214
+TIME...MOT...LOC 2305Z 229DEG 51KT 3308 9194 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+826 
+WWUS54 KJAN 242249
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+549 PM CDT Fri Mar 24 2023
+
+MSC077-085-242259-
+/O.CAN.KJAN.SV.W.0101.000000T0000Z-230324T2315Z/
+Lincoln MS-Lawrence MS-
+549 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN LINCOLN AND
+NORTHWESTERN LAWRENCE COUNTIES IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for central and
+south central Mississippi.
+
+LAT...LON 3179 9032 3199 9021 3195 9019 3194 9020
+      3193 9017 3191 9017 3188 9014 3186 9013
+      3184 9016 3183 9013 3180 9015 3179 9014
+      3179 9011 3177 9011 3178 9012 3175 9012
+      3172 9022
+TIME...MOT...LOC 2249Z 233DEG 39KT 3178 9017 
+
+$$
+
+MSC029-242315-
+/O.CON.KJAN.SV.W.0101.000000T0000Z-230324T2315Z/
+Copiah MS-
+549 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 615 PM CDT
+FOR SOUTHEASTERN COPIAH COUNTY...
+
+At 549 PM CDT, a severe thunderstorm was located over Rockport, or 14
+miles southwest of Pinola, moving northeast at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe thunderstorm will remain over mainly rural areas of
+southeastern Copiah County, including the following locations...
+Georgetown.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for central and
+south central Mississippi.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3179 9032 3199 9021 3195 9019 3194 9020
+      3193 9017 3191 9017 3188 9014 3186 9013
+      3184 9016 3183 9013 3180 9015 3179 9014
+      3179 9011 3177 9011 3178 9012 3175 9012
+      3172 9022
+TIME...MOT...LOC 2249Z 233DEG 39KT 3178 9017 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+
+
+287 
+WWUS54 KJAN 242232
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+532 PM CDT Fri Mar 24 2023
+
+ARC003-LAC067-242330-
+/O.CON.KJAN.SV.W.0100.000000T0000Z-230324T2330Z/
+Ashley AR-Morehouse LA-
+532 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR ASHLEY COUNTY IN SOUTHEASTERN ARKANSAS AND MOREHOUSE PARISHES...
+
+At 532 PM CDT, severe thunderstorms were located along a line
+extending from near Fountain Hill to near Crossett to 10 miles south
+of Huttig, moving northeast at 55 mph.
+
+HAZARD...60 mph wind gusts and penny size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+These severe storms will be near...
+  North Crossett, Fountain Hill and Old Milo around 535 PM CDT.
+  Hamburg and Beekman around 545 PM CDT.
+  Snyder around 555 PM CDT.
+  Berlin around 600 PM CDT.
+  Montrose around 605 PM CDT.
+  Parkdale around 610 PM CDT.
+  Portland around 620 PM CDT.
+
+Other locations impacted by these severe thunderstorms include Bonita
+and Blanchton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Arkansas...and northeastern Louisiana.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3315 9211 3319 9214 3321 9208 3324 9209
+      3328 9204 3331 9198 3335 9199 3338 9196
+      3340 9199 3339 9146 3301 9146 3300 9144
+      3289 9150 3270 9202 3271 9204 3269 9205
+      3284 9206 3287 9208 3301 9207 3309 9214
+TIME...MOT...LOC 2232Z 236DEG 48KT 3332 9182 3309 9192 3290 9211 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+19
+
+
+
+095 
+WWUS54 KJAN 242232 RRA
+SVSJAN
+
+Severe Weather Statement
+National Weather Service Jackson MS
+532 PM CDT Fri Mar 24 2023
+
+MSC029-077-085-242315-
+/O.CON.KJAN.SV.W.0101.000000T0000Z-230324T2315Z/
+Lincoln MS-Lawrence MS-Copiah MS-
+532 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 615 PM CDT
+FOR NORTHEASTERN LINCOLN...NORTHWESTERN LAWRENCE AND SOUTHEASTERN
+COPIAH COUNTIES...
+
+At 532 PM CDT, a severe thunderstorm was located near Wesson, or 9
+miles northeast of Brookhaven, moving northeast at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+This severe storm will be near...
+  Oma around 550 PM CDT.
+  Rockport around 555 PM CDT.
+  Hopewell around 605 PM CDT.
+
+Other locations impacted by this severe thunderstorm include
+Beauregard and Georgetown.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for central and
+south central Mississippi.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3169 9045 3199 9021 3195 9019 3194 9020
+      3193 9017 3191 9017 3187 9013 3186 9013
+      3184 9016 3183 9013 3180 9015 3179 9014
+      3179 9011 3177 9011 3178 9012 3177 9013
+      3172 9009 3162 9035
+TIME...MOT...LOC 2232Z 218DEG 31KT 3168 9033 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+DC
+
+

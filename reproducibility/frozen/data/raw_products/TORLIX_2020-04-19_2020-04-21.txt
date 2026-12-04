@@ -1,0 +1,180 @@
+
+125 
+WFUS54 KLIX 200250
+TORLIX
+MSC045-109-200315-
+/O.NEW.KLIX.TO.W.0009.200420T0250Z-200420T0315Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service New Orleans LA
+950 PM CDT Sun Apr 19 2020
+
+The National Weather Service in New Orleans has issued a
+
+* Tornado Warning for...
+  Northeastern Hancock County in southern Mississippi...
+  Southern Pearl River County in southern Mississippi...
+
+* Until 1015 PM CDT.
+    
+* At 950 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located over Mcneil, or 11 miles northeast of Picayune, moving
+  east at 65 mph.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This tornadic thunderstorm will remain over mainly rural areas of
+  northeastern Hancock and southern Pearl River Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3055 8934 3061 8974 3076 8962 3085 8934
+TIME...MOT...LOC 0250Z 269DEG 58KT 3067 8959 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+602 
+WFUS54 KLIX 192339
+TORLIX
+LAC117-MSC113-147-200045-
+/O.NEW.KLIX.TO.W.0008.200419T2339Z-200420T0045Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service New Orleans LA
+639 PM CDT Sun Apr 19 2020
+
+The National Weather Service in New Orleans has issued a
+
+* Tornado Warning for...
+  Northern Washington Parish in southeastern Louisiana...
+  Southern Walthall County in southern Mississippi...
+  Southeastern Pike County in southern Mississippi...
+
+* Until 745 PM CDT.
+    
+* At 639 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located near Osyka, or 16 miles south of Mccomb, moving east at
+  50 mph.
+
+  HAZARD...Tornado and golf ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Mount Herman around 650 PM CDT.
+  Tylertown around 700 PM CDT.
+  Dexter around 710 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Angie.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3114 9000 3113 8994 3107 8992 3107 8984
+      3100 8983 3100 8973 3097 8973 3094 8976
+      3092 8975 3091 8976 3089 8976 3093 9035
+      3113 9034 3117 9000
+TIME...MOT...LOC 2339Z 266DEG 43KT 3100 9042 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+CAB
+
+
+
+258 
+WFUS54 KLIX 192301
+TORLIX
+LAC037-091-105-MSC005-113-200000-
+/O.NEW.KLIX.TO.W.0007.200419T2301Z-200420T0000Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service New Orleans LA
+601 PM CDT Sun Apr 19 2020
+
+The National Weather Service in New Orleans has issued a
+
+* Tornado Warning for...
+  Northern St. Helena Parish in southeastern Louisiana...
+  Northeastern East Feliciana Parish in southeastern Louisiana...
+  Northwestern Tangipahoa Parish in southeastern Louisiana...
+  Southern Pike County in southern Mississippi...
+  Southeastern Amite County in southern Mississippi...
+
+* Until 700 PM CDT.
+    
+* At 601 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located over Felps, or 9 miles northeast of Clinton, moving
+  east at 50 mph.
+
+  HAZARD...Tornado and hail up to two inches in diameter.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Gillsberg around 620 PM CDT.
+  Osyka around 635 PM CDT.
+  Magnolia around 640 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Mccomb
+Airport.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3091 9035 3092 9103 3103 9098 3125 9033
+TIME...MOT...LOC 2301Z 249DEG 43KT 3098 9092 
+
+TORNADO...RADAR INDICATED
+HAIL...2.00IN
+
+$$
+
+

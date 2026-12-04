@@ -1,0 +1,212 @@
+[
+  {
+    "event_key": "KJAN.SV.W.0171.2020",
+    "utc": "2020-04-19T23:30:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KLIX.SV.W.0034.2020",
+    "utc": "2020-04-19T23:30:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KJAN.SV.W.0172.2020",
+    "utc": "2020-04-19T23:30:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KLIX.TO.W.0007.2020",
+    "utc": "2020-04-19T23:31:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KMOB.TO.W.0024.2020",
+    "utc": "2020-04-19T23:42:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KMOB.TO.W.0023.2020",
+    "utc": "2020-04-19T23:43:00+00:00",
+    "kind": "end",
+    "end_reason": "explicit"
+  },
+  {
+    "event_key": "KMOB.SV.W.0089.2020",
+    "utc": "2020-04-19T23:45:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KLIX.TO.W.0007.2020",
+    "utc": "2020-04-19T23:48:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KLIX.TO.W.0008.2020",
+    "utc": "2020-04-19T23:51:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KLIX.TO.W.0007.2020",
+    "utc": "2020-04-19T23:52:00+00:00",
+    "kind": "end",
+    "end_reason": "explicit"
+  },
+  {
+    "event_key": "KLIX.TO.W.0008.2020",
+    "utc": "2020-04-19T23:54:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.SV.W.0173.2020",
+    "utc": "2020-04-20T00:00:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KMOB.TO.W.0025.2020",
+    "utc": "2020-04-20T00:00:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KLIX.TO.W.0008.2020",
+    "utc": "2020-04-20T00:02:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KMOB.TO.W.0024.2020",
+    "utc": "2020-04-20T00:04:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.TO.W.0043.2020",
+    "utc": "2020-04-20T00:11:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KLIX.TO.W.0008.2020",
+    "utc": "2020-04-20T00:13:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KMOB.TO.W.0024.2020",
+    "utc": "2020-04-20T00:15:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KMOB.TO.W.0025.2020",
+    "utc": "2020-04-20T00:15:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KJAN.TO.W.0043.2020",
+    "utc": "2020-04-20T00:17:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KLIX.TO.W.0008.2020",
+    "utc": "2020-04-20T00:18:00+00:00",
+    "kind": "end",
+    "end_reason": "explicit"
+  },
+  {
+    "event_key": "KJAN.TO.W.0043.2020",
+    "utc": "2020-04-20T00:24:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.TO.W.0043.2020",
+    "utc": "2020-04-20T00:31:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KLIX.SV.W.0035.2020",
+    "utc": "2020-04-20T00:36:00+00:00",
+    "kind": "end",
+    "end_reason": "explicit"
+  },
+  {
+    "event_key": "KJAN.TO.W.0043.2020",
+    "utc": "2020-04-20T00:41:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.TO.W.0044.2020",
+    "utc": "2020-04-20T00:57:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.SV.W.0175.2020",
+    "utc": "2020-04-20T00:59:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.TO.W.0043.2020",
+    "utc": "2020-04-20T01:00:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KJAN.SV.W.0174.2020",
+    "utc": "2020-04-20T01:01:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.TO.W.0044.2020",
+    "utc": "2020-04-20T01:06:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KJAN.SV.W.0174.2020",
+    "utc": "2020-04-20T01:15:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KJAN.TO.W.0044.2020",
+    "utc": "2020-04-20T01:15:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KJAN.SV.W.0175.2020",
+    "utc": "2020-04-20T01:15:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KMOB.TO.W.0027.2020",
+    "utc": "2020-04-20T01:35:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KMOB.TO.W.0028.2020",
+    "utc": "2020-04-20T01:37:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  }
+]

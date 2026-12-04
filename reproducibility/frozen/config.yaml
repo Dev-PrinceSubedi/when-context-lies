@@ -1,0 +1,136 @@
+# Copy to config.yaml and fill in audio paths and time anchors.
+cache_dir: data/raw_products
+out_dir: outputs
+thresholds_file: thresholds.yaml
+default_alignment_uncertainty_s: 60
+alignment_operational_uncertainty_s: 30   # working assumption for sensitivity flags, not a validated bound
+gazetteer_file: null          # optional: one place name per line (e.g. Census places in the CWA)
+
+replay:
+  delivery_delay_min: 1       # assumed product delivery delay; vary 0-2 as a sensitivity check
+  accumulate_window_min: 60
+  recency_decay_min: 15
+  delayed_feeds_min: [5, 15, 30]   # SIMULATED stress tests, not measured station delays
+  history_lookback_min: 60
+  include_counties: true
+  include_storm_positions: true   # storm-position places ("located over X"); set false for the ablation run
+  step_seconds: 60
+
+outbreaks:
+  # WFO = NWS office. Step 1 (Nov 26): WHLT coverage area spans JAN (Jackson), LIX (New Orleans:
+  # Pike, Amite, Walthall) and MOB (Mobile: Perry, Greene). WKRN spans OHX (Nashville), MEG (Memphis:
+  # Benton, Carroll, Henry, Gibson) and PAH (Paducah: Christian, Todd, Trigg, Muhlenberg KY).
+  # These are the DOWNLOAD scope only; context candidates are limited later by a fixed county list.
+  - id: 2020-04-19_MS
+    wfos: [JAN, LIX, MOB]
+    fetch_sdate: "2020-04-19"   # UTC dates; evening CDT runs past 00Z, so fetch two days
+    fetch_edate: "2020-04-21"
+    ref_utc: "2020-04-20T00:00:00Z"
+    phenomena: [TO, SV]
+    scope:                       # station-scope rule (Step 2 proposal; frozen before any ASR run)
+      center: [31.3271, -89.2903]   # Hattiesburg, MS (WHLT)
+      radius_km: 200
+      sensitivity_km: [150, 250]
+    # Independent completeness index (diagnostics only, never used for context lists):
+    # CSV from https://mesonet.agron.iastate.edu/request/gis/watchwarn.phtml for these dates/offices.
+    # Without it, check 1 can only be PROVISIONAL.
+    # vtec_index_csv: data/vtec_index/2020-04-19_MS.csv   # Step 2b: independent event list (added once downloaded)
+    # Update-level inventory from a source OTHER than our download (e.g. read off each event's page in the
+    # IEM VTEC browser). Columns: event_key, issue_utc, source. Without it, check 1 can only be PROVISIONAL,
+    # because a final-state index cannot show that an intermediate update was lost.
+    # product_inventory_csv: data/vtec_index/2020-04-19_MS_inventory.csv
+  - id: 2020-03-03_TN
+    wfos: [OHX, MEG, PAH]
+    fetch_sdate: "2020-03-02"
+    fetch_edate: "2020-03-04"
+    ref_utc: "2020-03-03T06:00:00Z"
+    phenomena: [TO, SV]
+    scope:
+      center: [36.1627, -86.7816]   # Nashville, TN (WKRN)
+      radius_km: 200
+      sensitivity_km: [150, 250]
+  # Not in the IMLO study (no broadcast audio):
+  # - id: 2023-03-24_MS
+  #   wfos: [JAN, MEG]
+  #   fetch_sdate: "2023-03-24"
+  #   fetch_edate: "2023-03-26"
+  #   ref_utc: "2023-03-25T02:00:00Z"
+  #   phenomena: [TO, SV]
+
+broadcasts:
+  # Source links for WHLT and WKRN: data availability statement of
+  # Sherman-Morris & Ali (2024), Weather, Climate, and Society 16.
+  # Ask each station for permission; never put audio in the submission ZIP.
+  # Media time = YouTube video time = transcript time (video lengths match transcript ranges).
+  # Alignment v2 (2026-11-28): ON-SCREEN station clock readings at the exact video positions where PS saw them.
+  # The clock shows HH:MM, so each reading is a 60 s interval (resolution_s: 60); the fitter intersects the
+  # intervals (gate1/align.py:_fit_intervals). v1 anchors kept in data/alignment_audit/alignment_v1_2026-11-26.yaml.
+  - id: WHLT_2020-04-19
+    outbreak: 2020-04-19_MS
+    station: WHLT
+    audio_path: data/audio/coGzBFLlmpI.m4a     # youtube.com/watch?v=coGzBFLlmpI, 2:33:18
+    captions_json3: data/captions/coGzBFLlmpI.en-orig.json3   # added by tools/merge_captions.py
+    media_duration_s: 9198.60                  # ffmpeg on PS's file (02:33:18.60)
+    anchors:
+      - {media: "00:02:22", clock: "2020-04-19 18:11:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 6:11 pm, PS"}
+      - {media: "00:26:09", clock: "2020-04-19 18:34:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 6:34 pm, PS"}
+      - {media: "01:00:25", clock: "2020-04-19 19:09:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 7:09 pm, PS"}
+      - {media: "01:30:00", clock: "2020-04-19 19:38:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 7:38 pm, PS"}
+      - {media: "02:29:41", clock: "2020-04-19 20:38:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 8:38 pm, PS"}
+  - id: WKRN_2020-03-03_p1
+    outbreak: 2020-03-03_TN
+    station: WKRN
+    audio_path: data/audio/i7Xh4YBM1SA.m4a     # Part 1, youtube.com/watch?v=i7Xh4YBM1SA, 1:07:46
+    captions_json3: data/captions/i7Xh4YBM1SA.en-orig.json3   # added by tools/merge_captions.py
+    media_duration_s: 4066.91                  # ffmpeg on PS's file (01:07:46.91)
+    anchors:
+      - {media: "00:03:01", clock: "2020-03-02 23:13:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 11:13 pm, PS"}
+      - {media: "00:38:57", clock: "2020-03-02 23:49:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 11:49 pm, PS"}
+      - {media: "01:01:13", clock: "2020-03-03 00:12:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 12:12 am, PS"}
+  - id: WKRN_2020-03-03_p2
+    outbreak: 2020-03-03_TN
+    station: WKRN
+    audio_path: data/audio/hTTZgawBskw.m4a     # Part 2, youtube.com/watch?v=hTTZgawBskw, 1:54:47
+    captions_json3: data/captions/hTTZgawBskw.en-orig.json3   # added by tools/merge_captions.py
+    media_duration_s: 6887.67                  # ffmpeg on PS's file (01:54:47.67)
+    anchors:
+      - {media: "00:10:00", clock: "2020-03-03 00:48:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 12:48 am, PS"}
+      - {media: "01:17:04", clock: "2020-03-03 01:55:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 1:55 am, PS"}
+      - {media: "01:40:42", clock: "2020-03-03 02:19:00", resolution_s: 60, tz: "America/Chicago", source: "on-screen clock 2:19 am, PS"}
+    # Not an anchor (spoken, not on screen): presenter says "1:54 in the morning" at 01:16:28 -> start 00:37:32-00:38:31,
+    # consistent with the on-screen interval; recorded as a check only, so all three recordings use one evidence type.
+  # Without audio yet, replay can still run on a known UTC span:
+  # - id: WLBT_2023-03-24
+  #   outbreak: 2023-03-24_MS
+  #   utc_start: "2023-03-25T01:00:00Z"
+  #   utc_end:   "2023-03-25T04:00:00Z"
+
+step3:
+  # Blind answer key (protocol v2, Claude + ChatGPT approved 2026-11-28)
+  seed: 20261128
+  window_s: 30
+  pad_s: 3                    # listening context each side; not scored
+  n_random: 130               # R: primary sample, allocated by recording length
+  n_enrich: 70                # E: stale-zone enrichment for S1, allocated by zone size
+  n_random_fallback: 80       # tier 1 = nested fallback (R80 inside R130)
+  n_enrich_fallback: 40       # E40 inside E70
+  n_practice: 5               # not in R or E; never scored
+  stale_after_s: 300          # zone: window starts 0-5 min after a qualifying whole-warning end
+  stale_match_s: 60           # an end qualifies if a name leaves the active list within +-60 s
+  plan_dir: data/step3/private
+  annotation_dir: annotation
+
+sampling:   # LEGACY Gate-1 feasibility sampler (run_gate1.py sample); superseded by step3
+  clips_per_broadcast: 20
+  clip_seconds: 30
+  history_seconds: 300        # past audio used ONLY by the history-aware policy
+  seed: 20261123
+
+asr:
+  backend: faster-whisper     # or openai-whisper (Mac CPU works but is slow for large-v3)
+  model: large-v3
+  device: auto
+  compute_type: auto
+  language: en
+  beam_size: 5
+  prompt_token_budget: 223    # Whisper's maximum prompt length

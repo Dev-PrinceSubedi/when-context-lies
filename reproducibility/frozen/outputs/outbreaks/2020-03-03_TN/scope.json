@@ -1,0 +1,535 @@
+{
+  "center": [
+    36.1627,
+    -86.7816
+  ],
+  "radii_km": [
+    200.0,
+    150.0,
+    250.0
+  ],
+  "events": [
+    {
+      "event_key": "KMEG.SV.W.0045.2020",
+      "distance_km": 272.3,
+      "min_vertex_km": 272.7,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KMEG.SV.W.0046.2020",
+      "distance_km": 287.5,
+      "min_vertex_km": 286.8,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KMEG.SV.W.0047.2020",
+      "distance_km": 134.6,
+      "min_vertex_km": 134.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KMEG.SV.W.0048.2020",
+      "distance_km": 102.2,
+      "min_vertex_km": 102.2,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KMEG.SV.W.0049.2020",
+      "distance_km": 326.0,
+      "min_vertex_km": 326.8,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KMEG.SV.W.0050.2020",
+      "distance_km": 285.3,
+      "min_vertex_km": 285.3,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KMEG.SV.W.0051.2020",
+      "distance_km": 106.0,
+      "min_vertex_km": 106.2,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KMEG.SV.W.0052.2020",
+      "distance_km": 285.6,
+      "min_vertex_km": 286.9,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KMEG.SV.W.0053.2020",
+      "distance_km": 144.8,
+      "min_vertex_km": 145.0,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KMEG.SV.W.0054.2020",
+      "distance_km": 241.4,
+      "min_vertex_km": 242.6,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KMEG.SV.W.0055.2020",
+      "distance_km": 202.7,
+      "min_vertex_km": 203.6,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KMEG.TO.W.0008.2020",
+      "distance_km": 287.7,
+      "min_vertex_km": 287.0,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KMEG.TO.W.0009.2020",
+      "distance_km": 102.2,
+      "min_vertex_km": 102.2,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0038.2020",
+      "distance_km": 51.3,
+      "min_vertex_km": 51.3,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0039.2020",
+      "distance_km": 0.0,
+      "min_vertex_km": 21.1,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0040.2020",
+      "distance_km": 0.0,
+      "min_vertex_km": 17.6,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0041.2020",
+      "distance_km": 21.7,
+      "min_vertex_km": 21.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0042.2020",
+      "distance_km": 78.4,
+      "min_vertex_km": 78.4,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0043.2020",
+      "distance_km": 73.3,
+      "min_vertex_km": 73.4,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0044.2020",
+      "distance_km": 131.3,
+      "min_vertex_km": 131.4,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0045.2020",
+      "distance_km": 73.3,
+      "min_vertex_km": 73.4,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0046.2020",
+      "distance_km": 73.8,
+      "min_vertex_km": 73.8,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.SV.W.0047.2020",
+      "distance_km": 8.1,
+      "min_vertex_km": 18.3,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0004.2020",
+      "distance_km": 68.4,
+      "min_vertex_km": 68.4,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0005.2020",
+      "distance_km": 33.2,
+      "min_vertex_km": 33.2,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0006.2020",
+      "distance_km": 0.0,
+      "min_vertex_km": 14.5,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0007.2020",
+      "distance_km": 11.8,
+      "min_vertex_km": 12.1,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0008.2020",
+      "distance_km": 50.2,
+      "min_vertex_km": 50.4,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0009.2020",
+      "distance_km": 98.0,
+      "min_vertex_km": 98.0,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0010.2020",
+      "distance_km": 99.6,
+      "min_vertex_km": 99.6,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KOHX.TO.W.0011.2020",
+      "distance_km": 127.6,
+      "min_vertex_km": 127.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0013.2020",
+      "distance_km": 205.6,
+      "min_vertex_km": 204.7,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0014.2020",
+      "distance_km": 185.8,
+      "min_vertex_km": 185.1,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0015.2020",
+      "distance_km": 166.7,
+      "min_vertex_km": 166.1,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0016.2020",
+      "distance_km": 330.6,
+      "min_vertex_km": 329.1,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.SV.W.0017.2020",
+      "distance_km": 137.4,
+      "min_vertex_km": 137.1,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0018.2020",
+      "distance_km": 117.4,
+      "min_vertex_km": 117.2,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0019.2020",
+      "distance_km": 314.3,
+      "min_vertex_km": 312.7,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.SV.W.0020.2020",
+      "distance_km": 259.1,
+      "min_vertex_km": 257.7,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.SV.W.0021.2020",
+      "distance_km": 245.8,
+      "min_vertex_km": 244.6,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0022.2020",
+      "distance_km": 306.1,
+      "min_vertex_km": 305.2,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.SV.W.0023.2020",
+      "distance_km": 205.1,
+      "min_vertex_km": 204.3,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0024.2020",
+      "distance_km": 164.2,
+      "min_vertex_km": 163.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0025.2020",
+      "distance_km": 220.7,
+      "min_vertex_km": 219.9,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0026.2020",
+      "distance_km": 145.0,
+      "min_vertex_km": 144.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.SV.W.0027.2020",
+      "distance_km": 115.9,
+      "min_vertex_km": 115.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.TO.W.0008.2020",
+      "distance_km": 339.9,
+      "min_vertex_km": 338.3,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0009.2020",
+      "distance_km": 314.3,
+      "min_vertex_km": 312.7,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0010.2020",
+      "distance_km": 105.9,
+      "min_vertex_km": 105.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.TO.W.0011.2020",
+      "distance_km": 297.0,
+      "min_vertex_km": 295.6,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0012.2020",
+      "distance_km": 95.8,
+      "min_vertex_km": 95.7,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.TO.W.0013.2020",
+      "distance_km": 272.2,
+      "min_vertex_km": 270.6,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0014.2020",
+      "distance_km": 273.8,
+      "min_vertex_km": 272.5,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0015.2020",
+      "distance_km": 94.3,
+      "min_vertex_km": 94.2,
+      "has_polygon": true,
+      "in_200km": true,
+      "in_150km": true,
+      "in_250km": true
+    },
+    {
+      "event_key": "KPAH.TO.W.0016.2020",
+      "distance_km": 254.1,
+      "min_vertex_km": 252.9,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0017.2020",
+      "distance_km": 306.1,
+      "min_vertex_km": 305.2,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0018.2020",
+      "distance_km": 263.0,
+      "min_vertex_km": 262.5,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": false
+    },
+    {
+      "event_key": "KPAH.TO.W.0019.2020",
+      "distance_km": 232.4,
+      "min_vertex_km": 231.7,
+      "has_polygon": true,
+      "in_200km": false,
+      "in_150km": false,
+      "in_250km": true
+    }
+  ]
+}

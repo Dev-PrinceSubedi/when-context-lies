@@ -1,0 +1,20 @@
+{
+ "run_started_epoch": 1796248764.0127711,
+ "decode_deadline_utc": "2026-12-03T03:59:24Z",
+ "gate": {
+  "passed": true,
+  "checks": {
+   "v3_AB_window0_reproduces_E10": true,
+   "v3_AB_window1_reproduces_E10": true,
+   "turbo_A0B0_window0_reproduces_overnight": true,
+   "turbo_A0B0_window1_reproduces_overnight": true,
+   "turbo_A0B0_window2_reproduces_overnight": true,
+   "turbo_AB_identical_twice": true,
+   "turbo_AB_words_spell_text": true,
+   "turbo_AB_finite_gt20_words": true
+  }
+ },
+ "E15": "complete (0.90 h in the last session)",
+ "E16": "complete (0.31 h in the last session)",
+ "E18": "complete (0.93 h in the last session)"
+}

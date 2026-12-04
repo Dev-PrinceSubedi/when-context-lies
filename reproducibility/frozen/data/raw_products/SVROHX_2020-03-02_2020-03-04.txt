@@ -1,0 +1,628 @@
+
+874 
+WUUS54 KOHX 030947
+SVROHX
+TNC021-037-147-165-031015-
+/O.NEW.KOHX.SV.W.0047.200303T0947Z-200303T1015Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+347 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Davidson County in Middle Tennessee...
+  Southwestern Sumner County in Middle Tennessee...
+  Northeastern Cheatham County in Middle Tennessee...
+  Southern Robertson County in Middle Tennessee...
+
+* Until 415 AM CST.
+
+* At 347 AM CST, a severe thunderstorm was located near Ashland City,
+  moving east at 60 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Gallatin, Ashland City, Madison, Hendersonville, Goodlettsville,
+  Millersville, Greenbrier, Coopertown, Lakewood, Ridgetop, Old
+  Hickory, Joelton, Pleasant View, Whites Creek, Cottontown and
+  Beaman Park.
+
+This includes the following highways...
+ Interstate 65 between mile markers 90 and 105.
+ Interstate 24 between mile markers 24 and 43.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 600 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3628 8653 3629 8654 3632 8654 3631 8656
+      3626 8657 3625 8659 3622 8659 3626 8708
+      3641 8708 3646 8646
+TIME...MOT...LOC 0947Z 265DEG 52KT 3632 8698 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+Barnwell
+
+
+
+382 
+WUUS54 KOHX 030818
+SVROHX
+TNC087-141-159-030900-
+/O.NEW.KOHX.SV.W.0046.200303T0818Z-200303T0900Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+218 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Smith County in Middle Tennessee...
+  Southern Jackson County in Middle Tennessee...
+  Northwestern Putnam County in Middle Tennessee...
+
+* Until 300 AM CST.
+
+* At 218 AM CST, a severe thunderstorm was located over Carthage,
+  moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Cookeville, Carthage, Baxter, Gordonsville, South Carthage,
+  Granville and Cummins Falls State Park.
+
+This includes Interstate 40 between mile markers 258 and 260.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3617 8596 3635 8594 3634 8551 3615 8550
+TIME...MOT...LOC 0818Z 273DEG 27KT 3626 8589 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+07
+
+
+
+332 
+WUUS54 KOHX 030813
+SVROHX
+TNC035-049-133-141-030900-
+/O.NEW.KOHX.SV.W.0044.200303T0813Z-200303T0900Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+213 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Overton County in Middle Tennessee...
+  North central Cumberland County in Middle Tennessee...
+  East central Putnam County in Middle Tennessee...
+  Southern Fentress County in Middle Tennessee...
+
+* Until 300 AM CST.
+
+* At 212 AM CST, severe thunderstorms were located along a line
+  extending from 12 miles southeast of Livingston to Monterey, moving
+  east at 70 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Monterey, Crawford, Grimsley and Clarkrange. 
+
+This includes Interstate 40 between mile markers 300 and 304.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3633 8477 3632 8479 3632 8478 3630 8480
+      3630 8482 3629 8484 3629 8487 3628 8488
+      3624 8488 3621 8491 3618 8490 3615 8491
+      3613 8487 3609 8484 3611 8532 3630 8522
+      3634 8476 3633 8476
+TIME...MOT...LOC 0812Z 261DEG 59KT 3625 8518 3615 8524 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+Hawblitzel
+
+
+
+932 
+WUUS54 KOHX 030813 RRA
+SVROHX
+TNC081-085-135-030900-
+/O.NEW.KOHX.SV.W.0045.200303T0813Z-200303T0900Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+213 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Perry County in Middle Tennessee...
+  Southeastern Humphreys County in Middle Tennessee...
+  Northwestern Hickman County in Middle Tennessee...
+
+* Until 300 AM CST.
+
+* At 213 AM CST, a severe thunderstorm was located 9 miles north of
+  Linden, moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Lobelville and Bucksnort. 
+
+This includes Interstate 40 between mile markers 138 and 158.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3584 8796 3599 8757 3574 8750 3568 8789
+TIME...MOT...LOC 0813Z 248DEG 35KT 3575 8780 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+591 
+WUUS54 KOHX 030750
+SVROHX
+TNC081-085-135-030830-
+/O.NEW.KOHX.SV.W.0043.200303T0750Z-200303T0830Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+150 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Perry County in Middle Tennessee...
+  Southeastern Humphreys County in Middle Tennessee...
+  Western Hickman County in Middle Tennessee...
+
+* Until 230 AM CST.
+
+* At 150 AM CST, a severe thunderstorm was located near Parsons, or 9
+  miles east of Natchez Trace State Forest, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Lobelville, Mousetail Landing State Park, Bucksnort and
+  Pleasantville.
+
+This includes Interstate 40 between mile markers 138 and 158.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3573 8803 3577 8799 3580 8797 3583 8797
+      3584 8796 3599 8757 3566 8748 3563 8803
+      3566 8802 3568 8802 3570 8803
+TIME...MOT...LOC 0750Z 268DEG 49KT 3569 8810 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+337 
+WUUS54 KOHX 030737
+SVROHX
+TNC087-133-141-159-185-030815-
+/O.NEW.KOHX.SV.W.0042.200303T0737Z-200303T0815Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+137 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Overton County in Middle Tennessee...
+  Southeastern Smith County in Middle Tennessee...
+  Southern Jackson County in Middle Tennessee...
+  Northeastern White County in Middle Tennessee...
+  Putnam County in Middle Tennessee...
+
+* Until 215 AM CST.
+
+* At 137 AM CST, a severe thunderstorm was located 7 miles east of
+  Gordonsville, or 8 miles southeast of Carthage, moving east at 45
+  mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Cookeville, Algood, Monterey, Baxter, Hamptons Crossroads, Burgess
+  Falls State Park, Granville, Rickman and Cummins Falls State Park.
+
+This includes Interstate 40 between mile markers 262 and 303.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3629 8525 3605 8524 3600 8526 3598 8526
+      3598 8527 3606 8569 3608 8572 3608 8578
+      3609 8577 3613 8581 3612 8583 3613 8584
+      3610 8586 3612 8591 3634 8584
+TIME...MOT...LOC 0737Z 279DEG 41KT 3620 8580 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+Schaper
+
+
+
+082 
+WUUS54 KOHX 030728
+SVROHX
+TNC087-159-169-189-030800-
+/O.NEW.KOHX.SV.W.0041.200303T0728Z-200303T0800Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+128 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Smith County in Middle Tennessee...
+  Southwestern Jackson County in Middle Tennessee...
+  Northern Wilson County in Middle Tennessee...
+  Southwestern Trousdale County in Middle Tennessee...
+
+* Until 200 AM CST.
+
+* At 127 AM CST, a severe thunderstorm was located near Mount Juliet,
+  or 7 miles northwest of Lebanon, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Lebanon, Carthage, Mount Juliet, Gordonsville, Belinda City, South
+  Carthage, Tuckers Crossroads, Dixon Springs, Granville, Pleasant
+  Shade and Dickerson Chapel Recreation Area.
+
+This includes the following highways...
+ Interstate 40 between mile markers 226 and 262.
+ Interstate 840 near mile marker 76.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3625 8578 3621 8578 3621 8581 3618 8580
+      3617 8579 3617 8581 3615 8581 3617 8654
+      3629 8654 3628 8652 3633 8646 3633 8642
+      3631 8641 3631 8639 3634 8639 3634 8635
+      3631 8636 3631 8630 3635 8628 3640 8585
+TIME...MOT...LOC 0727Z 268DEG 49KT 3626 8643 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+418 
+WUUS54 KOHX 030646
+SVROHX
+TNC037-159-165-169-189-030730-
+/O.NEW.KOHX.SV.W.0040.200303T0646Z-200303T0730Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+1246 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Western Smith County in Middle Tennessee...
+  Central Davidson County in Middle Tennessee...
+  Southern Sumner County in Middle Tennessee...
+  Northern Wilson County in Middle Tennessee...
+  Trousdale County in Middle Tennessee...
+
+* Until 130 AM CST.
+
+* At 1245 AM CST, a severe thunderstorm was located over Madison, or
+  near Nashville, moving east at 55 mph.
+
+  HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...People and animals outdoors will be injured. Expect hail 
+           damage to roofs, siding, windows, and vehicles. Expect 
+           wind damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Gallatin, Lebanon, Hartsville, Nashville, Madison, Hendersonville,
+  Mount Juliet, Goodlettsville, Millersville, Lakewood, Hermitage,
+  Belinda City, Old Hickory, Joelton, Rural Hill, Berry Hill, Tuckers
+  Crossroads, Bells Bend, Dixon Springs and Bledsoe Creek State Park.
+
+This includes the following highways...
+ Interstate 40 between mile markers 201 and 256.
+ Interstate 65 between mile markers 81 and 100.
+ Interstate 24 between mile markers 32 and 52.
+ Interstate 840 between mile markers 72 and 76.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3613 8597 3612 8697 3626 8697 3628 8695
+      3636 8691 3636 8684 3635 8682 3636 8679
+      3637 8679 3643 8602
+TIME...MOT...LOC 0645Z 268DEG 49KT 3624 8671 
+
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+279 
+WUUS54 KOHX 030611
+SVROHX
+TNC021-037-043-165-189-030645-
+/O.NEW.KOHX.SV.W.0039.200303T0611Z-200303T0645Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+1211 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Davidson County in Middle Tennessee...
+  Northeastern Dickson County in Middle Tennessee...
+  Southwestern Sumner County in Middle Tennessee...
+  West central Wilson County in Middle Tennessee...
+  Central Cheatham County in Middle Tennessee...
+
+* Until 1245 AM CST.
+
+* At 1210 AM CST, a severe thunderstorm was located near White Bluff,
+  or 7 miles southwest of Ashland City, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Ashland City, Nashville, Madison, Hendersonville, Mount Juliet,
+  Goodlettsville, Millersville, Belle Meade, Lakewood, Pegram,
+  Hermitage, Old Hickory, Joelton, Rural Hill, Berry Hill, Bells
+  Bend, Whites Creek, Beaman Park, Percy Priest Lake and Cheatham
+  Dam.
+
+This includes the following highways...
+ Interstate 40 between mile markers 200 and 225.
+ Interstate 65 between mile markers 80 and 101.
+ Interstate 24 between mile markers 30 and 53.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3625 8652 3610 8652 3613 8730 3631 8730
+      3637 8685 3635 8682 3636 8679 3637 8679
+      3639 8664
+TIME...MOT...LOC 0610Z 265DEG 49KT 3620 8716 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+Schaper
+
+
+
+021 
+WUUS54 KOHX 030543
+SVROHX
+TNC043-083-085-125-161-030630-
+/O.NEW.KOHX.SV.W.0038.200303T0543Z-200303T0630Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Nashville TN
+1143 PM CST Mon Mar 2 2020
+
+The National Weather Service in Nashville has issued a
+
+* Severe Thunderstorm Warning for...
+  Northwestern Dickson County in Middle Tennessee...
+  Southwestern Montgomery County in Middle Tennessee...
+  Southeastern Stewart County in Middle Tennessee...
+  Houston County in Middle Tennessee...
+  North central Humphreys County in Middle Tennessee...
+
+* Until 1230 AM CST.
+
+* At 1143 PM CST, a severe thunderstorm was located near Tennessee
+  Ridge, or 10 miles west of Erin, moving east at 50 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Erin, Tennessee Ridge, Vanleer, Cumberland City, Slayden, Houston
+  County Airport, Palmyra and Cunningham.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3648 8733 3626 8734 3620 8794 3622 8795
+      3624 8795 3626 8794 3631 8796 3635 8798
+TIME...MOT...LOC 0543Z 259DEG 43KT 3629 8788 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+Schaper
+
+

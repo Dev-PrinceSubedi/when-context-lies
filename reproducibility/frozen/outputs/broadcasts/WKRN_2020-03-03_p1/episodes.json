@@ -1,0 +1,50 @@
+[
+  {
+    "event_key": "KMEG.SV.W.0048.2020",
+    "utc": "2020-03-03T05:27:00+00:00",
+    "kind": "end",
+    "end_reason": "explicit"
+  },
+  {
+    "event_key": "KMEG.TO.W.0009.2020",
+    "utc": "2020-03-03T05:28:00+00:00",
+    "kind": "end",
+    "end_reason": "explicit"
+  },
+  {
+    "event_key": "KOHX.TO.W.0004.2020",
+    "utc": "2020-03-03T05:32:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KOHX.TO.W.0004.2020",
+    "utc": "2020-03-03T05:45:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KOHX.TO.W.0005.2020",
+    "utc": "2020-03-03T06:01:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KOHX.SV.W.0038.2020",
+    "utc": "2020-03-03T06:04:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  },
+  {
+    "event_key": "KOHX.TO.W.0005.2020",
+    "utc": "2020-03-03T06:15:00+00:00",
+    "kind": "end",
+    "end_reason": "vtec_end"
+  },
+  {
+    "event_key": "KOHX.SV.W.0038.2020",
+    "utc": "2020-03-03T06:15:00+00:00",
+    "kind": "update",
+    "end_reason": null
+  }
+]

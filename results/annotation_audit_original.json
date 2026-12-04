@@ -1,0 +1,201 @@
+{
+ "note": "E17 descriptive blind-first check: 20 tier-1 R windows, same scorer and rules for both references; no CIs; blind references may be incomplete; one annotator",
+ "windows": 20,
+ "recall": {
+  "final": {
+   "none": {
+    "matched": 20,
+    "reference": 37,
+    "recall": 0.5405,
+    "recall_weighted_descriptive_of_audit_subset": 0.5409
+   },
+   "active_only": {
+    "matched": 27,
+    "reference": 37,
+    "recall": 0.7297,
+    "recall_weighted_descriptive_of_audit_subset": 0.7305
+   },
+   "accumulate_60m": {
+    "matched": 13,
+    "reference": 37,
+    "recall": 0.3514,
+    "recall_weighted_descriptive_of_audit_subset": 0.3505
+   },
+   "none_fb": {
+    "matched": 26,
+    "reference": 37,
+    "recall": 0.7027,
+    "recall_weighted_descriptive_of_audit_subset": 0.703
+   },
+   "active_only_fb": {
+    "matched": 29,
+    "reference": 37,
+    "recall": 0.7838,
+    "recall_weighted_descriptive_of_audit_subset": 0.7846
+   },
+   "ab_none": {
+    "matched": 20,
+    "reference": 37,
+    "recall": 0.5405,
+    "recall_weighted_descriptive_of_audit_subset": 0.5409
+   },
+   "ab_active_only": {
+    "matched": 28,
+    "reference": 37,
+    "recall": 0.7568,
+    "recall_weighted_descriptive_of_audit_subset": 0.7572
+   },
+   "ab_accumulate_60m": {
+    "matched": 18,
+    "reference": 37,
+    "recall": 0.4865,
+    "recall_weighted_descriptive_of_audit_subset": 0.4844
+   },
+   "ab_none_fb": {
+    "matched": 26,
+    "reference": 37,
+    "recall": 0.7027,
+    "recall_weighted_descriptive_of_audit_subset": 0.703
+   },
+   "ab_active_only_fb": {
+    "matched": 30,
+    "reference": 37,
+    "recall": 0.8108,
+    "recall_weighted_descriptive_of_audit_subset": 0.8119
+   },
+   "gate_g2_fb": {
+    "matched": 31,
+    "reference": 37,
+    "recall": 0.8378,
+    "recall_weighted_descriptive_of_audit_subset": 0.8387
+   },
+   "gate_g2_fb_ab": {
+    "matched": 31,
+    "reference": 37,
+    "recall": 0.8378,
+    "recall_weighted_descriptive_of_audit_subset": 0.8387
+   }
+  },
+  "blind": {
+   "none": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "active_only": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "accumulate_60m": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "none_fb": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "active_only_fb": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "ab_none": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "ab_active_only": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "ab_accumulate_60m": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "ab_none_fb": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "ab_active_only_fb": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "gate_g2_fb": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   },
+   "gate_g2_fb_ab": {
+    "matched": 0,
+    "reference": 0,
+    "recall": null,
+    "recall_weighted_descriptive_of_audit_subset": null
+   }
+  }
+ },
+ "directions": [
+  {
+   "contrast": "current \u2212 none, original decoder",
+   "final_diff_weighted": 0.1896,
+   "blind_diff_weighted": null,
+   "same_sign": false
+  },
+  {
+   "contrast": "current \u2212 none, corrected decoder",
+   "final_diff_weighted": 0.2163,
+   "blind_diff_weighted": null,
+   "same_sign": false
+  },
+  {
+   "contrast": "stale \u2212 current, original decoder",
+   "final_diff_weighted": -0.38,
+   "blind_diff_weighted": null,
+   "same_sign": false
+  },
+  {
+   "contrast": "stale \u2212 current, corrected decoder",
+   "final_diff_weighted": -0.2728,
+   "blind_diff_weighted": null,
+   "same_sign": false
+  },
+  {
+   "contrast": "G2 \u2212 fallback, original decoder",
+   "final_diff_weighted": 0.1357,
+   "blind_diff_weighted": null,
+   "same_sign": false
+  },
+  {
+   "contrast": "G2 \u2212 fallback, corrected decoder",
+   "final_diff_weighted": 0.1357,
+   "blind_diff_weighted": null,
+   "same_sign": false
+  }
+ ],
+ "reference_agreement": {
+  "scored_reference_occurrences": {
+   "final": 37,
+   "blind": 0
+  },
+  "entity_window_pairs_only_in_blind": 0,
+  "entity_window_pairs_only_in_final": 28,
+  "blind_keys_not_in_vocabulary": 0
+ }
+}

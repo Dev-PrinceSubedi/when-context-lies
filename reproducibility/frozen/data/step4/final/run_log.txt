@@ -1,0 +1,109 @@
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 593.80it/s]
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 3401.02it/s]
+gate: {"passed": true, "checks": {"v3_AB_window0_reproduces_E10": true, "v3_AB_window1_reproduces_E10": true, "turbo_A0B0_window0_reproduces_overnight": true, "turbo_A0B0_window1_reproduces_overnight": true, "turbo_A0B0_window2_reproduces_overnight": true, "turbo_AB_identical_twice": true, "turbo_AB_words_spell_text": true, "turbo_AB_finite_gt20_words": true}}
+
+=== E15 start 16:00:09 ===
+turbo_ab_none: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/final/runs/turbo_ab_none.jsonl
+turbo_ab_active_only: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/final/runs/turbo_ab_active_only.jsonl
+turbo_ab_accumulate_60m: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/final/runs/turbo_ab_accumulate_60m.jsonl
+turbo_ab_none_fb: 120 rows, 1 new decodes, 0 cached, 119 reused; check failures 0 -> data/step4/final/runs/turbo_ab_none_fb.jsonl
+turbo_ab_active_only_fb: 120 rows, 26 new decodes, 0 cached, 94 reused; check failures 0 -> data/step4/final/runs/turbo_ab_active_only_fb.jsonl
+turbo_ab_u_s1: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/final/runs/turbo_ab_u_s1.jsonl
+turbo_ab_u_s2: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/final/runs/turbo_ab_u_s2.jsonl
+turbo_ab_u_s3: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/final/runs/turbo_ab_u_s3.jsonl
+E15: complete (0.90 h in the last session)
+
+=== E16 start 16:54:10 ===
+E16 prompts: 120 eligible windows, 117 well matched; token deviation mean -0.10, max |dev| 7; not eligible: {}
+ab_active_only_plus_distractors: 120 rows, 120 new decodes, 0 cached, 0 reused; check failures 0 -> data/step4/final/runs/ab_active_only_plus_distractors.jsonl
+E16: complete (0.31 h in the last session)
+
+=== E18 start 17:13:00 ===
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 2213.35it/s]
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 5062.53it/s]
+E18 latency (warm; per 30-s window): {"v3/single": {"trials": 40, "median_s": 12.223, "p90_s": 16.036, "max_s": 35.235, "median_rtf": 0.4074, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "v3/fallback": {"trials": 40, "median_s": 11.764, "p90_s": 16.48, "max_s": 24.182, "median_rtf": 0.3921, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "v3/g2": {"trials": 40, "median_s": 26.896, "p90_s": 53.19, "max_s": 67.708, "median_rtf": 0.8965, "mean_passes": 3.35, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "turbo/single": {"trials": 40, "median_s": 5.41, "p90_s": 11.553, "max_s": 17.109, "median_rtf": 0.1803, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "turbo/fallback": {"trials": 40, "median_s": 5.412, "p90_s": 7.066, "max_s": 13.155, "median_rtf": 0.1804, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "turbo/g2": {"trials": 40, "median_s": 11.646, "p90_s": 16.489, "max_s": 30.66, "median_rtf": 0.3882, "mean_passes": 2.45, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}}
+E18: complete (0.93 h in the last session)
+
+FINAL ROUND RESULTS (post-hoc; frozen estimators; 95% block-bootstrap CI; aggregates only)
+not run / failed: none
+status: {"run_started_epoch": 1796248764.0127711, "decode_deadline_utc": "2026-12-03T03:59:24Z", "gate": {"passed": true, "checks": {"v3_AB_window0_reproduces_E10": true, "v3_AB_window1_reproduces_E10": true, "turbo_A0B0_window0_reproduces_overnight": true, "turbo_A0B0_window1_reproduces_overnight": true, "turbo_A0B0_window2_reproduces_overnight": true, "turbo_AB_identical_twice": true, "turbo_AB_words_spell_text": true, "turbo_AB_finite_gt20_words": true}}, "E15": "complete (0.90 h in the last session)", "E16": "complete (0.31 h in the last session)", "E18": "complete (0.93 h in the last session)"}
+
+  E15 [primary] turbo G2 mitigation, corrected: gate_g2_fb_turbo_ab - turbo_ab_none_fb (R)  [80 windows]
+      recall 0.1087 [0.0493, 0.1681]   unsupported/h -4.8827 [-20.0232, 8.9085]
+      non-finite excluded (0/80): recall 0.1087 [0.0493, 0.1681]
+  E15 [primary] turbo stale list, corrected: turbo_ab_accumulate_60m - turbo_ab_active_only (zone)  [55 windows]
+      recall -0.0331 [-0.1163, 0.0403]   unsupported/h 489.7484 [-119.8187, 1288.9759]
+      non-finite excluded (0/55): recall -0.0331 [-0.1163, 0.0403]
+  E15 turbo active vs none, corrected: turbo_ab_active_only - turbo_ab_none (R)  [80 windows]
+      recall -0.0629 [-0.175, 0.0497]   unsupported/h 105.1848 [-28.8967, 385.4387]
+      non-finite excluded (0/80): recall -0.0629 [-0.175, 0.0497]
+  E15 turbo candidate-matched: gate_g2_fb_turbo_ab - turbo_ab_e8_L2 (R)  [80 windows]
+      recall 0.1128 [0.051, 0.1746]   unsupported/h -4.8827 [-20.0232, 8.9085]
+      non-finite excluded (0/80): recall 0.1128 [0.051, 0.1746]
+  E15 turbo pass-matched: gate_g2_fb_turbo_ab - turbo_ab_e8_L4 (R)  [80 windows]
+      recall 0.0792 [0.0278, 0.1281]   unsupported/h 1.587 [-16.4987, 18.923]
+      non-finite excluded (0/80): recall 0.0792 [0.0278, 0.1281]
+  E15 turbo tie-matched: gate_g2_fb_turbo_ab - turbo_ab_e8_Lt2 (R)  [80 windows]
+      recall 0.1003 [0.0386, 0.1617]   unsupported/h -4.8827 [-20.0232, 8.9085]
+      non-finite excluded (0/80): recall 0.1003 [0.0386, 0.1617]
+  E15 turbo tie-matched: gate_g2_fb_turbo_ab - turbo_ab_e8_Lt4 (R)  [80 windows]
+      recall 0.0709 [0.0164, 0.1209]   unsupported/h -0.0405 [-18.6582, 17.6306]
+      non-finite excluded (0/80): recall 0.0709 [0.0164, 0.1209]
+  E15 turbo compute alone: turbo_ab_e8_L4 - turbo_ab_none_fb (R)  [80 windows]
+      recall 0.0295 [0.006, 0.0612]   unsupported/h -6.4698 [-17.0583, 0.0]
+      non-finite excluded (0/80): recall 0.0295 [0.006, 0.0612]
+  E15 turbo vs v3 G2 (both corrected): gate_g2_fb_turbo_ab - gate_g2_fb_ab (R)  [80 windows]
+      recall 0.0169 [-0.0271, 0.0595]   unsupported/h 1.7323 [-11.9368, 16.1827]
+      non-finite excluded (0/80): recall 0.0169 [-0.0271, 0.0595]
+  E16 [primary] stale vs matched distractors, well-matched eligible zone windows: ab_accumulate_60m - ab_active_plus_distractors (zone)  [54 windows]
+      recall 0.0115 [-0.1556, 0.1549]   unsupported/h -85.7561 [-363.3708, 63.0853]
+      non-finite excluded (0/54): recall 0.0115 [-0.1556, 0.1549]
+  E16 overload, well-matched eligible zone windows: ab_active_plus_distractors - ab_active_only (zone)  [54 windows]
+      recall -0.2844 [-0.4161, -0.1494]   unsupported/h 28.1785 [-57.7535, 199.8575]
+      non-finite excluded (0/54): recall -0.2844 [-0.4161, -0.1494]
+  E16 secondary, all eligible zone windows: ab_accumulate_60m - ab_active_plus_distractors (zone)  [55 windows]
+      recall 0.0115 [-0.1556, 0.1549]   unsupported/h -84.4741 [-350.6348, 62.3379]
+      non-finite excluded (0/55): recall 0.0115 [-0.1556, 0.1549]
+  E16 secondary, all eligible zone windows: ab_active_plus_distractors - ab_active_only (zone)  [55 windows]
+      recall -0.2844 [-0.4161, -0.1494]   unsupported/h 27.7572 [-56.5986, 195.0517]
+      non-finite excluded (0/55): recall -0.2844 [-0.4161, -0.1494]
+  E16 secondary, whole zone: ab_accumulate_60m - ab_active_plus_distractors (zone)  [55 windows]
+      recall 0.0115 [-0.1556, 0.1549]   unsupported/h -84.4741 [-350.6348, 62.3379]
+      non-finite excluded (0/55): recall 0.0115 [-0.1556, 0.1549]
+  E16 secondary, whole zone: ab_active_plus_distractors - ab_active_only (zone)  [55 windows]
+      recall -0.2844 [-0.4161, -0.1494]   unsupported/h 27.7572 [-56.5986, 195.0517]
+      non-finite excluded (0/55): recall -0.2844 [-0.4161, -0.1494]
+
+levels (R):
+  ab_accumulate_60m            recall 0.3252 [0.2173, 0.4313]   unsupported/h 270.4695 [33.3813, 546.2486]   {"words_per_window": 57.99, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  ab_active_only               recall 0.6149 [0.504, 0.7231]   unsupported/h 123.0761 [50.3112, 238.1249]   {"words_per_window": 75.48, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  ab_active_only_fb            recall 0.7237 [0.6365, 0.813]   unsupported/h 91.936 [60.8224, 125.965]   {"words_per_window": 79.2, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 2.106}
+  ab_active_only_plus_distractors recall 0.4135 [0.2749, 0.5421]   unsupported/h 188.4169 [43.7719, 407.2831]   {"words_per_window": 53.81, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  ab_none                      recall 0.7198 [0.6257, 0.8108]   unsupported/h 72.4557 [47.5321, 100.8268]   {"words_per_window": 89.33, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  ab_none_fb                   recall 0.7619 [0.6932, 0.8312]   unsupported/h 75.7109 [49.3546, 104.9298]   {"words_per_window": 89.62, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.05}
+  accumulate_60m               recall 0.2465 [0.1421, 0.3584]   unsupported/h 189.3765 [11.6813, 438.4731]   {"words_per_window": 35.74, "nonfinite_any_constituent": 13, "model_passes_R_weighted": 1.0}
+  active_only                  recall 0.5442 [0.4096, 0.6739]   unsupported/h 95.5373 [34.8511, 203.8355]   {"words_per_window": 52.97, "nonfinite_any_constituent": 8, "model_passes_R_weighted": 1.0}
+  gate_g2_fb_ab                recall 0.8451 [0.7941, 0.8984]   unsupported/h 77.3959 [49.8821, 107.3126]   {"words_per_window": 96.65, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 3.156}
+  gate_g2_fb_turbo_ab          recall 0.8621 [0.8028, 0.9179]   unsupported/h 79.1282 [49.2228, 111.8534]   {"words_per_window": 97.72, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 2.452}
+  none                         recall 0.7113 [0.6166, 0.8017]   unsupported/h 72.4557 [47.5321, 100.8268]   {"words_per_window": 84.65, "nonfinite_any_constituent": 7, "model_passes_R_weighted": 1.0}
+  turbo_ab_accumulate_60m      recall 0.7111 [0.625, 0.8086]   unsupported/h 394.4341 [80.6439, 794.2434]   {"words_per_window": 100.49, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  turbo_ab_active_only         recall 0.6905 [0.5914, 0.8037]   unsupported/h 189.1957 [52.3089, 463.6874]   {"words_per_window": 102.36, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  turbo_ab_active_only_fb      recall 0.7861 [0.6926, 0.8837]   unsupported/h 74.2302 [43.3622, 108.5334]   {"words_per_window": 92.96, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.452}
+  turbo_ab_e8_C2               recall 0.7534 [0.6758, 0.8311]   unsupported/h 84.0109 [54.177, 116.3092]   {"words_per_window": 90.71, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 2.0}
+  turbo_ab_e8_C4               recall 0.7491 [0.6771, 0.8223]   unsupported/h 84.0109 [55.2086, 115.3365]   {"words_per_window": 90.67, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 4.0}
+  turbo_ab_e8_L2               recall 0.7492 [0.6675, 0.8305]   unsupported/h 84.0109 [54.177, 116.3092]   {"words_per_window": 91.62, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 2.0}
+  turbo_ab_e8_L4               recall 0.7829 [0.7173, 0.8509]   unsupported/h 77.5411 [49.8219, 108.385]   {"words_per_window": 93.2, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 4.0}
+  turbo_ab_e8_Lt2              recall 0.7617 [0.6816, 0.8387]   unsupported/h 84.0109 [54.177, 116.3092]   {"words_per_window": 91.62, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 2.0}
+  turbo_ab_e8_Lt4              recall 0.7911 [0.7285, 0.8556]   unsupported/h 79.1687 [51.4503, 109.9905]   {"words_per_window": 93.2, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 4.0}
+  turbo_ab_e8_P2               recall 0.7534 [0.6727, 0.8343]   unsupported/h 82.3833 [53.4336, 113.6801]   {"words_per_window": 90.25, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 2.0}
+  turbo_ab_e8_P4               recall 0.7617 [0.6936, 0.8325]   unsupported/h 80.7557 [52.1962, 112.2297]   {"words_per_window": 90.4, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 4.0}
+  turbo_ab_none                recall 0.7534 [0.6758, 0.8311]   unsupported/h 84.0109 [54.177, 116.3092]   {"words_per_window": 91.08, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  turbo_ab_none_fb             recall 0.7534 [0.6758, 0.8311]   unsupported/h 84.0109 [54.177, 116.3092]   {"words_per_window": 90.71, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  turbo_ab_u_s1                recall 0.7284 [0.6427, 0.8184]   unsupported/h 79.1113 [52.5993, 107.9637]   {"words_per_window": 87.15, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  turbo_ab_u_s2                recall 0.758 [0.6924, 0.8345]   unsupported/h 82.3259 [56.0082, 112.1432]   {"words_per_window": 91.51, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+  turbo_ab_u_s3                recall 0.7155 [0.6348, 0.8002]   unsupported/h 90.4638 [59.5424, 124.9048]   {"words_per_window": 88.19, "nonfinite_any_constituent": 0, "model_passes_R_weighted": 1.0}
+
+E16 matching: {"primary_domain_windows": 54, "primary_domain_reference_occurrences": 190, "primary_support_sufficient": true, "primary_rule_if_insufficient": "fewer than 10 windows -> inconclusive (criteria not relaxed)", "eligible_windows": 120, "eligible_zone_windows": 55, "well_matched": 117, "token_deviation_mean": -0.1, "token_deviation_max_abs": 7, "retained_count_mismatches": 3, "not_eligible": {}}
+E15 selection frequency: {"turbo_ab_e8_L2": {"turbo_ab_none_fb": 100, "turbo_ab_u_s1": 20}, "turbo_ab_e8_Lt2": {"turbo_ab_none_fb": 58, "turbo_ab_u_s1": 62}, "turbo_ab_e8_P2": {"turbo_ab_u_s1": 28, "turbo_ab_none_fb": 92}, "turbo_ab_e8_C2": {"turbo_ab_none_fb": 120}, "turbo_ab_e8_L4": {"turbo_ab_none_fb": 77, "turbo_ab_u_s1": 14, "turbo_ab_u_s3": 8, "turbo_ab_u_s2": 21}, "turbo_ab_e8_Lt4": {"turbo_ab_u_s2": 50, "turbo_ab_u_s1": 43, "turbo_ab_none_fb": 14, "turbo_ab_u_s3": 13}, "turbo_ab_e8_P4": {"turbo_ab_u_s1": 21, "turbo_ab_u_s3": 22, "turbo_ab_none_fb": 61, "turbo_ab_u_s2": 16}, "turbo_ab_e8_C4": {"turbo_ab_none_fb": 90, "turbo_ab_u_s1": 10, "turbo_ab_u_s3": 14, "turbo_ab_u_s2": 6}}
+E18 latency: {"boundary": "warm per-window processing of a prerecorded 30-s window: wav path -> selected transcript with word timestamps (audio decode, mel, decoding, timestamps, selection); model load timed separately; NOT live streaming latency", "windows": ["WHLT_2020-04-19/23", "WHLT_2020-04-19/99", "WHLT_2020-04-19/115", "WHLT_2020-04-19/151", "WHLT_2020-04-19/173", "WHLT_2020-04-19/215", "WHLT_2020-04-19/270", "WHLT_2020-04-19/279", "WHLT_2020-04-19/285", "WKRN_2020-03-03_p1/32", "WKRN_2020-03-03_p1/35", "WKRN_2020-03-03_p1/90", "WKRN_2020-03-03_p1/110", "WKRN_2020-03-03_p2/36", "WKRN_2020-03-03_p2/88", "WKRN_2020-03-03_p2/90", "WKRN_2020-03-03_p2/127", "WKRN_2020-03-03_p2/148", "WKRN_2020-03-03_p2/159", "WKRN_2020-03-03_p2/166"], "recordings": {"WHLT_2020-04-19": 9, "WKRN_2020-03-03_p1": 4, "WKRN_2020-03-03_p2": 7}, "model_load_s": {"note": "includes sha256 verification of every checkpoint file, weight loading and tokenizer setup; not part of per-window latency", "v3": 2.1, "turbo": 0.97}, "summary": {"v3/single": {"trials": 40, "median_s": 12.223, "p90_s": 16.036, "max_s": 35.235, "median_rtf": 0.4074, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "v3/fallback": {"trials": 40, "median_s": 11.764, "p90_s": 16.48, "max_s": 24.182, "median_rtf": 0.3921, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "v3/g2": {"trials": 40, "median_s": 26.896, "p90_s": 53.19, "max_s": 67.708, "median_rtf": 0.8965, "mean_passes": 3.35, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "turbo/single": {"trials": 40, "median_s": 5.41, "p90_s": 11.553, "max_s": 17.109, "median_rtf": 0.1803, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "turbo/fallback": {"trials": 40, "median_s": 5.412, "p90_s": 7.066, "max_s": 13.155, "median_rtf": 0.1804, "mean_passes": 1.0, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}, "turbo/g2": {"trials": 40, "median_s": 11.646, "p90_s": 16.489, "max_s": 30.66, "median_rtf": 0.3882, "mean_passes": 2.45, "text_reproduces_stored": "40/40", "words_and_timestamps_reproduce_stored": "40/40"}}, "environment": {"platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O", "machine": "arm64", "mlx": "0.32.5", "device": {"device_name": "Apple M3", "memory_size": 17179869184}, "power": "Now drawing from 'AC Power'"}}
+decoding cost (completed stages): {"turbo_ab_none.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 380.1}, "turbo_ab_active_only.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 455.1}, "turbo_ab_accumulate_60m.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 540.5}, "turbo_ab_none_fb.jsonl": {"top_level_decode_calls": 1, "cached": 0, "reused": 119, "model_passes": 122, "decode_seconds_recorded": 387.0}, "turbo_ab_active_only_fb.jsonl": {"top_level_decode_calls": 26, "cached": 0, "reused": 94, "model_passes": 169, "decode_seconds_recorded": 592.9}, "turbo_ab_u_s1.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 559.1}, "turbo_ab_u_s2.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 521.3}, "turbo_ab_u_s3.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 522.9}, "ab_active_only_plus_distractors.jsonl": {"top_level_decode_calls": 120, "cached": 0, "reused": 0, "model_passes": 120, "decode_seconds_recorded": 1119.8}}

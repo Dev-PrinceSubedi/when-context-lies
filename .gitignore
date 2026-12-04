@@ -1,0 +1,18 @@
+# Local environments, caches and generated output
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.zip
+/figures/generated/
+*.wav
+*.m4a
+*.mp3
+*.mp4
+*.safetensors

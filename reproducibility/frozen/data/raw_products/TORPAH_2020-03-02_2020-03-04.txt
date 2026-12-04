@@ -1,0 +1,809 @@
+
+569 
+WFUS53 KPAH 031601
+TORPAH
+MOC017-023-031-035-133-143-157-181-201-207-223-031630-
+/T.NEW.KPAH.TO.W.0020.200303T1601Z-200303T1630Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+TEST...Tornado Warning...TEST
+National Weather Service Paducah KY
+Issued by National Weather Service Springfield MO
+1001 AM CST Tue Mar 3 2020
+
+...THIS MESSAGE IS FOR TEST PURPOSES ONLY...
+
+The National Weather Service in Paducah has issued a
+
+* THIS IS A TEST MESSAGE. Tornado Warning for...
+  Bollinger County in southeastern Missouri...
+  Mississippi County in southeastern Missouri...
+  Carter County in southeastern Missouri...
+  Scott County in southeastern Missouri...
+  Perry County in southeastern Missouri...
+  New Madrid County in southeastern Missouri...
+  Ripley County in southeastern Missouri...
+  Wayne County in southeastern Missouri...
+  Butler County in southeastern Missouri...
+  Cape Girardeau County in southeastern Missouri...
+  Stoddard County in southeastern Missouri...
+
+* THIS IS A TEST MESSAGE. Until 1030 AM CST.
+    
+* THIS IS A TEST MESSAGE. This is a test tornado warning for the 
+  Missouri severe weather awareness week.
+
+  HAZARD...This is a test. No severe weather is occurring.
+
+  SOURCE...This is a test.
+
+  IMPACT...In a real tornado flying debris will be dangerous to 
+           those caught without shelter. Even well built homes may 
+           suffer significant damage. This is a test.
+
+* THIS IS A TEST MESSAGE. Locations impacted include all communities 
+  across southeast Missouri.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+This is a test. If this were a real tornado warning...the National 
+Weather Service would state where the tornado is forming and the 
+cities in the path.
+
+It is not a matter of if but when warnings are issued for your area 
+and by participating in the drill you will increase the ability of 
+your family...friends...and coworkers to survive these deadly events.
+
+In a real warning you would move to a storm shelter or an interior 
+room on the lowest floor of a sturdy building. Avoid windows. If in 
+a mobile home...a vehicle or outdoors...move to shelter and protect 
+yourself from flying debris. Again this is just a test.
+
+&&
+THIS IS A TEST MESSAGE. DO NOT TAKE ACTION BASED ON THIS MESSAGE.
+
+LAT...LON 3639 8997 3663 8997 3663 9014 3650 9022
+      3650 9112 3708 9122 3705 9078 3727 9073
+      3731 9015 3764 9014 3791 8984 3769 8951
+      3736 8942 3728 8952 3704 8938 3689 8912
+      3647 8950 3658 8955 3656 8957 3635 8952
+TIME...MOT...LOC 1555Z 237DEG 59KT 3765 8888 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+Runnels
+
+
+
+268 
+WFUS53 KPAH 030430
+TORPAH
+KYC075-MOC143-030515-
+/O.NEW.KPAH.TO.W.0019.200303T0430Z-200303T0515Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+1030 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Western Fulton County in western Kentucky...
+  East central New Madrid County in southeastern Missouri...
+
+* Until 1115 PM CST.
+    
+* At 1030 PM CST, a severe thunderstorm capable of producing a
+  tornado was located near Parma, or 7 miles west of Lilbourn, moving
+  east at 35 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  New Madrid, Lilbourn, Hunter-Dawson State Historic Site, Marston,
+  Howardville and North Lilbourn.
+
+This includes Interstate 55 between Mile Markers 41 and 52.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3651 8970 3666 8970 3670 8937 3667 8936
+      3667 8935 3665 8935 3664 8933 3663 8933
+      3661 8931 3651 8941
+TIME...MOT...LOC 0430Z 268DEG 30KT 3659 8976 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+SP
+
+
+
+943 
+WFUS53 KPAH 030410
+TORPAH
+MOC143-207-030445-
+/O.NEW.KPAH.TO.W.0018.200303T0410Z-200303T0445Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+1010 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  West central New Madrid County in southeastern Missouri...
+  Southeastern Stoddard County in southeastern Missouri...
+
+* Until 1045 PM CST.
+    
+* At 1009 PM CST, a severe thunderstorm capable of producing a
+  tornado was located over Malden, moving east at 35 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Parma, Risco and Catron. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3653 8996 3655 8995 3659 8996 3663 8996
+      3663 9001 3665 9001 3666 8969 3651 8968
+TIME...MOT...LOC 0409Z 269DEG 32KT 3659 8997 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+SP
+
+
+
+583 
+WFUS53 KPAH 030313
+TORPAH
+MOC023-181-030400-
+/O.NEW.KPAH.TO.W.0017.200303T0313Z-200303T0400Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+913 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  East central Ripley County in southeastern Missouri...
+  Southern Butler County in southeastern Missouri...
+
+* Until 1000 PM CST.
+    
+* At 913 PM CST, a severe thunderstorm capable of producing a tornado
+  was located over Naylor, or 11 miles north of Corning, moving east
+  at 25 mph.
+
+  HAZARD...Tornado and ping pong ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Neelyville and Harviell around 925 PM CST.
+  Qulin around 1000 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3653 9063 3666 9064 3673 9016 3671 9015
+      3670 9015 3669 9014 3668 9015 3666 9014
+      3666 9015 3664 9014 3660 9018 3655 9018
+      3654 9021 3650 9022
+TIME...MOT...LOC 0313Z 277DEG 21KT 3658 9058 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+DWS
+
+
+
+627 
+WFUS53 KPAH 030245
+TORPAH
+MOC201-030315-
+/O.NEW.KPAH.TO.W.0016.200303T0245Z-200303T0315Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+845 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Central Scott County in southeastern Missouri...
+
+* Until 915 PM CST.
+    
+* At 845 PM CST, a severe thunderstorm capable of producing a tornado
+  was located over Benton, moving east at 30 mph.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This tornadic thunderstorm will remain over mainly rural areas of
+  central Scott County, including the following locations... Lambert
+  and Commerce.
+
+This includes Interstate 55 between Mile Markers 80 and 87.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3707 8965 3714 8966 3720 8946 3714 8943
+      3710 8938 3708 8938 3705 8939
+TIME...MOT...LOC 0245Z 259DEG 24KT 3711 8960 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+PS
+
+
+
+984 
+WFUS53 KPAH 030222
+TORPAH
+KYC047-177-219-030300-
+/O.NEW.KPAH.TO.W.0015.200303T0222Z-200303T0300Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+822 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Southern Muhlenberg County in south central Kentucky...
+  Northeastern Christian County in south central Kentucky...
+  Northeastern Todd County in south central Kentucky...
+
+* Until 900 PM CST.
+    
+* At 820 PM CST, a severe thunderstorm capable of producing a tornado
+  was located 7 miles southwest of Weir, or 17 miles northeast of
+  Hopkinsville, moving east at 40 mph.
+
+  HAZARD...Tornado and ping pong ball size hail.
+
+  SOURCE...Radar indicated. This storm also has a history of 
+           producing damage in the Crofton area. 
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Weir around 825 PM CST.
+  Dunmor around 845 PM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Clifty.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3711 8691 3709 8690 3708 8694 3707 8695
+      3707 8698 3706 8705 3698 8706 3700 8736
+      3713 8736 3716 8693 3713 8692 3713 8690
+      3711 8689
+TIME...MOT...LOC 0220Z 270DEG 34KT 3704 8729 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+DWS
+
+
+
+603 
+WFUS53 KPAH 030216
+TORPAH
+MOC201-207-030300-
+/O.NEW.KPAH.TO.W.0014.200303T0216Z-200303T0300Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+816 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  West central Scott County in southeastern Missouri...
+  Northeastern Stoddard County in southeastern Missouri...
+
+* Until 900 PM CST.
+    
+* At 815 PM CST, a severe thunderstorm capable of producing a tornado
+  was located over Advance, moving east at 25 mph.
+
+  HAZARD...Tornado and half dollar size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Bell City around 825 PM CST.
+  Oran around 845 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3704 8995 3713 8995 3713 8966 3700 8965
+TIME...MOT...LOC 0215Z 261DEG 23KT 3708 8990 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+PS
+
+
+
+177 
+WFUS53 KPAH 030212
+TORPAH
+MOC031-030245-
+/O.NEW.KPAH.TO.W.0013.200303T0212Z-200303T0245Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+812 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Central Cape Girardeau County in southeastern Missouri...
+
+* Until 845 PM CST.
+    
+* At 811 PM CST, a severe thunderstorm capable of producing a tornado
+  was located near Jackson, moving east at 30 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Gordonville around 820 PM CST.
+  Jackson around 825 PM CST.
+  Cape Girardeau around 835 PM CST.
+
+This includes Interstate 55 between Mile Markers 95 and 105.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3726 8953 3734 8981 3743 8977 3741 8943
+      3737 8942 3734 8944 3734 8948 3731 8951
+      3728 8952 3727 8950 3726 8950
+TIME...MOT...LOC 0211Z 283DEG 25KT 3737 8971 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+DRS
+
+
+
+724 
+WFUS53 KPAH 030155
+TORPAH
+KYC047-107-030230-
+/O.NEW.KPAH.TO.W.0012.200303T0155Z-200303T0230Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+755 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Northeastern Christian County in south central Kentucky...
+  Southern Hopkins County in northwestern Kentucky...
+
+* Until 830 PM CST.
+    
+* At 755 PM CST, a severe thunderstorm capable of producing a tornado
+  was located over Crofton, or 12 miles north of Hopkinsville, moving
+  east at 30 mph.
+
+  HAZARD...Tornado and ping pong ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This tornadic thunderstorm will remain over mainly rural areas of
+  northeastern Christian and southern Hopkins Counties.
+
+This includes Pennyrile Parkway between Mile Markers 18 and 29.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3692 8729 3701 8760 3715 8758 3714 8733
+      3711 8731 3711 8728 3708 8728 3707 8726
+TIME...MOT...LOC 0155Z 278DEG 28KT 3704 8750 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+DWS
+
+
+
+154 
+WFUS53 KPAH 030128
+TORPAH
+MOC017-207-223-030215-
+/O.NEW.KPAH.TO.W.0011.200303T0128Z-200303T0215Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+728 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Southwestern Bollinger County in southeastern Missouri...
+  Southeastern Wayne County in southeastern Missouri...
+  Northwestern Stoddard County in southeastern Missouri...
+
+* Until 815 PM CST.
+    
+* At 726 PM CST, a severe thunderstorm capable of producing a tornado
+  was located over Shook, or near Lake Wappapello State Park, moving
+  east at 20 mph.
+
+  HAZARD...Tornado and half dollar size hail.
+
+  SOURCE...Radar indicated rotation. Wappapello Fire Department 
+           reported strong rotation with this storm. 
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Puxico around 740 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3695 9022 3696 9022 3706 9021 3709 9022
+      3711 9022 3712 9003 3712 8996 3693 8995
+TIME...MOT...LOC 0126Z 258DEG 19KT 3702 9027 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+PS
+
+
+
+222 
+WFUS53 KPAH 030120
+TORPAH
+KYC033-047-221-030200-
+/O.NEW.KPAH.TO.W.0010.200303T0120Z-200303T0200Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+720 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Northwestern Christian County in south central Kentucky...
+  Southeastern Caldwell County in western Kentucky...
+  Northeastern Trigg County in western Kentucky...
+
+* Until 800 PM CST.
+    
+* At 720 PM CST, a severe thunderstorm capable of producing a tornado
+  was located near Princeton, moving east at 30 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Cobb around 730 PM CST.
+  Crofton around 800 PM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Hawkins.
+
+This includes the following highways...
+ Interstate 69 in Kentucky between Mile Markers 78 and 85.
+ Pennyrile Parkway between Mile Markers 24 and 25.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3693 8748 3702 8793 3704 8795 3716 8793
+      3712 8758 3710 8752 3712 8751 3711 8746
+TIME...MOT...LOC 0120Z 276DEG 24KT 3706 8787 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+DWS
+
+
+
+410 
+WFUS53 KPAH 030053
+TORPAH
+MOC223-030145-
+/O.NEW.KPAH.TO.W.0009.200303T0053Z-200303T0145Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+653 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Wayne County in southeastern Missouri...
+
+* Until 745 PM CST.
+    
+* At 652 PM CST, a severe thunderstorm capable of producing a tornado
+  was located near Piedmont, moving east at 35 mph.
+
+  HAZARD...Tornado and half dollar size hail.
+
+  SOURCE...Radar indicated rotation. Another area of strong rotation 
+           was just east of Williamsville.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Piedmont, Greenville, Lake Wappapello State Park, Williamsville,
+  Wappapello, Shook and Mill Spring.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3714 9078 3714 9076 3717 9076 3717 9074
+      3723 9073 3719 9022 3709 9022 3708 9011
+      3704 9011 3704 9015 3701 9015 3696 9022
+      3694 9022 3692 9025 3693 9043 3700 9073
+      3705 9073 3705 9078
+TIME...MOT...LOC 0052Z 280DEG 29KT 3708 9076 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+PS
+
+
+
+066 
+WFUS53 KPAH 030014
+TORPAH
+MOC023-035-223-030100-
+/O.NEW.KPAH.TO.W.0008.200303T0014Z-200303T0100Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Paducah KY
+614 PM CST Mon Mar 2 2020
+
+The National Weather Service in Paducah has issued a
+
+* Tornado Warning for...
+  Southeastern Carter County in southeastern Missouri...
+  Southwestern Wayne County in southeastern Missouri...
+  Northwestern Butler County in southeastern Missouri...
+
+* Until 700 PM CST.
+    
+* At 614 PM CST, a severe thunderstorm capable of producing a tornado
+  was located over Ellsinore, or 13 miles southeast of Van Buren,
+  moving east at 20 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Ellsinore around 620 PM CST.
+  Brush Arbor around 640 PM CST.
+  Williamsville around 700 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3686 9084 3697 9087 3708 9053 3692 9045
+TIME...MOT...LOC 0014Z 255DEG 16KT 3692 9079 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+PS
+
+

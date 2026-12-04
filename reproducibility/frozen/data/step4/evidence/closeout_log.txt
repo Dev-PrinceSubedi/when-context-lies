@@ -1,0 +1,38 @@
+........................................................................ [ 39%]
+........................................................................ [ 79%]
+.....................................                                    [100%]
+181 passed in 42.08s
+E17 POST-HOC (A provenance, B N1 typing; 20 windows; final route reproduces E10 scores)
+  A blind-pass provenance coverage (not independent annotation recall or accuracy): 31/37 eligible occurrences (assisted only 6, unrecorded 0); by source {"blind+parakeet+youtube": 27, "parakeet": 2, "blind+youtube": 1, "parakeet+youtube": 3, "youtube": 1, "blind+parakeet": 1, "blind": 2}
+  B N1 steps: {"1 blind rows (frozen file)": 85, "2 in the 20 audit clips": 85, "3 typed primary by N1 (county)": 5, "3 typed primary by N1 (place)": 23, "3x no exact Census-2020 / NWS-name match (non-primary)": 57, "5 primary, clear, inside the eligibility zone": 27, "5x primary, clear, but at the window edge or boundary-cut": 1, "6 scorable N1 occurrences": 27, "6x removed by entity-level don't-care propagation": 0}
+  B status: estimable descriptively (27 scorable N1 occurrences; n = 20 windows; no CIs)
+  current − none, original decoder: final 0.1896  N1 0.0751  same sign True
+  current − none, corrected decoder: final 0.2163  N1 0.1118  same sign True
+  stale − current, original decoder: final -0.38  N1 -0.3358  same sign True
+  stale − current, corrected decoder: final -0.2728  N1 -0.3358  same sign True
+  G2 − fallback, original decoder: final 0.1357  N1 0.1485  same sign True
+  G2 − fallback, corrected decoder: final 0.1357  N1 0.1485  same sign True
+  reference agreement (disagreements, not error rates): {"scored_reference_occurrences": {"final": 37, "blind_n1": 27}, "entity_window_pairs_only_in_blind_n1": 3, "entity_window_pairs_only_in_final": 9, "blind_n1_keys_not_in_vocabulary": 0, "entity_window_pairs_in_both": 19}
+-> data/step4/evidence/e17_blind_n1.json
+E13a ORACLE CEILING FOR PER-ENTITY CANDIDATE SELECTION (uses the reference; NOT a deployable method; aggregates only)
+  G2 (corrected) recall 0.8451 [0.7941, 0.8984]
+  oracle (per-entity best of the 2 candidates) 0.8788 [0.8282, 0.9305]
+  oracle − G2 0.0337 [0.0104, 0.0633]
+  R windows, unweighted: {"reference_mentions": 239, "g2_matched": 202, "oracle_matched": 210, "additional_recoverable": 8, "unrecoverable_by_either": 29}; windows with headroom 6/80
+-> data/step4/evidence/e13a/e13a.json
+G2 BY OUTBREAK (corrected decoder; descriptive)
+  2020-03-03 (43 R windows): fallback 0.7882 G2 0.839  G2 − fallback 0.0507 [-0.0209, 0.1177]  unsupported/h diff 6.0227 [-17.4248, 23.923]
+  2020-04-19 (37 R windows): fallback 0.7355 G2 0.8512  G2 − fallback 0.1157 [0.0431, 0.1894]  unsupported/h diff -3.4749 [-32.9694, 16.4835]
+examples: 3 successes, 2 failures, 3 most unsupported mentions in G2's output -> data/step4/evidence/local_only/g2_examples.md (LOCAL ONLY)
+-> data/step4/evidence/g2_by_outbreak.json
+INTEGRITY OK: all freezes hold (E10 freeze = recorded 43f87a0f…); Step 4, extension, overnight and E10 run files match their manifests: {"data/step4/runs": 7, "data/step4/ext/runs": 8, "data/step4/overnight/runs": 12, "data/step4/e10/runs": 11, "ext/ext_freeze.json": "ad56da62182bc2a83230b9dcadbeeb5bfd332f7b6d202a1f1970c96861e20a36", "overnight/overnight_freeze.json": "621e22ed45020da25550930a65c71bda7170145eecae4adae17bf1932e69eb21", "e10/e10_freeze.json": "43f87a0f7eb00641b555dd92243a4661da67c75e8bec9a56ad88fe78e88ba90f", "data/step4/final/runs": 9, "final/final_freeze.json": "def62351234180adb2c2cf04eabb2a1341c0389a78e9c62c31d87944afbe10aa"}
+CROSS-CHECK OK: every E10 policy level re-estimates exactly from the saved E10 scores
+CROSS-CHECK OK: every key contrast recomputes from its saved scores: {"key_contrasts": 21, "max_abs_deviation": 0.0}
+key numbers: 21/21; pending: none; not estimable: none; missing: none
+-> data/step4/evidence/evidence_registry.json
+-> data/step4/evidence/evidence_registry.md
+-> data/step4/evidence/figures/F1_recall_by_decoder.png/.pdf
+-> data/step4/evidence/figures/F2_contrasts_before_after.png/.pdf
+-> data/step4/evidence/figures/F3_accuracy_vs_compute.png/.pdf
+-> data/step4/evidence/figures/F4_nonfinite_by_decoder.png/.pdf
+-> data/step4/evidence/figures/F5_unsupported_by_decoder.png/.pdf

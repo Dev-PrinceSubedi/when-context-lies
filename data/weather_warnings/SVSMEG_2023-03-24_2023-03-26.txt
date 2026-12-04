@@ -1,0 +1,2342 @@
+
+039 
+WWUS54 KMEG 250420
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1120 PM CDT Fri Mar 24 2023
+
+MSC057-250429-
+/O.CAN.KMEG.TO.W.0032.000000T0000Z-230325T0430Z/
+Itawamba MS-
+1120 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SOUTHEASTERN ITAWAMBA COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.  However gusty winds are
+still possible with this thunderstorm.
+
+To report severe weather, contact your nearest law enforcement 
+agency. They will relay your report to the National Weather Service 
+Memphis.
+
+LAT...LON 3409 8820 3409 8835 3416 8835 3424 8819
+TIME...MOT...LOC 0418Z 231DEG 52KT 3422 8814 
+
+$$
+
+
+
+679 
+WWUS54 KMEG 250405
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1105 PM CDT Fri Mar 24 2023
+
+MSC057-095-250415-
+/O.CON.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Itawamba MS-Monroe MS-
+1105 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR THE CITY OF SMITHVILLE AND SOUTHEAST 
+iTAWAMBA COUNTY IN MISSISSIPPI...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CDT FOR
+SOUTHEASTERN ITAWAMBA AND NORTHEASTERN MONROE COUNTIES...
+        
+At 1103 PM CDT, a confirmed large and destructive tornado was located
+over Smithville, or 8 miles northeast of Amory, moving northeast at
+60 mph.
+
+TORNADO EMERGENCY for the city of Smithville and southeast Itawamba 
+County in Mississippi. This is a PARTICULARLY DANGEROUS SITUATION. 
+TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Amory, Smithville, New Salem, Hatley, Cardsville, Turon, Parham and
+Cadamy.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3403 8821 3394 8847 3413 8847 3423 8819
+TIME...MOT...LOC 0403Z 239DEG 54KT 3407 8836 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+954 
+WWUS54 KMEG 250358
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1058 PM CDT Fri Mar 24 2023
+
+MSC057-095-250415-
+/O.CON.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Itawamba MS-Monroe MS-
+1058 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR AMORY AND SMITHVILLE IN MISSISSIPPI...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CDT FOR SOUTHERN
+ITAWAMBA AND NORTHERN MONROE COUNTIES...
+        
+At 1057 PM CDT, a confirmed large and destructive tornado was located
+near Amory, moving northeast at 65 mph.
+
+TORNADO EMERGENCY for Amory and Smithville. This is a PARTICULARLY 
+DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Amory, Smithville, New Wren, New Salem, Nettleton, Hatley, Sipsey
+Fork, Becker, Quincy, Turon, Splunge, Wren, Bigbee, Parham and
+Cadamy.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3394 8822 3386 8863 3407 8862 3423 8819
+TIME...MOT...LOC 0357Z 239DEG 58KT 3402 8844 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+009 
+WWUS54 KMEG 250355
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1055 PM CDT Fri Mar 24 2023
+
+MSC057-095-250415-
+/O.CON.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Itawamba MS-Monroe MS-
+1055 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR AMORY AND HATLEY MISSISSIPPI......
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CDT FOR SOUTHERN
+ITAWAMBA AND MONROE COUNTIES...
+        
+At 1054 PM CDT, a confirmed large and destructive tornado was located
+over Amory, moving northeast at 70 mph.
+
+TORNADO EMERGENCY for Amory and Hatley. This is a PARTICULARLY 
+DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Amory, Aberdeen, Smithville, Prairie, New Wren, New Salem, Hatley,
+Gattman, Sipsey Fork, Becker, Quincy, Turon, Splunge, Wise Gap,
+Athens, Wren, East Aberdeen, Bigbee, Greenwood Springs and Parham.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3403 8872 3423 8819 3381 8824 3375 8872
+TIME...MOT...LOC 0354Z 244DEG 61KT 3400 8848 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+574 
+WWUS54 KMEG 250350
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1050 PM CDT Fri Mar 24 2023
+
+MSC017-250358-
+/O.CAN.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Chickasaw MS-
+1050 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SOUTHEASTERN CHICKASAW COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+LAT...LON 3403 8872 3423 8819 3381 8824 3375 8872
+TIME...MOT...LOC 0348Z 233DEG 57KT 3396 8859 
+
+$$
+
+MSC057-095-250415-
+/O.CON.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Itawamba MS-Monroe MS-
+1050 PM CDT Fri Mar 24 2023
+
+...TORNADO EMERGENCY FOR NEW WREN AND AMORY...
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CDT FOR SOUTHERN
+ITAWAMBA AND MONROE COUNTIES...
+        
+At 1048 PM CDT, a confirmed large and destructive tornado was located
+over New Wren, or near Amory, moving northeast at 65 mph.
+
+TORNADO EMERGENCY for NEW WREN AND AMORY. This is a PARTICULARLY 
+DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Deadly tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Amory, Aberdeen, Smithville, Prairie, New Wren, New Salem, Hatley,
+Gattman, Sipsey Fork, Becker, Quincy, Turon, Splunge, Wise Gap,
+Athens, Wren, East Aberdeen, Bigbee, Greenwood Springs and Parham.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous, and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to an interior room on the lowest floor of a sturdy building. Avoid
+windows. If in a mobile home, a vehicle or outdoors, move to the
+closest substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3403 8872 3423 8819 3381 8824 3375 8872
+TIME...MOT...LOC 0348Z 233DEG 57KT 3396 8859 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CATASTROPHIC
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+121 
+WWUS54 KMEG 250346
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1046 PM CDT Fri Mar 24 2023
+
+MSC017-057-095-250415-
+/O.CON.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Chickasaw MS-Itawamba MS-Monroe MS-
+1046 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CDT FOR
+SOUTHEASTERN CHICKASAW...SOUTHERN ITAWAMBA AND MONROE COUNTIES...
+        
+At 1046 PM CDT, a confirmed large and extremely dangerous tornado was
+located over New Wren, or 8 miles southeast of Okolona, moving
+northeast at 60 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Amory, Aberdeen, Okolona, Smithville, Prairie, New Salem, New Wren,
+Hatley, Gattman, Quincy, Turon, Egypt, Wise Gap, Wren, McCondy, Buena
+Vista, Sipsey Fork, Becker, Splunge and Athens.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3381 8872 3381 8884 3396 8889 3423 8819
+      3381 8824 3375 8872
+TIME...MOT...LOC 0346Z 234DEG 54KT 3394 8862 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+446 
+WWUS54 KMEG 250343
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1043 PM CDT Fri Mar 24 2023
+
+MSC017-057-095-250415-
+/O.CON.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Chickasaw MS-Itawamba MS-Monroe MS-
+1043 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CDT FOR
+SOUTHEASTERN CHICKASAW...SOUTHERN ITAWAMBA AND MONROE COUNTIES...
+        
+At 1043 PM CDT, a confirmed large and extremely dangerous tornado was
+located near New Wren, or 7 miles northwest of Aberdeen, moving east
+at 65 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Amory, Aberdeen, Okolona, Smithville, Prairie, New Salem, New Wren,
+Hatley, Gattman, Quincy, Turon, Egypt, Wise Gap, Wren, McCondy, Buena
+Vista, Sipsey Fork, Becker, Splunge and Athens.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3381 8872 3381 8884 3396 8889 3423 8819
+      3381 8824 3375 8872
+TIME...MOT...LOC 0343Z 248DEG 57KT 3390 8865 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+610 
+WWUS54 KMEG 250341
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1041 PM CDT Fri Mar 24 2023
+
+MSC017-057-095-250415-
+/O.CON.KMEG.TO.W.0031.000000T0000Z-230325T0415Z/
+Chickasaw MS-Itawamba MS-Monroe MS-
+1041 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CDT FOR
+SOUTHEASTERN CHICKASAW...SOUTHERN ITAWAMBA AND MONROE COUNTIES...
+    
+At 1041 PM CDT, a large and extremely dangerous tornado was located
+near New Wren, or 8 miles northwest of Aberdeen, moving northeast at
+65 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Amory, Aberdeen, Okolona, Smithville, Prairie, New Salem, New Wren,
+Hatley, Gattman, Quincy, Turon, Egypt, Wise Gap, Wren, McCondy, Buena
+Vista, Sipsey Fork, Becker, Splunge and Athens.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3381 8872 3381 8884 3396 8889 3423 8819
+      3381 8824 3375 8872
+TIME...MOT...LOC 0341Z 246DEG 57KT 3389 8868 
+
+TORNADO...RADAR INDICATED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+221 
+WWUS54 KMEG 250329
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1029 PM CDT Fri Mar 24 2023
+
+MSC117-141-250339-
+/O.CAN.KMEG.TO.W.0030.000000T0000Z-230325T0345Z/
+Tishomingo MS-Prentiss MS-
+1029 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SOUTHERN TISHOMINGO AND SOUTHEASTERN
+PRENTISS COUNTIES IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+LAT...LON 3448 8815 3446 8831 3446 8834 3447 8834
+      3455 8835 3470 8835 3477 8811
+TIME...MOT...LOC 0327Z 254DEG 49KT 3472 8803 
+
+$$
+
+
+
+316 
+WWUS54 KMEG 250321
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1021 PM CDT Fri Mar 24 2023
+
+MSC057-250330-
+/O.CAN.KMEG.TO.W.0030.000000T0000Z-230325T0345Z/
+Itawamba MS-
+1021 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHWESTERN ITAWAMBA COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+LAT...LON 3448 8815 3446 8831 3446 8834 3447 8834
+      3455 8835 3470 8835 3477 8811
+TIME...MOT...LOC 0320Z 246DEG 54KT 3468 8818 
+
+$$
+
+MSC117-141-250345-
+/O.CON.KMEG.TO.W.0030.000000T0000Z-230325T0345Z/
+Tishomingo MS-Prentiss MS-
+1021 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1045 PM CDT FOR SOUTHERN
+TISHOMINGO AND SOUTHEASTERN PRENTISS COUNTIES...
+    
+At 1020 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Tishomingo, or near Tishomingo State Park, moving
+northeast at 60 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Tishomingo State Park, Belmont, Tishomingo, Burton, Midway, Golden,
+Paden, Dennis, Moores Mill, Bloody Springs, Carter Branch, Mingo,
+Petertown and Neil.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3448 8815 3446 8831 3446 8834 3447 8834
+      3455 8835 3470 8835 3477 8811
+TIME...MOT...LOC 0320Z 246DEG 54KT 3468 8818 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+
+
+613 
+WWUS54 KMEG 250315
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1015 PM CDT Fri Mar 24 2023
+
+MSC013-250325-
+/O.CAN.KMEG.TO.W.0029.000000T0000Z-230325T0330Z/
+Calhoun MS-
+1015 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR SOUTHERN CALHOUN COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+LAT...LON 3381 8872 3381 8893 3375 8893 3375 8904
+      3374 8919 3381 8919 3381 8914 3393 8914
+      3407 8898 3408 8888 3376 8862 3373 8872
+TIME...MOT...LOC 0315Z 242DEG 55KT 3371 8911 
+
+$$
+
+MSC017-095-250330-
+/O.CON.KMEG.TO.W.0029.000000T0000Z-230325T0330Z/
+Chickasaw MS-Monroe MS-
+1015 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1030 PM CDT FOR
+CHICKASAW AND WEST CENTRAL MONROE COUNTIES...
+    
+At 1015 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Clarkson, or 9 miles west of Montpelier, moving
+northeast at 65 mph.
+
+HAZARD...Tornado and 60 mph wind gusts.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Houston, Prairie, Pyland, Trebloc, Houlka, New Houlka, Woodland,
+Sparta, Thorn, Van Vleet, Parkersburg, Thelma, Tabbville, McCondy,
+Anchor, Atlanta and Buena Vista.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+Torrential rainfall is occurring with this storm, and may lead to
+flash flooding. Do not drive your vehicle through flooded roadways.
+
+&&
+
+LAT...LON 3381 8872 3381 8893 3375 8893 3375 8904
+      3374 8919 3381 8919 3381 8914 3393 8914
+      3407 8898 3408 8888 3376 8862 3373 8872
+TIME...MOT...LOC 0315Z 242DEG 55KT 3371 8911 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+473 
+WWUS54 KMEG 250314
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1014 PM CDT Fri Mar 24 2023
+
+MSC081-250323-
+/O.CAN.KMEG.TO.W.0030.000000T0000Z-230325T0345Z/
+Lee MS-
+1014 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN LEE COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+LAT...LON 3448 8815 3440 8854 3442 8854 3467 8847
+      3477 8811
+TIME...MOT...LOC 0313Z 254DEG 49KT 3461 8832 
+
+$$
+
+MSC057-117-141-250345-
+/O.CON.KMEG.TO.W.0030.000000T0000Z-230325T0345Z/
+Itawamba MS-Tishomingo MS-Prentiss MS-
+1014 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1045 PM CDT FOR
+NORTHWESTERN ITAWAMBA...SOUTHERN TISHOMINGO AND SOUTHEASTERN PRENTISS
+COUNTIES...
+    
+At 1013 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Burton, or 7 miles west of Tishomingo State Park,
+moving east at 55 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Tishomingo State Park, Belmont, Tishomingo, Sandy Springs, Burton,
+Midway, Marietta, Golden, Paden, Thrasher, Dennis, Moores Mill,
+Bloody Springs, Kirkville, Carter Branch, Mingo, Hobo Station,
+Petertown, Neil and Altitude.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3448 8815 3440 8854 3442 8854 3467 8847
+      3477 8811
+TIME...MOT...LOC 0313Z 254DEG 49KT 3461 8832 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+
+
+487 
+WWUS54 KMEG 250303
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+1003 PM CDT Fri Mar 24 2023
+
+MSC013-017-095-250330-
+/O.CON.KMEG.TO.W.0029.000000T0000Z-230325T0330Z/
+Chickasaw MS-Calhoun MS-Monroe MS-
+1003 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1030 PM CDT FOR
+CHICKASAW...SOUTHERN CALHOUN AND WEST CENTRAL MONROE COUNTIES...
+    
+At 1003 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Bellefontaine, or 17 miles west of Montpelier,
+moving northeast at 60 mph.
+
+HAZARD...Tornado and 60 mph wind gusts.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Houston, Calhoun City, Vardaman, Derma, Slate Springs, Prairie,
+Pyland, Trebloc, Houlka, New Houlka, Woodland, Sparta, Thorn, Van
+Vleet, Parkersburg, Thelma, Tabbville, McCondy, Anchor and Atlanta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+Torrential rainfall is occurring with this storm, and may lead to
+flash flooding. Do not drive your vehicle through flooded roadways.
+
+&&
+
+LAT...LON 3374 8951 3408 8897 3408 8888 3376 8862
+      3373 8872 3381 8872 3381 8893 3375 8893
+      3374 8919 3372 8919 3372 8951
+TIME...MOT...LOC 0303Z 241DEG 53KT 3370 8926 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+622 
+WWUS54 KMEG 250255
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+955 PM CDT Fri Mar 24 2023
+
+MSC013-017-095-250330-
+/O.CON.KMEG.TO.W.0029.000000T0000Z-230325T0330Z/
+Chickasaw MS-Calhoun MS-Monroe MS-
+955 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1030 PM CDT FOR
+CHICKASAW...SOUTHERN CALHOUN AND WEST CENTRAL MONROE COUNTIES...
+        
+At 955 PM CDT, a confirmed large and extremely dangerous tornado was
+located over Embry, or 24 miles west of Montpelier, moving northeast
+at 65 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+Locations impacted include...
+Houston, Calhoun City, Vardaman, Derma, Slate Springs, Prairie,
+Pyland, Trebloc, Houlka, New Houlka, Woodland, Sparta, Thorn, Van
+Vleet, Parkersburg, Thelma, Tabbville, McCondy, Anchor and Atlanta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3374 8951 3408 8897 3408 8888 3376 8862
+      3373 8872 3381 8872 3381 8893 3375 8893
+      3374 8919 3372 8919 3372 8951
+TIME...MOT...LOC 0255Z 240DEG 55KT 3365 8936 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+769 
+WWUS54 KMEG 250247
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+947 PM CDT Fri Mar 24 2023
+
+MSC057-081-117-145-250300-
+/O.CON.KMEG.TO.W.0028.000000T0000Z-230325T0300Z/
+Union MS-Itawamba MS-Lee MS-Prentiss MS-
+947 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1000 PM CDT FOR EASTERN
+UNION...NORTHWESTERN ITAWAMBA...NORTHERN LEE AND SOUTHWESTERN
+PRENTISS COUNTIES...
+    
+At 946 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Blair, or near Baldwyn, moving east at 50 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Baldwyn, Saltillo, Guntown, Mantachie, Pratts Friendship, Blair,
+Sherman, Marietta, Graham, Jericho, Branyan, Ellistown, Eggville,
+Kirkville, Jug Fork, Hobo Station, Chapelville, Alpine, Birmingham
+and Corrona.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3430 8845 3434 8882 3436 8883 3437 8884
+      3441 8884 3444 8885 3456 8886 3458 8843
+TIME...MOT...LOC 0246Z 264DEG 43KT 3449 8874 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+
+
+991 
+WWUS54 KMEG 250241
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+941 PM CDT Fri Mar 24 2023
+
+TNC023-039-071-077-109-250251-
+/O.EXP.KMEG.SV.W.0043.000000T0000Z-230325T0245Z/
+Henderson TN-McNairy TN-Hardin TN-Chester TN-Decatur TN-
+941 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR EASTERN HENDERSON...
+NORTHEASTERN MCNAIRY...NORTHERN HARDIN...EAST CENTRAL CHESTER AND
+DECATUR COUNTIES WILL EXPIRE AT 945 PM CDT...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+LAT...LON 3539 8799 3539 8803 3535 8800 3530 8802
+      3529 8798 3525 8798 3524 8850 3546 8841
+      3577 8837 3580 8797 3577 8798 3572 8803
+      3566 8802 3562 8804 3551 8797 3549 8798
+      3547 8803 3544 8804 3543 8803 3541 8797
+TIME...MOT...LOC 0241Z 264DEG 47KT 3578 8800 3561 8795 3538 8802 
+
+$$
+
+
+
+652 
+WWUS54 KMEG 250227
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+927 PM CDT Fri Mar 24 2023
+
+TNC113-250237-
+/O.CAN.KMEG.SV.W.0043.000000T0000Z-230325T0245Z/
+Madison TN-
+927 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR EASTERN MADISON COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+LAT...LON 3539 8799 3539 8803 3535 8800 3530 8802
+      3529 8798 3525 8798 3524 8850 3546 8841
+      3577 8837 3580 8797 3577 8798 3572 8803
+      3566 8802 3562 8804 3551 8797 3549 8798
+      3547 8803 3544 8804 3543 8803 3541 8797
+TIME...MOT...LOC 0227Z 264DEG 47KT 3576 8820 3559 8815 3536 8822 
+
+$$
+
+TNC023-039-071-077-109-250245-
+/O.CON.KMEG.SV.W.0043.000000T0000Z-230325T0245Z/
+Henderson TN-McNairy TN-Hardin TN-Chester TN-Decatur TN-
+927 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 945 PM CDT
+FOR EASTERN HENDERSON...NORTHEASTERN MCNAIRY...NORTHERN HARDIN...EAST
+CENTRAL CHESTER AND DECATUR COUNTIES...
+
+At 927 PM CDT, severe thunderstorms were located along a line
+extending from near Natchez Trace State Park to Decaturville to 6
+miles southeast of Sardis, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Lexington, Natchez Trace State Park, Natchez Trace State Forest,
+Parsons, Adamsville, Decaturville, Sardis, Reagan, Morris Chapel,
+Olive Hill, Darden, Montgomery, Scotts Hill, Saltillo, Milledgeville,
+Enville, Rock Hill, Pleasant Grove, Cerro Gordo and Thurman.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3539 8799 3539 8803 3535 8800 3530 8802
+      3529 8798 3525 8798 3524 8850 3546 8841
+      3577 8837 3580 8797 3577 8798 3572 8803
+      3566 8802 3562 8804 3551 8797 3549 8798
+      3547 8803 3544 8804 3543 8803 3541 8797
+TIME...MOT...LOC 0227Z 264DEG 47KT 3576 8820 3559 8815 3536 8822 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+619 
+WWUS54 KMEG 250217
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+917 PM CDT Fri Mar 24 2023
+
+MSC071-093-115-145-250230-
+/O.CON.KMEG.TO.W.0027.000000T0000Z-230325T0230Z/
+Lafayette MS-Union MS-Pontotoc MS-Marshall MS-
+917 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 930 PM CDT FOR EASTERN
+LAFAYETTE...WESTERN UNION...NORTHWESTERN PONTOTOC AND SOUTHEASTERN
+MARSHALL COUNTIES...
+    
+At 917 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Etta, or 7 miles west of New Albany, moving
+northeast at 70 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+New Albany, Ecru, Denmark, Pinedale, Etta, Thaxton, Myrtle, Shari,
+Hortontown, Poolville, Martintown, Esperanza, Cherry Creek, Old
+Myrtle, Ingomar, Burt, Bald Hill, Pumpkin Center, Buchannan and
+Lafayette Springs.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3460 8922 3460 8906 3436 8889 3424 8940
+      3455 8931 3456 8930
+TIME...MOT...LOC 0217Z 245DEG 61KT 3448 8914 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+495 
+WWUS54 KMEG 250208
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+908 PM CDT Fri Mar 24 2023
+
+MSC071-093-115-145-250230-
+/O.CON.KMEG.TO.W.0027.000000T0000Z-230325T0230Z/
+Lafayette MS-Union MS-Pontotoc MS-Marshall MS-
+908 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 930 PM CDT FOR EASTERN
+LAFAYETTE...WESTERN UNION...NORTHWESTERN PONTOTOC AND SOUTHEASTERN
+MARSHALL COUNTIES...
+    
+At 908 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Denmark, or 8 miles east of Oxford, moving northeast
+at 55 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Oxford, New Albany, Ecru, Cambridge, Etta, Denmark, Pinedale,
+Thaxton, Myrtle, Shari, Hortontown, Keel, Poolville, Esperanza,
+Cherry Creek, Old Myrtle, Pumpkin Center, Delay, College Hill Station
+and Smalco.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3460 8922 3460 8906 3436 8889 3423 8942
+      3443 8954
+TIME...MOT...LOC 0208Z 244DEG 49KT 3435 8937 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+291 
+WWUS54 KMEG 250202
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+902 PM CDT Fri Mar 24 2023
+
+TNC023-069-077-109-113-250209-
+/O.EXP.KMEG.SV.W.0042.000000T0000Z-230325T0200Z/
+Henderson TN-Hardeman TN-McNairy TN-Madison TN-Chester TN-
+902 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN HENDERSON...
+NORTHERN HARDEMAN...NORTHWESTERN MCNAIRY...MADISON AND CHESTER
+COUNTIES WILL EXPIRE AT 900 PM CDT...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+Remember, a Severe Thunderstorm Warning still remains in effect for 
+eastern Madison...Chester...and northern McNairy counties until 945 
+PM CDT.
+
+LAT...LON 3525 8854 3520 8917 3555 8902 3566 8900
+      3569 8900 3573 8850 3551 8849
+TIME...MOT...LOC 0159Z 257DEG 45KT 3563 8866 3549 8865 3532 8870 
+
+$$
+
+
+
+457 
+WWUS54 KMEG 250147
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+847 PM CDT Fri Mar 24 2023
+
+TNC047-075-250156-
+/O.CAN.KMEG.SV.W.0042.000000T0000Z-230325T0200Z/
+Fayette TN-Haywood TN-
+847 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN FAYETTE AND
+SOUTHEASTERN HAYWOOD COUNTIES IS CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+LAT...LON 3525 8854 3520 8917 3555 8902 3566 8900
+      3569 8900 3573 8850 3551 8849
+TIME...MOT...LOC 0146Z 257DEG 45KT 3560 8884 3546 8883 3529 8888 
+
+$$
+
+TNC023-069-077-109-113-250200-
+/O.CON.KMEG.SV.W.0042.000000T0000Z-230325T0200Z/
+Henderson TN-Hardeman TN-McNairy TN-Madison TN-Chester TN-
+847 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 900 PM CDT
+FOR SOUTHWESTERN HENDERSON...NORTHERN HARDEMAN...NORTHWESTERN
+MCNAIRY...MADISON AND CHESTER COUNTIES...
+
+At 846 PM CDT, severe thunderstorms were located along a line
+extending from Bemis to near Chickasaw State Park to near Silerton,
+moving east at 50 mph.
+
+HAZARD...70 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect considerable tree damage. Damage is likely to mobile 
+         homes, roofs, and outbuildings.
+
+Locations impacted include...
+Jackson, Henderson, Bolivar, Chickasaw State Forest, Chickasaw State
+Park, Silerton, Bemis, Masseyville, Blue Goose, Jacks Creek, Mifflin,
+Cloverport, Mercer, Robertson, McNairy, Bethel Springs, Toone,
+Hornsby, Finger and Medon.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3525 8854 3520 8917 3555 8902 3566 8900
+      3569 8900 3573 8850 3551 8849
+TIME...MOT...LOC 0146Z 257DEG 45KT 3560 8884 3546 8883 3529 8888 
+
+THUNDERSTORM DAMAGE THREAT...CONSIDERABLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...70 MPH
+
+$$
+
+
+
+767 
+WWUS54 KMEG 250147 RRA
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+847 PM CDT Fri Mar 24 2023
+
+MSC161-250157-
+/O.CAN.KMEG.TO.W.0026.000000T0000Z-230325T0200Z/
+Yalobusha MS-
+847 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHERN YALOBUSHA COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northwestern
+Mississippi.
+
+LAT...LON 3419 8983 3428 8988 3438 8981 3451 8963
+      3424 8938 3419 8961 3419 8972 3417 8972
+      3416 8974 3416 8981
+TIME...MOT...LOC 0147Z 237DEG 49KT 3424 8969 
+
+$$
+
+MSC071-107-250200-
+/O.CON.KMEG.TO.W.0026.000000T0000Z-230325T0200Z/
+Lafayette MS-Panola MS-
+847 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR WESTERN
+LAFAYETTE AND SOUTHEASTERN PANOLA COUNTIES...
+    
+At 847 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Springdale, or near Water Valley, moving northeast
+at 55 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Oxford, Water Valley, Holly Springs National Forest, Springdale,
+Burgess, Taylor, College Hill and Shuford.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3419 8983 3428 8988 3438 8981 3451 8963
+      3424 8938 3419 8961 3419 8972 3417 8972
+      3416 8974 3416 8981
+TIME...MOT...LOC 0147Z 237DEG 49KT 3424 8969 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+517 
+WWUS54 KMEG 250138
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+838 PM CDT Fri Mar 24 2023
+
+MSC135-250147-
+/O.CAN.KMEG.TO.W.0026.000000T0000Z-230325T0200Z/
+Tallahatchie MS-
+838 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN TALLAHATCHIE COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northwestern
+Mississippi.
+
+LAT...LON 3410 8993 3416 8993 3416 8997 3425 9003
+      3451 8963 3424 8938 3402 8987
+TIME...MOT...LOC 0137Z 243DEG 48KT 3416 8985 
+
+$$
+
+MSC071-107-161-250200-
+/O.CON.KMEG.TO.W.0026.000000T0000Z-230325T0200Z/
+Lafayette MS-Yalobusha MS-Panola MS-
+838 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR WESTERN
+LAFAYETTE...NORTHERN YALOBUSHA AND SOUTHEASTERN PANOLA COUNTIES...
+    
+At 837 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over George Payne State Park, moving northeast at 55 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Oxford, Batesville, Water Valley, George Payne State Park, Holly
+Springs National Forest, Pope, Springdale, Burgess, Courtland,
+Taylor, Shuford, College Hill and Eureka Springs.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3410 8993 3416 8993 3416 8997 3425 9003
+      3451 8963 3424 8938 3402 8987
+TIME...MOT...LOC 0137Z 243DEG 48KT 3416 8985 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+774 
+WWUS54 KMEG 250127
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+827 PM CDT Fri Mar 24 2023
+
+MSC119-135-250137-
+/O.EXP.KMEG.TO.W.0025.000000T0000Z-230325T0130Z/
+Tallahatchie MS-Quitman MS-
+827 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR TALLAHATCHIE AND SOUTHEASTERN QUITMAN
+COUNTIES WILL EXPIRE AT 830 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.  However gusty
+winds and heavy rain are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until midnight CDT for northwestern
+Mississippi.
+
+LAT...LON 3381 9018 3381 9045 3398 9045 3416 9014
+      3416 9011 3389 8992 3389 8993 3380 9018
+TIME...MOT...LOC 0127Z 242DEG 51KT 3409 9000 
+
+$$
+
+
+
+454 
+WWUS54 KMEG 250125
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+825 PM CDT Fri Mar 24 2023
+
+MSC033-TNC157-167-250135-
+/O.CAN.KMEG.SV.W.0041.000000T0000Z-230325T0145Z/
+DeSoto MS-Tipton TN-Shelby TN-
+825 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN DESOTO...
+SOUTHEASTERN TIPTON AND SOUTHEASTERN SHELBY COUNTIES IS CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+and northwestern Mississippi...and west Tennessee.
+
+LAT...LON 3479 8912 3478 8972 3499 8966 3500 8964
+      3506 8964 3541 8953 3540 8948 3545 8947
+      3546 8910
+TIME...MOT...LOC 0125Z 262DEG 41KT 3542 8926 3490 8950 
+
+$$
+
+MSC009-093-TNC047-069-075-250145-
+/O.CON.KMEG.SV.W.0041.000000T0000Z-230325T0145Z/
+Marshall MS-Benton MS-Fayette TN-Hardeman TN-Haywood TN-
+825 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 845 PM CDT
+FOR NORTHERN MARSHALL...NORTHWESTERN BENTON...FAYETTE...WESTERN
+HARDEMAN AND SOUTHERN HAYWOOD COUNTIES...
+
+At 825 PM CDT, severe thunderstorms were located along a line
+extending from near Dancyville to near Mt Pleasant, moving east at 45
+mph.
+
+HAZARD...70 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect considerable tree damage. Damage is likely to mobile 
+         homes, roofs, and outbuildings.
+
+Locations impacted include...
+Holly Springs, Lamar, Whiteville, Somerville, Byhalia, Snow Lake
+Shores, Mt Pleasant, Hillville, Michigan City, Red Banks, Canaan,
+Lagrange, Dancyville, Slayden, Warren, Macon, Oakland, Piperton,
+Rossville and Ashland.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+and northwestern Mississippi...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3479 8912 3478 8972 3499 8966 3500 8964
+      3506 8964 3541 8953 3540 8948 3545 8947
+      3546 8910
+TIME...MOT...LOC 0125Z 262DEG 41KT 3542 8926 3490 8950 
+
+THUNDERSTORM DAMAGE THREAT...CONSIDERABLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...70 MPH
+
+$$
+
+
+
+158 
+WWUS54 KMEG 250107
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+807 PM CDT Fri Mar 24 2023
+
+MSC119-135-250130-
+/O.CON.KMEG.TO.W.0025.000000T0000Z-230325T0130Z/
+Tallahatchie MS-Quitman MS-
+807 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 830 PM CDT FOR
+TALLAHATCHIE AND SOUTHEASTERN QUITMAN COUNTIES...
+    
+At 806 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Webb, or 12 miles east of Parchman, moving northeast
+at 60 mph.
+
+HAZARD...Tornado, golf ball size hail, and 60 mph wind gusts.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Charleston, Webb, Sumner, Paynes, Glendora, Distall, Swan Lake,
+Mikoma, Tippo, Stover, Leverett, Waverly, Whitehead, Brazil, Albin
+and Effie.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3381 9018 3381 9045 3398 9045 3416 9014
+      3416 9011 3389 8992 3389 8993 3380 9018
+TIME...MOT...LOC 0106Z 232DEG 53KT 3396 9029 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+
+
+580 
+WWUS54 KMEG 250104
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+804 PM CDT Fri Mar 24 2023
+
+MSC009-033-093-TNC047-069-075-157-167-250145-
+/O.CON.KMEG.SV.W.0041.000000T0000Z-230325T0145Z/
+DeSoto MS-Marshall MS-Benton MS-Tipton TN-Fayette TN-Hardeman TN-
+Haywood TN-Shelby TN-
+804 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 845 PM CDT
+FOR NORTHEASTERN DESOTO...NORTHERN MARSHALL...NORTHWESTERN BENTON...
+SOUTHEASTERN TIPTON...FAYETTE...WESTERN HARDEMAN...SOUTHERN HAYWOOD
+AND SOUTHEASTERN SHELBY COUNTIES...
+
+At 804 PM CDT, severe thunderstorms were located along a line
+extending from 11 miles northeast of Arlington to near Lewisburg,
+moving east at 45 mph.
+
+HAZARD...70 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect considerable tree damage. Damage is likely to mobile 
+         homes, roofs, and outbuildings.
+
+Locations impacted include...
+Collierville, Germantown, Olive Branch, Holly Springs, Lamar,
+Lakeland, Arlington, Whiteville, Somerville, Byhalia, Snow Lake
+Shores, Mt Pleasant, Hillville, Lewisburg, Michigan City, Red Banks,
+Canaan, Lagrange, Eads and Dancyville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+and northwestern Mississippi...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3546 8910 3479 8912 3478 8994 3544 8964
+TIME...MOT...LOC 0104Z 262DEG 41KT 3539 8953 3487 8977 
+
+THUNDERSTORM DAMAGE THREAT...CONSIDERABLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...70 MPH
+
+$$
+
+
+
+065 
+WWUS54 KMEG 250045
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+745 PM CDT Fri Mar 24 2023
+
+ARC035-093-TNC097-157-167-250055-
+/O.CAN.KMEG.SV.W.0040.000000T0000Z-230325T0100Z/
+Mississippi AR-Crittenden AR-Tipton TN-Lauderdale TN-Shelby TN-
+745 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR CENTRAL MISSISSIPPI...
+NORTHEASTERN CRITTENDEN...CENTRAL TIPTON...SOUTHWESTERN LAUDERDALE
+AND NORTHWESTERN SHELBY COUNTIES IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+LAT...LON 3541 9012 3544 9010 3557 9004 3575 9004
+      3580 8968 3528 8981 3530 9023
+TIME...MOT...LOC 0043Z 249DEG 36KT 3571 8965 
+
+$$
+
+
+
+392 
+WWUS54 KMEG 250044
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+744 PM CDT Fri Mar 24 2023
+
+ARC035-MSC033-TNC157-250054-
+/O.EXP.KMEG.SV.W.0039.000000T0000Z-230325T0045Z/
+Crittenden AR-DeSoto MS-Shelby TN-
+744 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR CENTRAL CRITTENDEN...
+NORTHWESTERN DESOTO AND SOUTHWESTERN SHELBY COUNTIES WILL EXPIRE AT
+745 PM CDT...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...northwestern Mississippi...and west Tennessee.
+
+LAT...LON 3530 9024 3528 8981 3496 8992 3491 9027
+      3491 9040 3515 9040
+TIME...MOT...LOC 0044Z 244DEG 60KT 3535 8982 3504 8999 
+
+$$
+
+
+
+272 
+WWUS54 KMEG 250042
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+742 PM CDT Fri Mar 24 2023
+
+ARC093-TNC097-250052-
+/O.CAN.KMEG.TO.W.0024.000000T0000Z-230325T0100Z/
+Mississippi AR-Lauderdale TN-
+742 PM CDT Fri Mar 24 2023
+
+...THE TORNADO WARNING FOR NORTHEASTERN MISSISSIPPI AND CENTRAL
+LAUDERDALE COUNTIES IS CANCELLED...
+    
+The tornado threat has diminished and the Tornado Warning has been
+cancelled. However, large hail and damaging winds remain likely and a
+Severe Thunderstorm Warning remains in effect for the area.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+LAT...LON 3599 8972 3597 8972 3592 8965 3590 8965
+      3591 8964 3592 8964 3592 8963 3577 8947
+      3562 8986 3579 9004 3600 8975 3600 8973
+TIME...MOT...LOC 0041Z 234DEG 40KT 3583 8970 
+
+$$
+
+
+
+915 
+WWUS54 KMEG 250033
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+733 PM CDT Fri Mar 24 2023
+
+ARC123-250043-
+/O.CAN.KMEG.SV.W.0039.000000T0000Z-230325T0045Z/
+St. Francis AR-
+733 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR EASTERN ST. FRANCIS COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...northwestern Mississippi...and west Tennessee.
+
+LAT...LON 3530 9024 3528 8981 3496 8992 3491 9027
+      3491 9040 3515 9040
+TIME...MOT...LOC 0033Z 259DEG 49KT 3527 9002 3496 9018 
+
+$$
+
+ARC035-MSC033-TNC157-250045-
+/O.CON.KMEG.SV.W.0039.000000T0000Z-230325T0045Z/
+Crittenden AR-DeSoto MS-Shelby TN-
+733 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 745 PM CDT
+FOR CENTRAL CRITTENDEN...NORTHWESTERN DESOTO AND SOUTHWESTERN SHELBY
+COUNTIES...
+
+At 733 PM CDT, severe thunderstorms were located along a line
+extending from near Frayser to near Walls, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Bartlett, Southaven, Olive Branch, West Memphis, Horn Lake, Marion, T
+O Fuller State Park, Memphis, Walls, Crawfordsville, Edmondson,
+Horseshoe Lake, Sunset, Anthonyville, Jericho, Southwest Memphis,
+Ellendale, Simsboro, Whitehaven and Frayser.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...northwestern Mississippi...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3530 9024 3528 8981 3496 8992 3491 9027
+      3491 9040 3515 9040
+TIME...MOT...LOC 0033Z 259DEG 49KT 3527 9002 3496 9018 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+MJ
+
+
+
+060 
+WWUS54 KMEG 250031
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+731 PM CDT Fri Mar 24 2023
+
+ARC093-TNC097-250100-
+/O.CON.KMEG.TO.W.0024.000000T0000Z-230325T0100Z/
+Mississippi AR-Lauderdale TN-
+731 PM CDT Fri Mar 24 2023
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CDT FOR
+NORTHEASTERN MISSISSIPPI AND CENTRAL LAUDERDALE COUNTIES...
+    
+At 731 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Ashport, or near Luxora, moving northeast at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Blytheville, Ripley, Osceola, Luxora, Fort Pillow State Park,
+Burdette, Ashport, Ft Pillow, Barr, Barfield, O'Donnell Bend, Tomato,
+Tuckertown, Rosa, Luckett, Burton, Flippin, Keyes Port, Hickman and
+Lens Ford.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3599 8972 3597 8972 3592 8965 3590 8965
+      3591 8964 3592 8964 3592 8963 3577 8947
+      3562 8986 3579 9004 3600 8975 3600 8973
+TIME...MOT...LOC 0031Z 238DEG 41KT 3575 8983 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+625 
+WWUS54 KMEG 250030
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+730 PM CDT Fri Mar 24 2023
+
+ARC035-093-TNC097-157-167-250100-
+/O.CON.KMEG.SV.W.0040.000000T0000Z-230325T0100Z/
+Mississippi AR-Crittenden AR-Tipton TN-Lauderdale TN-Shelby TN-
+730 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 800 PM CDT
+FOR CENTRAL MISSISSIPPI...NORTHEASTERN CRITTENDEN...CENTRAL TIPTON...
+SOUTHWESTERN LAUDERDALE AND NORTHWESTERN SHELBY COUNTIES...
+
+At 730 PM CDT, a severe thunderstorm was located over Fort Pillow
+State Park, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Millington, Osceola, Luxora, Wilson, Fort Pillow State Park, Meeman
+Shelby Forest State Park, Munford, Fulton, Dixonville, Ashport, Ft
+Pillow, Tipton, Atoka, Gilt Edge, Burlison, Garland, Egypt, Griffin
+Corner, Driver and Grider.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3541 9012 3544 9010 3557 9004 3575 9004
+      3580 8968 3528 8981 3530 9023
+TIME...MOT...LOC 0030Z 249DEG 36KT 3565 8983 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+286 
+WWUS54 KMEG 250022
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+722 PM CDT Fri Mar 24 2023
+
+ARC037-077-250032-
+/O.CAN.KMEG.SV.W.0039.000000T0000Z-230325T0045Z/
+Lee AR-Cross AR-
+722 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN LEE AND
+SOUTHEASTERN CROSS COUNTIES IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...northwestern Mississippi...and west Tennessee.
+
+LAT...LON 3538 9017 3538 9014 3540 9012 3528 8981
+      3496 8992 3491 9027 3491 9054 3514 9051
+TIME...MOT...LOC 0022Z 249DEG 57KT 3511 9024 
+
+$$
+
+ARC035-123-MSC033-TNC157-250045-
+/O.CON.KMEG.SV.W.0039.000000T0000Z-230325T0045Z/
+St. Francis AR-Crittenden AR-DeSoto MS-Shelby TN-
+722 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 745 PM CDT
+FOR EASTERN ST. FRANCIS...CENTRAL CRITTENDEN...NORTHWESTERN DESOTO
+AND CENTRAL SHELBY COUNTIES...
+
+At 722 PM CDT, a severe thunderstorm was located near Edmondson, or
+near West Memphis, moving east at 65 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Bartlett, Southaven, Olive Branch, West Memphis, Horn Lake, Marion,
+Millington, Hughes, T O Fuller State Park, Meeman Shelby Forest State
+Park, Memphis, Walls, Crawfordsville, Edmondson, Horseshoe Lake,
+Sunset, Anthonyville, Jericho, Jennette and Southwest Memphis.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...northwestern Mississippi...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3538 9017 3538 9014 3540 9012 3528 8981
+      3496 8992 3491 9027 3491 9054 3514 9051
+TIME...MOT...LOC 0022Z 249DEG 57KT 3511 9024 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+MJ
+
+
+
+613 
+WWUS54 KMEG 250002
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+702 PM CDT Fri Mar 24 2023
+
+ARC107-250011-
+/O.CAN.KMEG.SV.W.0038.000000T0000Z-230325T0015Z/
+Phillips AR-
+702 PM CDT Fri Mar 24 2023
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHWESTERN PHILLIPS COUNTY
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+LAT...LON 3476 9068 3470 9097 3505 9099 3514 9069
+TIME...MOT...LOC 0001Z 242DEG 56KT 3493 9078 
+
+$$
+
+ARC077-123-250015-
+/O.CON.KMEG.SV.W.0038.000000T0000Z-230325T0015Z/
+Lee AR-St. Francis AR-
+702 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 715 PM CDT
+FOR NORTHWESTERN LEE AND CENTRAL ST. FRANCIS COUNTIES...
+
+At 701 PM CDT, a severe thunderstorm was located over Haynes, or near
+Forrest City, moving northeast at 65 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Forrest City, Marianna, Madison, Palestine, Caldwell, Widener,
+Aubrey, Haynes, Gill, Hawkins, Oak Forest, Horton, Bonair, Slonikers
+Mill, Westor, New Castle, Four Forks, Felton, Dodsons Corner and
+Heustess.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3476 9068 3470 9097 3505 9099 3514 9069
+TIME...MOT...LOC 0001Z 242DEG 56KT 3493 9078 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.25 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+MJ
+
+
+
+156 
+WWUS54 KMEG 242354
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+654 PM CDT Fri Mar 24 2023
+
+ARC031-035-037-093-111-250015-
+/O.CON.KMEG.SV.W.0037.000000T0000Z-230325T0015Z/
+Craighead AR-Poinsett AR-Mississippi AR-Crittenden AR-Cross AR-
+654 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 715 PM CDT
+FOR SOUTHEASTERN CRAIGHEAD...EASTERN POINSETT...WESTERN
+MISSISSIPPI...NORTHWESTERN CRITTENDEN AND NORTHEASTERN CROSS
+COUNTIES...
+
+At 654 PM CDT, a severe thunderstorm was located near Caraway, moving
+east at 40 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Marked Tree, Lepanto, Caraway, Tyronza, Keiser, Joiner, Dyess,
+Gilmore, Bassett, Marie, Little River, Turrell, Etowah, Birdsong,
+Three Forks, Dimple, Eastview, Lennie, Vail and Deckerville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3555 9047 3579 9049 3588 9007 3565 9007
+      3534 9020 3529 9065
+TIME...MOT...LOC 2354Z 257DEG 34KT 3570 9036 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+083 
+WWUS54 KMEG 242349
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+649 PM CDT Fri Mar 24 2023
+
+ARC077-107-123-250015-
+/O.CON.KMEG.SV.W.0038.000000T0000Z-230325T0015Z/
+Lee AR-St. Francis AR-Phillips AR-
+649 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 715 PM CDT
+FOR LEE...WESTERN ST. FRANCIS AND NORTHWESTERN PHILLIPS COUNTIES...
+
+At 649 PM CDT, a severe thunderstorm was located near Moro, or 10
+miles southeast of Brinkley, moving northeast at 65 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Forrest City, Marianna, Madison, Palestine, Caldwell, Wheatley,
+Widener, Moro, Rondo, Aubrey, Haynes, Garret Grove, New Salem,
+Lagrange, Oak Forest, Slonikers Mill, Westor, New Castle, Goodwin and
+Turkey Scratch.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3500 9104 3504 9105 3508 9105 3514 9069
+      3463 9068 3456 9105 3473 9105 3474 9110
+      3487 9110 3487 9112 3491 9112 3491 9115
+      3500 9115
+TIME...MOT...LOC 2349Z 244DEG 56KT 3483 9103 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+MJ
+
+
+
+162 
+WWUS54 KMEG 242346
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+646 PM CDT Fri Mar 24 2023
+
+ARC031-035-037-093-111-250015-
+/O.CON.KMEG.SV.W.0037.000000T0000Z-230325T0015Z/
+Craighead AR-Poinsett AR-Mississippi AR-Crittenden AR-Cross AR-
+646 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 715 PM CDT
+FOR SOUTHEASTERN CRAIGHEAD...EASTERN POINSETT...WESTERN
+MISSISSIPPI...NORTHWESTERN CRITTENDEN AND NORTHEASTERN CROSS
+COUNTIES...
+
+At 645 PM CDT, a severe thunderstorm was located near Trumann, moving
+east at 40 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Trumann, Marked Tree, Lepanto, Bay, Caraway, Tyronza, Keiser, Joiner,
+Dyess, Gilmore, Bassett, Marie, Little River, Turrell, Etowah,
+Birdsong, Three Forks, Payneway, Dimple and Eastview.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3554 9062 3576 9061 3588 9007 3565 9007
+      3534 9020 3527 9077
+TIME...MOT...LOC 2345Z 257DEG 34KT 3568 9047 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+517 
+WWUS54 KMEG 242332
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+632 PM CDT Fri Mar 24 2023
+
+ARC031-035-037-093-111-250015-
+/O.CON.KMEG.SV.W.0037.000000T0000Z-230325T0015Z/
+Craighead AR-Poinsett AR-Mississippi AR-Crittenden AR-Cross AR-
+632 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 715 PM CDT
+FOR SOUTHEASTERN CRAIGHEAD...EASTERN POINSETT...WESTERN
+MISSISSIPPI...NORTHWESTERN CRITTENDEN AND NORTHEASTERN CROSS
+COUNTIES...
+
+At 632 PM CDT, a severe thunderstorm was located near Greenfield, or
+near Trumann, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Jonesboro, Trumann, Manila, Marked Tree, Harrisburg, Lake City,
+Lepanto, Bay, Caraway, Tyronza, Keiser, Cherry Valley, Joiner, Dyess,
+Gilmore, Bassett, Marie, Little River, Turrell and Etowah.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3561 9071 3582 9072 3588 9007 3565 9007
+      3534 9020 3527 9077
+TIME...MOT...LOC 2332Z 257DEG 34KT 3565 9062 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+030 
+WWUS54 KMEG 242303
+SVSMEG
+
+Severe Weather Statement
+National Weather Service Memphis TN
+603 PM CDT Fri Mar 24 2023
+
+ARC031-037-055-111-242330-
+/O.CON.KMEG.SV.W.0036.000000T0000Z-230324T2330Z/
+Greene AR-Craighead AR-Poinsett AR-Cross AR-
+603 PM CDT Fri Mar 24 2023
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR SOUTHWESTERN GREENE...WESTERN CRAIGHEAD...POINSETT AND CROSS
+COUNTIES...
+
+At 602 PM CDT, severe thunderstorms were located along a line
+extending from Alicia to near Waldenburg to near Fair Oaks, moving
+east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Jonesboro, Wynne, Harrisburg, Bono, Bay, Crowleys Ridge State Park,
+Lake Frierson State Park, Weiner, Cherry Valley, Cash, Hickory Ridge,
+Egypt, Waldenburg, Walcott, Fair Oaks, Vanndale, Fontaine,
+Greenfield, Fisher and Apt.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with these storms.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3588 9103 3588 9087 3608 9082 3615 9067
+      3571 9055 3524 9065 3516 9104
+TIME...MOT...LOC 2302Z 250DEG 47KT 3589 9108 3559 9100 3526 9107 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+

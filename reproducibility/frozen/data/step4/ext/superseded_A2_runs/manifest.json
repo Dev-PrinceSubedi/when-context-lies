@@ -1,0 +1,40 @@
+{
+ "files": {
+  "none_d2.jsonl": {
+   "rows": 120,
+   "sha256": "da8ec0e8ed72cea5983b40b6324568ee077f5945a17dba82eb55a3d6882dbcce",
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused_frozen": 0,
+   "internal_attempts": null,
+   "check_failures": [],
+   "provenance_sha256": "ab9e7d233fc9e036e56776b5a264b6977dc56232c534b08e7ce5891cdad3cc67"
+  },
+  "active_only_d2.jsonl": {
+   "rows": 120,
+   "sha256": "25d45fe5be2afaa9be3b01478bfee185243da5b420ec2edf7d926d97d64c8afc",
+   "top_level_decode_calls": 120,
+   "cached": 0,
+   "reused_frozen": 0,
+   "internal_attempts": null,
+   "check_failures": [
+    {
+     "window": "WHLT_2020-04-19/23",
+     "words_match_text": false,
+     "word_times_ok": true
+    },
+    {
+     "window": "WHLT_2020-04-19/191",
+     "words_match_text": false,
+     "word_times_ok": true
+    },
+    {
+     "window": "WHLT_2020-04-19/235",
+     "words_match_text": false,
+     "word_times_ok": true
+    }
+   ],
+   "provenance_sha256": "ab9e7d233fc9e036e56776b5a264b6977dc56232c534b08e7ce5891cdad3cc67"
+  }
+ }
+}

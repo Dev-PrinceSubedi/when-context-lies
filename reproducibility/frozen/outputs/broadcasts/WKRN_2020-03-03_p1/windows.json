@@ -1,0 +1,23 @@
+[
+  {
+    "start": "2020-03-03T05:10:53+00:00",
+    "end": "2020-03-03T06:18:53+00:00",
+    "minutes": 68.0,
+    "pairs": [
+      "accumulate|history_superset",
+      "accumulate|recency_decay",
+      "active_only|accumulate",
+      "active_only|history_superset",
+      "active_only|recency_decay",
+      "recency_decay|history_superset"
+    ],
+    "events": [
+      "KMEG.SV.W.0047.2020",
+      "KMEG.SV.W.0048.2020",
+      "KMEG.TO.W.0009.2020",
+      "KOHX.TO.W.0004.2020",
+      "KOHX.TO.W.0005.2020",
+      "KPAH.SV.W.0024.2020"
+    ]
+  }
+]

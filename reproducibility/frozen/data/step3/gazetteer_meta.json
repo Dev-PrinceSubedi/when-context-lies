@@ -1,0 +1,22 @@
+{
+  "rows": 35276,
+  "by_source_kind": {
+    "census2020:county": 503,
+    "census2020:place": 3194,
+    "gnis:place": 31579
+  },
+  "states": [
+    "AL",
+    "AR",
+    "KY",
+    "LA",
+    "MS",
+    "TN"
+  ],
+  "inputs": {
+    "data/gazetteer_raw/2020_Gaz_counties_national.zip": "02ef546e4c4f9c032c19616eabb9526caa016f778f41ede3b8c9755dacce20ef",
+    "data/gazetteer_raw/2020_Gaz_place_national.zip": "6e5745b3e1adf7a1e024a988301d484697e2a0f25b3cf10114eef676f09d5c18",
+    "data/gazetteer_raw/PopulatedPlaces_National_Text.zip": "31c835c0512e4f1079f5ae6218aefa948743c61832dc5a21c656c9d2b71e9599"
+  },
+  "gazetteer_sha256": "3fb47035458d0ce8b89340473e2c125a7902988068b2b9d55ff7d468f1215c85"
+}

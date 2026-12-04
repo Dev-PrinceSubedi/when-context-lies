@@ -1,0 +1,9 @@
+{
+  "sbw_events": 58,
+  "sbw_polygons": 136,
+  "parsed_events": 58,
+  "events_missing_in_parse": [],
+  "events_not_in_sbw": [],
+  "updates_missing_in_parse": [],
+  "clean": true
+}

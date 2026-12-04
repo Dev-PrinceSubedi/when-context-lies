@@ -1,0 +1,2647 @@
+
+649 
+WWUS54 KMOB 200617
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+117 AM CDT Mon Apr 20 2020
+
+ALC003-200625-
+/O.CAN.KMOB.SV.W.0110.000000T0000Z-200420T0700Z/
+Baldwin AL-
+117 AM CDT Mon Apr 20 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHERN BALDWIN COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and northwestern Florida.
+
+LAT...LON 3029 8754 3031 8755 3032 8752 3037 8750
+      3035 8750 3034 8749 3041 8743 3042 8740
+      3044 8739 3051 8745 3059 8741 3076 8639
+      3046 8638 3036 8640 3025 8758
+TIME...MOT...LOC 0615Z 266DEG 67KT 3050 8662 3040 8762 
+
+$$
+
+FLC033-091-113-200700-
+/O.CON.KMOB.SV.W.0110.000000T0000Z-200420T0700Z/
+Okaloosa FL-Santa Rosa FL-Escambia FL-
+117 AM CDT Mon Apr 20 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 200 AM CDT
+FOR SOUTHERN OKALOOSA...SOUTHERN SANTA ROSA AND SOUTHEASTERN ESCAMBIA
+COUNTIES...
+
+At 115 AM CDT, severe thunderstorms were located along a line
+extending from 3 miles north of Wright to Elberta, moving east at 75
+mph.
+
+HAZARD...60 mph wind gusts and penny size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Pensacola, Ferry Pass, Brent, West Pensacola, Wright, Fort Walton
+Beach, Ensley, Warrington, Niceville, Gonzalez, Destin, Eglin AFB,
+Pace, Milton, Valparaiso, Gulf Breeze, Goulding, Mary Esther, Bagdad
+and Ocean City.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3029 8754 3031 8755 3032 8752 3037 8750
+      3035 8750 3034 8749 3041 8743 3042 8740
+      3044 8739 3051 8745 3059 8741 3076 8639
+      3046 8638 3036 8640 3025 8758
+TIME...MOT...LOC 0615Z 266DEG 67KT 3050 8662 3040 8762 
+
+TORNADO...POSSIBLE
+HAIL...0.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+161 
+WWUS54 KMOB 200556
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1256 AM CDT Mon Apr 20 2020
+
+ALC097-200606-
+/O.CAN.KMOB.SV.W.0109.000000T0000Z-200420T0615Z/
+Mobile AL-
+1256 AM CDT Mon Apr 20 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN MOBILE COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama.
+
+LAT...LON 3022 8838 3039 8840 3041 8827 3041 8799
+      3037 8798 3038 8799 3035 8799 3036 8798
+      3024 8796 3023 8802 3023 8796 3022 8796
+TIME...MOT...LOC 0554Z 267DEG 29KT 3027 8801 
+
+$$
+
+
+
+740 
+WWUS54 KMOB 200536
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1236 AM CDT Mon Apr 20 2020
+
+ALC003-FLC033-091-113-200600-
+/O.CON.KMOB.SV.W.0108.000000T0000Z-200420T0600Z/
+Baldwin AL-Okaloosa FL-Santa Rosa FL-Escambia FL-
+1236 AM CDT Mon Apr 20 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 100 AM CDT
+FOR SOUTHEASTERN BALDWIN...OKALOOSA...SOUTHERN SANTA ROSA AND
+SOUTHEASTERN ESCAMBIA COUNTIES...
+
+At 1236 AM CDT, severe thunderstorms were located along a line
+extending from 4 miles southwest of Baker to 8 miles northeast of
+Navarre to 5 miles southwest of Warrington, moving east at 60 mph.
+
+HAZARD...70 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect considerable tree damage. Damage is likely to mobile 
+         homes, roofs, and outbuildings.
+
+Locations impacted include...
+Pensacola, Ferry Pass, Brent, West Pensacola, Wright, Fort Walton
+Beach, Ensley, Warrington, Crestview, Niceville, Gonzalez, Destin,
+Gulf Shores, Eglin AFB, Foley, Pace, Milton, Valparaiso, Gulf Breeze
+and Orange Beach.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3022 8796 3033 8797 3054 8736 3060 8732
+      3069 8712 3081 8696 3086 8639 3035 8640
+TIME...MOT...LOC 0536Z 270DEG 54KT 3076 8675 3051 8683 3034 8735 
+
+HAIL...<.75IN
+WIND...70MPH
+ 
+$$
+
+
+
+652 
+WWUS54 KMOB 200534
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1234 AM CDT Mon Apr 20 2020
+
+ALC035-FLC033-200542-
+/O.CAN.KMOB.SV.W.0107.000000T0000Z-200420T0545Z/
+Conecuh AL-Escambia FL-
+1234 AM CDT Mon Apr 20 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN CONECUH AND
+NORTHEASTERN ESCAMBIA COUNTIES IS CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+LAT...LON 3099 8639 3085 8639 3081 8695 3100 8695
+      3123 8662 3133 8620 3100 8619
+TIME...MOT...LOC 0532Z 253DEG 71KT 3132 8648 3102 8648 3085 8678 
+
+$$
+
+ALC039-053-FLC091-113-200545-
+/O.CON.KMOB.SV.W.0107.000000T0000Z-200420T0545Z/
+Escambia AL-Covington AL-Okaloosa FL-Santa Rosa FL-
+1234 AM CDT Mon Apr 20 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CDT
+FOR SOUTHEASTERN ESCAMBIA...SOUTHERN COVINGTON...NORTHERN OKALOOSA
+AND NORTHEASTERN SANTA ROSA COUNTIES...
+
+At 1232 AM CDT, severe thunderstorms were located along a line 
+extending from near Falco to 6 miles northwest of Baker, moving east 
+at 60 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Opp, Florala, Laurel Hill and Lockhart. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with these storms.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3099 8639 3085 8639 3081 8695 3100 8695
+      3123 8662 3133 8620 3100 8619
+TIME...MOT...LOC 0532Z 253DEG 71KT 3132 8648 3102 8648 3085 8678 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+157 
+WWUS54 KMOB 200524
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1224 AM CDT Mon Apr 20 2020
+
+FLC113-200534-
+/O.EXP.KMOB.TO.W.0037.000000T0000Z-200420T0530Z/
+Santa Rosa FL-
+1224 AM CDT Mon Apr 20 2020
+
+...THE TORNADO WARNING FOR CENTRAL SANTA ROSA COUNTY WILL EXPIRE AT
+1230 AM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 400 AM CDT for northwestern
+Florida.
+
+LAT...LON 3059 8722 3060 8723 3061 8725 3061 8726
+      3062 8726 3063 8725 3063 8726 3064 8726
+      3073 8725 3072 8695 3054 8697
+TIME...MOT...LOC 0524Z 283DEG 34KT 3062 8708 
+
+$$
+
+
+
+801 
+WWUS54 KMOB 200511
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1211 AM CDT Mon Apr 20 2020
+
+FLC033-200521-
+/O.CAN.KMOB.TO.W.0037.000000T0000Z-200420T0530Z/
+Escambia FL-
+1211 AM CDT Mon Apr 20 2020
+
+...THE TORNADO WARNING FOR CENTRAL ESCAMBIA COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for northwestern
+Florida.
+
+LAT...LON 3059 8722 3060 8723 3061 8725 3061 8726
+      3062 8726 3063 8725 3063 8726 3064 8726
+      3073 8725 3072 8695 3054 8697
+TIME...MOT...LOC 0511Z 283DEG 34KT 3065 8721 
+
+$$
+
+FLC113-200530-
+/O.CON.KMOB.TO.W.0037.000000T0000Z-200420T0530Z/
+Santa Rosa FL-
+1211 AM CDT Mon Apr 20 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1230 AM CDT FOR CENTRAL
+SANTA ROSA COUNTY...
+    
+At 1211 AM CDT, a severe thunderstorm capable of producing a tornado
+was located 4 miles northwest of Pace, moving east at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Pace around 1215 AM CDT.
+  Pea Ridge and Floridatown around 1220 AM CDT.
+  Milton and Point Baker around 1225 AM CDT.
+  Bagdad and Roeville around 1230 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3059 8722 3060 8723 3061 8725 3061 8726
+      3062 8726 3063 8725 3063 8726 3064 8726
+      3073 8725 3072 8695 3054 8697
+TIME...MOT...LOC 0511Z 283DEG 34KT 3065 8721 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+797 
+WWUS54 KMOB 200510
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1210 AM CDT Mon Apr 20 2020
+
+FLC091-200520-
+/O.CAN.KMOB.SV.W.0105.000000T0000Z-200420T0600Z/
+Okaloosa FL-
+1210 AM CDT Mon Apr 20 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN OKALOOSA COUNTY
+IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for northwestern
+Florida.
+
+LAT...LON 3053 8670 3072 8639 3050 8639 3041 8665
+TIME...MOT...LOC 0508Z 243DEG 76KT 3064 8624 
+
+$$
+
+
+
+907 
+WWUS54 KMOB 200503
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1203 AM CDT Mon Apr 20 2020
+
+ALC003-200513-
+/O.CAN.KMOB.TO.W.0036.000000T0000Z-200420T0515Z/
+Baldwin AL-
+1203 AM CDT Mon Apr 20 2020
+
+...THE TORNADO WARNING FOR EAST CENTRAL BALDWIN COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and northwestern Florida.
+
+LAT...LON 3047 8743 3048 8744 3049 8743 3051 8745
+      3052 8745 3055 8744 3056 8742 3063 8739
+      3060 8724 3058 8723 3058 8722 3057 8722
+      3058 8721 3056 8721 3040 8729
+TIME...MOT...LOC 0503Z 287DEG 37KT 3055 8738 
+
+$$
+
+FLC033-200515-
+/O.CON.KMOB.TO.W.0036.000000T0000Z-200420T0515Z/
+Escambia FL-
+1203 AM CDT Mon Apr 20 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1215 AM CDT FOR SOUTH
+CENTRAL ESCAMBIA COUNTY...
+    
+At 1203 AM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles west of Gonzalez, moving east at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Gonzalez around 1210 AM CDT.
+  West Pensacola, Ensley and Myrtle Grove around 1215 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3047 8743 3048 8744 3049 8743 3051 8745
+      3052 8745 3055 8744 3056 8742 3063 8739
+      3060 8724 3058 8723 3058 8722 3057 8722
+      3058 8721 3056 8721 3040 8729
+TIME...MOT...LOC 0503Z 287DEG 37KT 3055 8738 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+714 
+WWUS54 KMOB 200455
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1155 PM CDT Sun Apr 19 2020
+
+ALC003-200504-
+/O.CAN.KMOB.TO.W.0034.000000T0000Z-200420T0515Z/
+Baldwin AL-
+1155 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR SOUTHERN BALDWIN COUNTY IS CANCELLED...
+                
+The circulation which prompted the warning has weakened. Therefore, 
+the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama.
+
+Remember, a Severe Thunderstorm Warning still remains in effect for
+Baldwin County until 1215 AM CDT. 
+
+LAT...LON 3043 8792 3054 8786 3048 8745 3028 8766
+TIME...MOT...LOC 0453Z 291DEG 38KT 3043 8770 
+
+$$
+
+
+
+210 
+WWUS54 KMOB 200453
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1153 PM CDT Sun Apr 19 2020
+
+ALC003-FLC033-200503-
+/O.EXP.KMOB.TO.W.0035.000000T0000Z-200420T0500Z/
+Baldwin AL-Escambia FL-
+1153 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR EAST CENTRAL BALDWIN AND WEST CENTRAL
+ESCAMBIA COUNTIES WILL EXPIRE AT MIDNIGHT CDT...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer appears capable of producing a tornado.
+Therefore, the warning will be allowed to expire.  However gusty
+winds are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and northwestern Florida.
+
+Remember, a Severe Thunderstorm Warning still remains in effect!
+
+
+LAT...LON 3068 8770 3079 8768 3078 8731 3074 8731
+      3072 8730 3060 8731
+TIME...MOT...LOC 0453Z 276DEG 39KT 3072 8739 
+
+$$
+
+
+
+161 
+WWUS54 KMOB 200444
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1144 PM CDT Sun Apr 19 2020
+
+ALC003-200515-
+/O.CON.KMOB.TO.W.0034.000000T0000Z-200420T0515Z/
+Baldwin AL-
+1144 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1215 AM CDT FOR SOUTHERN
+BALDWIN COUNTY...
+    
+At 1143 PM CDT, a severe thunderstorm capable of producing a tornado 
+was located 5 miles east of Point Clear, moving east southeast at 45 
+mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Magnolia Springs around 1150 PM CDT.
+  Foley and Summerdale around 1155 PM CDT.
+  Elberta around 1205 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3043 8792 3054 8786 3048 8745 3028 8766
+TIME...MOT...LOC 0443Z 290DEG 38KT 3047 8783 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+022 
+WWUS54 KMOB 200437
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1137 PM CDT Sun Apr 19 2020
+
+ALC003-200515-
+/O.CON.KMOB.TO.W.0034.000000T0000Z-200420T0515Z/
+Baldwin AL-
+1137 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1215 AM CDT FOR SOUTHERN
+BALDWIN COUNTY...
+    
+At 1136 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Point Clear, moving east southeast at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Magnolia Springs around 1150 PM CDT.
+  Foley, Bon Secour and Summerdale around 1155 PM CDT.
+  Elberta around 1200 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3045 8799 3057 8794 3048 8745 3028 8766
+TIME...MOT...LOC 0436Z 292DEG 39KT 3049 8792 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+224 
+WWUS54 KMOB 200436
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1136 PM CDT Sun Apr 19 2020
+
+ALC097-200445-
+/O.CON.KMOB.TO.W.0033.000000T0000Z-200420T0445Z/
+Mobile AL-
+1136 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1145 PM CDT FOR SOUTH
+CENTRAL MOBILE COUNTY...
+    
+At 1136 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles northeast of Alabama Port, or 9 miles west of
+Point Clear, moving southeast at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Alabama Port.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3040 8820 3049 8808 3042 8794 3031 8810
+TIME...MOT...LOC 0436Z 303DEG 37KT 3043 8807 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+846 
+WWUS54 KMOB 200433
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1133 PM CDT Sun Apr 19 2020
+
+ALC003-FLC033-200500-
+/O.CON.KMOB.TO.W.0035.000000T0000Z-200420T0500Z/
+Baldwin AL-Escambia FL-
+1133 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL MIDNIGHT CDT FOR EAST
+CENTRAL BALDWIN AND WEST CENTRAL ESCAMBIA COUNTIES...
+        
+At 1133 PM CDT, a confirmed tornado was located 9 miles east of
+Stapleton, or 11 miles northeast of Loxley, moving east at 45 mph.
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornado will be near...
+  Molino around 1200 AM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a tornado is on the ground. TAKE COVER NOW! Move to a
+basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3068 8770 3079 8768 3078 8731 3074 8731
+      3072 8730 3060 8731
+TIME...MOT...LOC 0433Z 276DEG 39KT 3074 8763 
+
+TORNADO...OBSERVED
+HAIL...<.75IN
+
+$$
+
+
+
+590 
+WWUS54 KMOB 200429
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1129 PM CDT Sun Apr 19 2020
+
+ALC097-200445-
+/O.CON.KMOB.TO.W.0033.000000T0000Z-200420T0445Z/
+Mobile AL-
+1129 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1145 PM CDT FOR SOUTH
+CENTRAL MOBILE COUNTY...
+    
+At 1127 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles south of Theodore, moving southeast at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+south central Mobile County near the Fowl River.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3047 8827 3048 8827 3055 8820 3042 8794
+      3031 8810
+TIME...MOT...LOC 0427Z 300DEG 41KT 3048 8816 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+128 
+WWUS54 KMOB 200423
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1123 PM CDT Sun Apr 19 2020
+
+ALC097-MSC039-200433-
+/O.EXP.KMOB.SV.W.0098.000000T0000Z-200420T0430Z/
+Mobile AL-George MS-
+1123 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR WEST CENTRAL MOBILE AND
+SOUTHERN GEORGE COUNTIES WILL EXPIRE AT 1130 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and southeastern Mississippi.
+
+LAT...LON 3074 8841 3074 8884 3085 8885 3086 8800
+      3077 8802 3067 8802 3075 8803 3074 8805
+      3066 8803 3064 8806 3060 8806 3060 8811
+      3059 8812 3058 8841
+TIME...MOT...LOC 0423Z 270DEG 56KT 3074 8793 
+
+$$
+
+
+
+635 
+WWUS54 KMOB 200422
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1122 PM CDT Sun Apr 19 2020
+
+ALC097-200445-
+/O.CON.KMOB.TO.W.0033.000000T0000Z-200420T0445Z/
+Mobile AL-
+1122 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1145 PM CDT FOR
+SOUTHWESTERN MOBILE COUNTY...
+    
+At 1121 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 4 miles southwest of Theodore, moving east at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Alabama Port around 1140 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3050 8831 3052 8832 3058 8826 3042 8794
+      3031 8810
+TIME...MOT...LOC 0421Z 289DEG 31KT 3052 8825 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+368 
+WWUS54 KMOB 200421
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1121 PM CDT Sun Apr 19 2020
+
+ALC097-200430-
+/O.CON.KMOB.TO.W.0032.000000T0000Z-200420T0430Z/
+Mobile AL-
+1121 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1130 PM CDT FOR CENTRAL
+MOBILE COUNTY...
+    
+At 1121 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles southeast of I10 And I65, or 5 miles east of
+Theodore, moving southeast at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Theodore.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3055 8820 3062 8809 3060 8793 3043 8799
+TIME...MOT...LOC 0421Z 296DEG 39KT 3056 8808 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+009 
+WWUS54 KMOB 200417
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1117 PM CDT Sun Apr 19 2020
+
+ALC097-200445-
+/O.CON.KMOB.TO.W.0033.000000T0000Z-200420T0445Z/
+Mobile AL-
+1117 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1145 PM CDT FOR
+SOUTHWESTERN MOBILE COUNTY...
+    
+At 1116 PM CDT, a severe thunderstorm capable of producing a tornado 
+was located 5 miles northeast of Grand Bay or 3 miles southeast of 
+Dees, moving southeast at 35 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Theodore around 1125 PM CDT.
+  Bayou La Batre around 1130 PM CDT.
+  Alabama Port around 1145 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3049 8840 3060 8841 3065 8836 3042 8794
+      3031 8810
+TIME...MOT...LOC 0416Z 296DEG 29KT 3054 8829 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+051 
+WWUS54 KMOB 200410
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1110 PM CDT Sun Apr 19 2020
+
+ALC097-200430-
+/O.CON.KMOB.TO.W.0032.000000T0000Z-200420T0430Z/
+Mobile AL-
+1110 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1130 PM CDT FOR CENTRAL
+MOBILE COUNTY...
+    
+At 1109 PM CDT, a confirmed tornado was located near Tillmans Corner,
+moving southeast at 55 mph.
+
+HAZARD...Damaging tornado.
+
+SOURCE...Public confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+central Mobile County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a tornado is on the ground. TAKE COVER NOW! Move to a
+basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3062 8831 3070 8823 3060 8793 3043 8799
+TIME...MOT...LOC 0409Z 293DEG 47KT 3063 8820 
+
+TORNADO...OBSERVED
+HAIL...<.75IN
+
+$$
+
+
+
+039 
+WWUS54 KMOB 200409
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1109 PM CDT Sun Apr 19 2020
+
+ALC039-200419-
+/O.EXP.KMOB.TO.W.0031.000000T0000Z-200420T0415Z/
+Covington AL-
+1109 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN COVINGTON COUNTY WILL EXPIRE
+AT 1115 PM CDT...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama.
+
+LAT...LON 3126 8654 3145 8645 3142 8620 3104 8619
+TIME...MOT...LOC 0409Z 297DEG 52KT 3123 8609 3113 8616 
+
+$$
+
+
+
+997 
+WWUS54 KMOB 200352
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1052 PM CDT Sun Apr 19 2020
+
+ALC035-053-200402-
+/O.CAN.KMOB.SV.W.0097.000000T0000Z-200420T0400Z/
+Escambia AL-Conecuh AL-
+1052 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN ESCAMBIA AND
+SOUTHEASTERN CONECUH COUNTIES IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+LAT...LON 3099 8649 3099 8669 3100 8670 3132 8670
+      3143 8648 3117 8619 3100 8619
+TIME...MOT...LOC 0352Z 307DEG 68KT 3106 8639 
+
+$$
+
+ALC039-200400-
+/O.CON.KMOB.SV.W.0097.000000T0000Z-200420T0400Z/
+Covington AL-
+1052 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1100 PM CDT
+FOR COVINGTON COUNTY...
+
+At 1052 PM CDT, a severe thunderstorm was located 4 miles northwest
+of Lockhart, or 5 miles northwest of Florala, moving southeast at 80
+mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Andalusia, Florala, River Falls, Lockhart, Heath and Gantt. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3099 8649 3099 8669 3100 8670 3132 8670
+      3143 8648 3117 8619 3100 8619
+TIME...MOT...LOC 0352Z 307DEG 68KT 3106 8639 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+471 
+WWUS54 KMOB 200301
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+1001 PM CDT Sun Apr 19 2020
+
+ALC003-025-053-097-FLC033-200311-
+/O.CAN.KMOB.SV.W.0096.000000T0000Z-200420T0330Z/
+Mobile AL-Baldwin AL-Clarke AL-Escambia AL-Escambia FL-
+1001 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN MOBILE...NORTHERN
+BALDWIN...SOUTHERN CLARKE...SOUTHWESTERN ESCAMBIA AND NORTHWESTERN
+ESCAMBIA COUNTIES IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe 
+limits. Therefore, the warning has been cancelled. However gusty 
+winds are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+and southwestern Alabama...and northwestern Florida.
+
+LAT...LON 3105 8818 3114 8810 3114 8802 3117 8799
+      3116 8794 3121 8795 3123 8793 3126 8799
+      3127 8798 3113 8707 3100 8716 3096 8722
+      3097 8723 3092 8729 3089 8728 3085 8731
+      3081 8729 3066 8738
+TIME...MOT...LOC 0259Z 300DEG 37KT 3105 8779 
+
+$$
+
+
+
+455 
+WWUS54 KMOB 200247
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+947 PM CDT Sun Apr 19 2020
+
+ALC003-025-129-200256-
+/O.CAN.KMOB.TO.W.0030.000000T0000Z-200420T0300Z/
+Baldwin AL-Washington AL-Clarke AL-
+947 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTH CENTRAL BALDWIN...SOUTHEASTERN
+WASHINGTON AND SOUTH CENTRAL CLARKE COUNTIES IS CANCELLED...
+                
+The circulation which prompted the warning has weakened and no 
+longer appears capable of producing a tornado. Therefore, the 
+warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+and southwestern Alabama.
+
+LAT...LON 3132 8824 3135 8778 3133 8778 3133 8779
+      3131 8778 3117 8777 3124 8826
+TIME...MOT...LOC 0245Z 273DEG 48KT 3126 8780 
+
+$$
+
+
+
+992 
+WWUS54 KMOB 200245
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+945 PM CDT Sun Apr 19 2020
+
+ALC129-200255-
+/O.CAN.KMOB.TO.W.0029.000000T0000Z-200420T0300Z/
+Washington AL-
+945 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR CENTRAL WASHINGTON COUNTY IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama.
+
+LAT...LON 3147 8792 3145 8791 3144 8793 3142 8791
+      3141 8793 3141 8791 3138 8790 3140 8789
+      3136 8789 3133 8791 3132 8791 3134 8792
+      3131 8793 3131 8796 3129 8795 3128 8796
+      3125 8840 3134 8842
+TIME...MOT...LOC 0244Z 257DEG 42KT 3142 8786 
+
+$$
+
+
+
+006 
+WWUS54 KMOB 200239
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+939 PM CDT Sun Apr 19 2020
+
+MSC041-200249-
+/O.CAN.KMOB.SV.W.0095.000000T0000Z-200420T0300Z/
+Greene MS-
+939 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR GREENE COUNTY IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits. Therefore, the warning has been cancelled.
+
+A Tornado Watch also remains in effect until 400 AM CDT for 
+southeastern Mississippi.
+
+LAT...LON 3139 8884 3143 8845 3114 8844 3106 8884
+TIME...MOT...LOC 0238Z 261DEG 39KT 3123 8859 
+
+$$
+
+
+
+854 
+WWUS54 KMOB 200215
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+915 PM CDT Sun Apr 19 2020
+
+MSC111-200225-
+/O.CAN.KMOB.SV.W.0093.000000T0000Z-200420T0230Z/
+Perry MS-
+915 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR PERRY COUNTY IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits. Therefore, the warning has been cancelled. 
+
+A Tornado Watch remains in effect until 1100 PM CDT for southeastern
+Mississippi.
+
+LAT...LON 3137 8915 3138 8884 3105 8884 3103 8915
+TIME...MOT...LOC 0214Z 268DEG 41KT 3122 8886 
+
+$$
+
+
+
+247 
+WWUS54 KMOB 200207
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+907 PM CDT Sun Apr 19 2020
+
+MSC041-200215-
+/O.EXP.KMOB.TO.W.0028.000000T0000Z-200420T0215Z/
+Greene MS-
+907 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR GREENE COUNTY WILL EXPIRE AT 915 PM CDT...
+    
+The tornado threat has diminished and the Tornado Warning has been
+cancelled. However, large hail and damaging winds remain likely and a
+Severe Thunderstorm Warning remains in effect for the area.  
+
+A Tornado Watch remains in effect until 1100 PM CDT for southeastern
+Mississippi.
+
+Remember, a Severe Thunderstorm Warning still remains in effect for
+Greene county until 1000 PM CDT.
+
+LAT...LON 3142 8884 3143 8845 3116 8844 3114 8884
+TIME...MOT...LOC 0205Z 258DEG 43KT 3135 8843 
+
+$$
+
+JLH
+
+
+
+437 
+WWUS54 KMOB 200142
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+842 PM CDT Sun Apr 19 2020
+
+MSC111-200152-
+/O.CAN.KMOB.TO.W.0027.000000T0000Z-200420T0200Z/
+Perry MS-
+842 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN PERRY COUNTY IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1100 PM CDT for southeastern
+Mississippi.
+
+Remember, a Severe Thunderstorm Warning still remains in effect 
+until 845 PM CDT. 
+
+LAT...LON 3138 8884 3119 8884 3118 8896 3135 8900
+TIME...MOT...LOC 0141Z 254DEG 38KT 3131 8876 
+
+$$
+
+
+
+235 
+WWUS54 KMOB 200136
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+836 PM CDT Sun Apr 19 2020
+
+MSC041-200215-
+/O.CON.KMOB.TO.W.0028.000000T0000Z-200420T0215Z/
+Greene MS-
+836 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 915 PM CDT FOR GREENE
+COUNTY...
+    
+At 835 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 8 miles southeast of Richton, moving east at 50 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Leakesville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Heavy rainfall may hide this tornado. Do not wait to see or hear the
+tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3142 8884 3143 8845 3116 8844 3114 8884
+TIME...MOT...LOC 0135Z 258DEG 43KT 3128 8882 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+
+
+300 
+WWUS54 KMOB 200134
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+834 PM CDT Sun Apr 19 2020
+
+MSC111-200200-
+/O.CON.KMOB.TO.W.0027.000000T0000Z-200420T0200Z/
+Perry MS-
+834 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CDT FOR
+NORTHEASTERN PERRY COUNTY...
+    
+At 834 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 6 miles southeast of Richton, moving east at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Perry County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3138 8884 3119 8884 3118 8896 3135 8900
+TIME...MOT...LOC 0134Z 260DEG 42KT 3129 8886 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+438 
+WWUS54 KMOB 200124
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+824 PM CDT Sun Apr 19 2020
+
+ALC041-200133-
+/O.CAN.KMOB.SV.W.0091.000000T0000Z-200420T0145Z/
+Crenshaw AL-
+824 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHERN CRENSHAW COUNTY IS
+CANCELLED...
+    
+The storms which prompted the warning have moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+LAT...LON 3175 8644 3186 8637 3205 8640 3205 8630
+      3197 8630 3196 8618 3189 8617 3183 8618
+      3181 8620 3179 8620 3179 8615 3170 8615
+      3172 8644
+TIME...MOT...LOC 0123Z 263DEG 43KT 3204 8620 3189 8613 3175 8623 
+
+$$
+
+JLH
+
+
+
+428 
+WWUS54 KMOB 200110 RRA
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+810 PM CDT Sun Apr 19 2020
+
+ALC041-200145-
+/O.CON.KMOB.SV.W.0091.000000T0000Z-200420T0145Z/
+Crenshaw AL-
+810 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 845 PM CDT
+FOR NORTHERN CRENSHAW COUNTY...
+
+At 810 PM CDT, severe thunderstorms were located along a line
+extending from 3 miles west of Strata to 5 miles west of Petrey to 4
+miles west of Rutledge, moving east at 50 mph.
+
+HAZARD...70 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect considerable 
+         tree damage. Wind damage is also likely to mobile homes, 
+         roofs, and outbuildings.
+
+Locations impacted include...
+Luverne, Rutledge, Petrey and Highland Home. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+&&
+
+LAT...LON 3175 8644 3186 8637 3205 8640 3205 8630
+      3197 8630 3196 8618 3189 8617 3183 8618
+      3181 8620 3179 8620 3179 8615 3170 8615
+      3172 8644
+TIME...MOT...LOC 0110Z 261DEG 43KT 3202 8636 3187 8629 3173 8639 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...70MPH
+ 
+$$
+
+JLH
+
+
+
+521 
+WWUS54 KMOB 200110
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+810 PM CDT Sun Apr 19 2020
+
+ALC013-200118-
+/O.EXP.KMOB.SV.W.0090.000000T0000Z-200420T0100Z/
+Butler AL-
+810 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN BUTLER COUNTY HAS
+EXPIRED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been allowed to expire.
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+LAT...LON 3175 8645 3176 8668 3196 8661 3196 8645
+      3178 8645 3176 8644
+TIME...MOT...LOC 0108Z 267DEG 42KT 3183 8634 
+
+$$
+
+JLH
+
+
+
+465 
+WWUS54 KMOB 200050
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+750 PM CDT Sun Apr 19 2020
+
+ALC013-200100-
+/O.CON.KMOB.SV.W.0090.000000T0000Z-200420T0100Z/
+Butler AL-
+750 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 800 PM CDT
+FOR NORTHEASTERN BUTLER COUNTY...
+
+At 749 PM CDT, a severe thunderstorm was located over Greenville, 
+moving east at 50 mph. There remains strong rotation but it appears 
+aloft. A tornado cannot be ruled out. Take cover now!
+
+HAZARD...70 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect considerable 
+         tree damage. Wind damage is also likely to mobile homes, 
+         roofs, and outbuildings.
+
+Locations impacted include...
+Greenville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+&&
+
+LAT...LON 3175 8645 3176 8668 3196 8661 3196 8645
+      3178 8645 3176 8644
+TIME...MOT...LOC 0049Z 273DEG 44KT 3182 8657 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...70MPH
+ 
+$$
+
+JLH
+
+
+
+723 
+WWUS54 KMOB 200043
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+743 PM CDT Sun Apr 19 2020
+
+ALC013-200100-
+/O.CON.KMOB.SV.W.0090.000000T0000Z-200420T0100Z/
+Butler AL-
+743 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 800 PM CDT
+FOR NORTHERN BUTLER COUNTY...
+
+At 743 PM CDT, a severe thunderstorm was located over Greenville, 
+moving east at 45 mph. This storm now has increased rotation so a 
+tornado cannot be ruled out. Take cover now!
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Greenville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+&&
+
+LAT...LON 3175 8645 3177 8691 3182 8691 3196 8687
+      3196 8645 3178 8645 3176 8644
+TIME...MOT...LOC 0043Z 271DEG 41KT 3183 8664 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+JLH
+
+
+
+267 
+WWUS54 KMOB 200032
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+732 PM CDT Sun Apr 19 2020
+
+ALC013-099-131-200041-
+/O.CAN.KMOB.TO.W.0026.000000T0000Z-200420T0100Z/
+Butler AL-Monroe AL-Wilcox AL-
+732 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHERN BUTLER...NORTHEASTERN MONROE AND
+SOUTHEASTERN WILCOX COUNTIES IS CANCELLED...
+    
+The tornado threat has diminished and the Tornado Warning has been
+cancelled. However, large hail and damaging winds remain likely and 
+a Severe Thunderstorm Warning remains in effect for northern Butler 
+county. 
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+Remember, a Severe Thunderstorm Warning still remains in effect for
+northern Butler county.
+
+LAT...LON 3183 8645 3178 8645 3177 8644 3176 8644
+      3176 8645 3171 8645 3179 8723 3196 8722
+      3197 8686 3196 8686 3196 8645 3186 8645
+      3184 8644
+TIME...MOT...LOC 0030Z 271DEG 43KT 3187 8684 
+
+$$
+
+JLH
+
+
+
+022 
+WWUS54 KMOB 200003
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+703 PM CDT Sun Apr 19 2020
+
+ALC131-200015-
+/O.CON.KMOB.TO.W.0024.000000T0000Z-200420T0015Z/
+Wilcox AL-
+703 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR
+EASTERN WILCOX COUNTY...
+    
+At 703 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Vredenburgh, or 9 miles south of Camden, moving east
+at 50 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Camden and Pine Apple. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+This cluster of thunderstorms is capable of producing tornadoes and
+widespread significant wind damage. Do not wait to see or hear the
+tornado. For your protection move to an interior room on the lowest
+floor of a building.
+
+&&
+
+LAT...LON 3208 8720 3204 8718 3204 8686 3196 8686
+      3196 8691 3183 8691 3183 8747
+TIME...MOT...LOC 0003Z 271DEG 43KT 3186 8735 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+JLH
+
+
+
+123 
+WWUS54 KMOB 192359
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+659 PM CDT Sun Apr 19 2020
+
+ALC025-200008-
+/O.CAN.KMOB.TO.W.0025.000000T0000Z-200420T0015Z/
+Clarke AL-
+659 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN CLARKE COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+and southwestern Alabama.
+
+LAT...LON 3175 8691 3171 8700 3172 8705 3171 8706
+      3168 8706 3165 8709 3170 8752 3181 8752
+      3182 8750 3183 8750 3183 8691
+TIME...MOT...LOC 2358Z 271DEG 54KT 3182 8742 
+
+$$
+
+ALC099-200015-
+/O.CON.KMOB.TO.W.0025.000000T0000Z-200420T0015Z/
+Monroe AL-
+659 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR
+NORTHERN MONROE COUNTY...
+    
+At 658 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles west of Vredenburgh, or 14 miles southwest of
+Camden, moving east at 60 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Beatrice around 710 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+This cluster of thunderstorms is capable of producing tornadoes and
+widespread significant wind damage. Do not wait to see or hear the
+tornado. For your protection move to an interior room on the lowest
+floor of a building.
+
+&&
+
+LAT...LON 3175 8691 3171 8700 3172 8705 3171 8706
+      3168 8706 3165 8709 3170 8752 3181 8752
+      3182 8750 3183 8750 3183 8691
+TIME...MOT...LOC 2358Z 271DEG 54KT 3182 8742 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+JLH
+
+
+
+141 
+WWUS54 KMOB 192342
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+642 PM CDT Sun Apr 19 2020
+
+ALC025-192352-
+/O.EXP.KMOB.TO.W.0023.000000T0000Z-200419T2345Z/
+Clarke AL-
+642 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHERN CLARKE COUNTY WILL EXPIRE AT 645
+PM CDT...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+LAT...LON 3199 8767 3189 8767 3190 8785 3199 8782
+TIME...MOT...LOC 2342Z 278DEG 33KT 3192 8776 
+
+$$
+
+JLH
+
+
+
+421 
+WWUS54 KMOB 192341
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+641 PM CDT Sun Apr 19 2020
+
+ALC131-200015-
+/O.CON.KMOB.TO.W.0024.000000T0000Z-200420T0015Z/
+Wilcox AL-
+641 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 715 PM CDT FOR WILCOX
+COUNTY...
+
+At 641 PM CDT, a severe squall line capable of producing both
+tornadoes and extensive straight line wind damage was located along a
+line extending from 5 miles west of Dannelly Reservoir to 8 miles
+east of Fulton, moving east at 50 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+These tornadic storms will remain over mainly rural areas of Wilcox
+County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+This line of thunderstorms is capable of producing tornadoes and
+widespread significant wind damage. Do not wait to see or hear the
+tornado. For your protection move to an interior room on the lowest
+floor of a building.
+
+&&
+
+LAT...LON 3224 8742 3223 8739 3220 8736 3220 8733
+      3214 8728 3214 8725 3213 8726 3211 8726
+      3208 8719 3204 8718 3204 8686 3196 8686
+      3196 8691 3183 8691 3183 8762 3187 8762
+      3188 8767 3190 8767
+TIME...MOT...LOC 2341Z 273DEG 45KT 3216 8731 3181 8759 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+JLH
+
+
+
+149 
+WWUS54 KMOB 192324
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+624 PM CDT Sun Apr 19 2020
+
+ALC025-192345-
+/O.CON.KMOB.TO.W.0023.000000T0000Z-200419T2345Z/
+Clarke AL-
+624 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 645 PM CDT FOR NORTHERN
+CLARKE COUNTY...
+
+At 624 PM CDT, tornado located 8 miles southeast of Putnam, or 11
+miles west of Thomasville, moving east at 40 mph.
+
+HAZARD...Tornado and 70 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Thomasville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3199 8767 3189 8767 3190 8785 3199 8782
+TIME...MOT...LOC 2324Z 276DEG 37KT 3194 8793 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+JLH
+
+
+
+776 
+WWUS54 KMOB 192303
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+603 PM CDT Sun Apr 19 2020
+
+ALC023-192313-
+/O.CAN.KMOB.TO.W.0022.000000T0000Z-200419T2330Z/
+Choctaw AL-
+603 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR CENTRAL CHOCTAW COUNTY IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+LAT...LON 3208 8805 3206 8807 3207 8810 3205 8812
+      3201 8811 3199 8810 3201 8809 3198 8806
+      3198 8807 3196 8807 3195 8808 3197 8809
+      3195 8812 3195 8823 3207 8825 3211 8805
+TIME...MOT...LOC 2302Z 261DEG 44KT 3202 8800 
+
+$$
+
+
+
+302 
+WWUS54 KMOB 192252
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+552 PM CDT Sun Apr 19 2020
+
+ALC023-192330-
+/O.CON.KMOB.TO.W.0022.000000T0000Z-200419T2330Z/
+Choctaw AL-
+552 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 630 PM CDT FOR CENTRAL
+CHOCTAW COUNTY...
+    
+At 552 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 7 miles southeast of Butler, moving east at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+central Choctaw County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3208 8805 3206 8807 3207 8810 3205 8812
+      3201 8811 3199 8810 3201 8809 3198 8806
+      3198 8807 3196 8807 3195 8808 3197 8809
+      3195 8812 3195 8823 3207 8825 3211 8805
+TIME...MOT...LOC 2252Z 265DEG 43KT 3200 8817 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+349 
+WWUS54 KMOB 192237
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+537 PM CDT Sun Apr 19 2020
+
+ALC023-025-192300-
+/O.CON.KMOB.SV.W.0088.000000T0000Z-200419T2300Z/
+Choctaw AL-Clarke AL-
+537 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CDT
+FOR CHOCTAW AND NORTHWESTERN CLARKE COUNTIES...
+
+At 536 PM CDT, severe thunderstorms were located along a line
+extending from Kinterbish to near Lisman to 5 miles southeast of
+Crandall, moving east at 50 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Butler, Lisman, Pennington and Toxey. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3230 8794 3230 8798
+      3228 8802 3218 8801 3215 8802 3214 8804
+      3211 8805 3209 8804 3206 8807 3207 8810
+      3205 8812 3201 8811 3201 8809 3199 8806
+      3193 8809 3190 8847 3231 8841
+TIME...MOT...LOC 2236Z 272DEG 42KT 3235 8826 3216 8832 3192 8846 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+046 
+WWUS54 KMOB 192220
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+520 PM CDT Sun Apr 19 2020
+
+ALC023-025-192300-
+/O.CON.KMOB.SV.W.0088.000000T0000Z-200419T2300Z/
+Choctaw AL-Clarke AL-
+520 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CDT
+FOR CHOCTAW AND NORTHWESTERN CLARKE COUNTIES...
+
+At 520 PM CDT, severe thunderstorms were located along a line
+extending from 4 miles west of Alamucha to Snell to 3 miles southeast
+of De Soto, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Butler, Lisman, Pennington and Toxey. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3230 8794 3230 8798
+      3228 8802 3218 8801 3215 8802 3214 8804
+      3211 8805 3209 8804 3206 8807 3207 8810
+      3205 8812 3201 8811 3201 8809 3199 8806
+      3193 8809 3190 8847 3231 8842
+TIME...MOT...LOC 2220Z 268DEG 46KT 3235 8854 3219 8853 3193 8868 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+037 
+WWUS54 KMOB 192206
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+506 PM CDT Sun Apr 19 2020
+
+ALC023-192215-
+/O.EXP.KMOB.TO.W.0021.000000T0000Z-200419T2215Z/
+Choctaw AL-
+506 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN CHOCTAW COUNTY WILL EXPIRE AT
+515 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+Remember, a Severe Thunderstorm Warning still remains in effect for
+6 PM CDT for Choctaw County. 
+
+LAT...LON 3231 8793 3228 8793 3228 8794 3230 8794
+      3230 8800 3228 8801 3228 8802 3226 8801
+      3219 8801 3218 8819 3228 8821 3231 8809
+TIME...MOT...LOC 2205Z 258DEG 38KT 3227 8788 
+
+$$
+
+
+
+673 
+WWUS54 KMOB 192146
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+446 PM CDT Sun Apr 19 2020
+
+ALC023-192215-
+/O.CON.KMOB.TO.W.0021.000000T0000Z-200419T2215Z/
+Choctaw AL-
+446 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 515 PM CDT FOR
+NORTHEASTERN CHOCTAW COUNTY...
+    
+At 446 PM CDT, a severe thunderstorm capable of producing a tornado 
+was located near Pennington, or 11 miles northeast of Butler, moving 
+east at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Choctaw County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3228 8794 3230 8794
+      3230 8800 3228 8801 3228 8802 3226 8801
+      3219 8801 3218 8819 3228 8821 3231 8809
+TIME...MOT...LOC 2146Z 256DEG 37KT 3223 8810 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+212 
+WWUS54 KMOB 192145
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+445 PM CDT Sun Apr 19 2020
+
+ALC041-192155-
+/O.EXP.KMOB.SV.W.0086.000000T0000Z-200419T2145Z/
+Crenshaw AL-
+445 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN CRENSHAW COUNTY
+HAS EXPIRED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been allowed to expire.
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+LAT...LON 3186 8618 3183 8618 3181 8620 3179 8620
+      3179 8636 3185 8637 3198 8630 3197 8630
+      3196 8619 3190 8618 3190 8617
+TIME...MOT...LOC 2145Z 220DEG 41KT 3209 8606 
+
+$$
+
+JLH
+
+
+
+334 
+WWUS54 KMOB 192138
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+438 PM CDT Sun Apr 19 2020
+
+ALC023-192215-
+/O.CON.KMOB.TO.W.0021.000000T0000Z-200419T2215Z/
+Choctaw AL-
+438 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 515 PM CDT FOR
+NORTHEASTERN CHOCTAW COUNTY...
+    
+At 437 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 5 miles northeast of Lisman, or 7 miles north of Butler,
+moving east at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Pennington around 450 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3228 8794 3230 8794
+      3230 8800 3228 8801 3228 8802 3226 8801
+      3218 8801 3217 8803 3215 8827 3226 8832
+      3231 8809
+TIME...MOT...LOC 2137Z 253DEG 34KT 3220 8819 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+
+
+524 
+WWUS54 KMOB 192130
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+430 PM CDT Sun Apr 19 2020
+
+ALC041-192145-
+/O.CON.KMOB.SV.W.0086.000000T0000Z-200419T2145Z/
+Crenshaw AL-
+430 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 445 PM CDT
+FOR NORTHEASTERN CRENSHAW COUNTY...
+
+At 430 PM CDT, a severe thunderstorm was located over Grady, or 6
+miles south of Meadville, moving northeast at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Petrey and Highland Home. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3186 8618 3183 8618 3181 8620 3179 8620
+      3179 8636 3185 8637 3198 8630 3197 8630
+      3196 8619 3190 8618 3190 8617
+TIME...MOT...LOC 2130Z 215DEG 48KT 3198 8616 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+JLH
+
+
+
+351 
+WWUS54 KMOB 192115
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+415 PM CDT Sun Apr 19 2020
+
+ALC013-192124-
+/O.CAN.KMOB.SV.W.0086.000000T0000Z-200419T2145Z/
+Butler AL-
+415 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN BUTLER COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+LAT...LON 3168 8645 3177 8644 3178 8645 3182 8645
+      3199 8630 3197 8630 3196 8619 3189 8617
+      3186 8618 3183 8618 3181 8620 3179 8620
+      3179 8615 3175 8615
+TIME...MOT...LOC 2114Z 220DEG 41KT 3181 8633 
+
+$$
+
+ALC041-192145-
+/O.CON.KMOB.SV.W.0086.000000T0000Z-200419T2145Z/
+Crenshaw AL-
+415 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 445 PM CDT
+FOR CENTRAL CRENSHAW COUNTY...
+
+At 414 PM CDT, a severe thunderstorm was located 5 miles north of
+Rutledge, or 7 miles northwest of Luverne, moving northeast at 45
+mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Rutledge, Petrey and Highland Home. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3168 8645 3177 8644 3178 8645 3182 8645
+      3199 8630 3197 8630 3196 8619 3189 8617
+      3186 8618 3183 8618 3181 8620 3179 8620
+      3179 8615 3175 8615
+TIME...MOT...LOC 2114Z 220DEG 41KT 3181 8633 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+JLH
+
+
+
+659 
+WWUS54 KMOB 192104
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+404 PM CDT Sun Apr 19 2020
+
+ALC041-192114-
+/O.CAN.KMOB.SV.W.0085.000000T0000Z-200419T2115Z/
+Crenshaw AL-
+404 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN CRENSHAW COUNTY
+IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+LAT...LON 3153 8616 3153 8620 3144 8619 3144 8626
+      3146 8626 3146 8628 3152 8628 3153 8629
+      3170 8615 3166 8615 3166 8616 3165 8616
+      3163 8618 3162 8618 3162 8615 3154 8614
+TIME...MOT...LOC 2102Z 222DEG 30KT 3159 8612 
+
+$$
+
+JLH
+
+
+
+364 
+WWUS54 KMOB 192055
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+355 PM CDT Sun Apr 19 2020
+
+ALC023-192115-
+/O.CON.KMOB.SV.W.0084.000000T0000Z-200419T2115Z/
+Choctaw AL-
+355 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 415 PM CDT
+FOR NORTHERN CHOCTAW COUNTY...
+
+At 354 PM CDT, a severe thunderstorm was located 5 miles northwest of
+Pennington, or 12 miles northeast of Butler, moving northeast at 40
+mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Lisman and Pennington. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3228 8794 3230 8794
+      3230 8798 3228 8802 3226 8801 3219 8801
+      3212 8821 3200 8837 3200 8846 3231 8842
+TIME...MOT...LOC 2054Z 217DEG 36KT 3225 8813 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+CGAL
+
+
+
+107 
+WWUS54 KMOB 192035
+SVSMOB
+
+Severe Weather Statement
+National Weather Service Mobile AL
+335 PM CDT Sun Apr 19 2020
+
+ALC023-192115-
+/O.CON.KMOB.SV.W.0084.000000T0000Z-200419T2115Z/
+Choctaw AL-
+335 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 415 PM CDT
+FOR NORTHERN CHOCTAW COUNTY...
+
+At 334 PM CDT, a severe thunderstorm was located near Butler, moving
+northeast at 40 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Butler, Lisman and Pennington. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3228 8794 3230 8794
+      3230 8798 3228 8802 3226 8801 3219 8801
+      3199 8819 3200 8846 3231 8842
+TIME...MOT...LOC 2034Z 210DEG 37KT 3209 8828 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+CGAL
+
+

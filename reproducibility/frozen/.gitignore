@@ -1,0 +1,34 @@
+# Local environments and generated caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+config.backup*.yaml
+*.zip
+# Restricted inputs and outputs: keep local
+/data/audio/
+/data/captions/
+/data/step3/local/
+/data/step3/reference_v1/
+/data/step3/private/*
+!/data/step3/private/blind_audit.csv
+!/data/step3/private/blind_meta.json
+!/data/step3/private/clip_audio_sha256.json
+!/data/step3/private/sample_meta.json
+!/data/step3/private/sample_plan.csv
+/annotation/*
+!/annotation/ANNOTATION_RULES.md
+**/local_only/
+**/runs/*.json
+!**/runs/manifest.json
+*.wav
+*.m4a
+*.mp3
+*.mp4
+*.safetensors

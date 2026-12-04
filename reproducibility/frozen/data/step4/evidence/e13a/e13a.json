@@ -1,0 +1,48 @@
+{
+ "note": "E13a oracle ceiling for per-entity candidate selection (uses the reference); not deployable performance; not an upper bound for occurrence-level fusion",
+ "candidates": [
+  "ab_none_fb",
+  "ab_active_only_fb"
+ ],
+ "recall_R": {
+  "gate_g2_fb_ab": {
+   "estimate": 0.8451,
+   "ci95": [
+    0.7941,
+    0.8984
+   ],
+   "boot_valid": 10000,
+   "boot_total": 10000
+  },
+  "oracle_g2_ab": {
+   "estimate": 0.8788,
+   "ci95": [
+    0.8282,
+    0.9305
+   ],
+   "boot_valid": 10000,
+   "boot_total": 10000
+  }
+ },
+ "oracle_minus_g2_recall_R": {
+  "estimate": 0.0337,
+  "ci95": [
+   0.0104,
+   0.0633
+  ],
+  "boot_valid": 10000,
+  "boot_total": 10000
+ },
+ "R_windows_unweighted": {
+  "reference_mentions": 239,
+  "g2_matched": 202,
+  "oracle_matched": 210,
+  "additional_recoverable": 8,
+  "unrecoverable_by_either": 29
+ },
+ "windows_where_oracle_exceeds_g2": 6,
+ "source_sha256": {
+  "window_policy.csv": "d39b6e1ecd1e6a421bb56cc30eb229b22d8408cc9b4b696e830a60127803483d",
+  "window_entity.csv": "6c2778156835c8b0f988e5cb164e1ead2e9730809803bbb0c41eb6a9268ab62f"
+ }
+}

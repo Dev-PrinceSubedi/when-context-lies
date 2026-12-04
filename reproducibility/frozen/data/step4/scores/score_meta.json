@@ -1,0 +1,11 @@
+{
+ "vocab_size": 3473,
+ "runs_manifest_sha256": "c163f24fa65a44fa075fa7b5326de25faf6f87c395078733dcc85572a0f9de56",
+ "reference_mentions_sha256": "eb41076840ba5deee38dfb80664636cac80596969e3089778a9d3b6b7be1277d",
+ "files": {
+  "window_entity.csv": "8ed1956fc996a50876a5be61cb49b734fd94765fbbffd44fcb21aac581461eeb",
+  "window_policy.csv": "8383f40910116df50883cf89a1844290c359da0c0795a540bc1146eebec92bde",
+  "window_entity_anycase.csv": "80e0ba39a73a9a5b5e2cb7cc91e3a797830d0a4279949a942d3f3ba8e28f0aba",
+  "window_policy_anycase.csv": "0c2a0859c5fb02da2d4f68f239cff2a6077423a96cd2ab9d79c05d7e8b7e1d75"
+ }
+}

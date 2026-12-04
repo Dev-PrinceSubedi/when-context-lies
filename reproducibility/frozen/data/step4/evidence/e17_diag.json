@@ -1,0 +1,93 @@
+{
+ "blind_file_columns": [
+  "clip_id",
+  "onset_s",
+  "heard_as",
+  "type",
+  "confidence",
+  "alternatives",
+  "boundary_cut",
+  "speaker",
+  "notes",
+  "status",
+  "source",
+  "canonical_id",
+  "canonical_name",
+  "suggested",
+  "review_action",
+  "broadcast",
+  "window_index"
+ ],
+ "blind_rows_total": 85,
+ "blind_rows_in_audit_clips": 85,
+ "audit_clips_with_blind_rows": 20,
+ "final_rows_in_audit_windows": 90,
+ "blind": {
+  "type": {
+   "other": 85
+  },
+  "confidence": {
+   "clear": 83,
+   "uncertain": 2
+  },
+  "status": {
+   "<empty>": 85
+  },
+  "source": {
+   "<empty>": 85
+  },
+  "boundary_cut": {
+   "N": 85
+  },
+  "review_action": {
+   "<empty>": 85
+  },
+  "canonical_name_present": 0,
+  "onset_placement_under_e17_rule": {
+   "inside": 79,
+   "near edge": 6
+  },
+  "e17_conversion_outcome": {
+   "non-primary type": 85
+  }
+ },
+ "final": {
+  "type": {
+   "other": 45,
+   "county": 4,
+   "place": 37,
+   "road": 3,
+   "region": 1
+  },
+  "confidence": {
+   "clear": 86,
+   "uncertain": 4
+  },
+  "status": {
+   "accept": 49,
+   "correct": 37,
+   "uncertain": 4
+  },
+  "source": {
+   "blind+parakeet+youtube": 59,
+   "parakeet+youtube": 7,
+   "blind+parakeet": 7,
+   "blind+youtube": 6,
+   "blind": 7,
+   "parakeet": 2,
+   "youtube": 2
+  },
+  "boundary_cut": {
+   "N": 79,
+   "<empty>": 11
+  },
+  "review_action": {
+   "<empty>": 90
+  },
+  "canonical_name_present": 42,
+  "onset_placement": {
+   "inside": 83,
+   "near edge": 7
+  }
+ }
+}

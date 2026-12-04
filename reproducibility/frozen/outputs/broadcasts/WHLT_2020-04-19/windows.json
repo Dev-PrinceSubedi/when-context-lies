@@ -1,0 +1,38 @@
+[
+  {
+    "start": "2020-04-19T23:08:44.500000+00:00",
+    "end": "2020-04-20T01:42:44.500000+00:00",
+    "minutes": 154.0,
+    "pairs": [
+      "accumulate|history_superset",
+      "accumulate|recency_decay",
+      "active_only|accumulate",
+      "active_only|history_superset",
+      "active_only|recency_decay",
+      "recency_decay|history_superset"
+    ],
+    "events": [
+      "KJAN.SV.W.0170.2020",
+      "KJAN.SV.W.0171.2020",
+      "KJAN.SV.W.0172.2020",
+      "KJAN.SV.W.0173.2020",
+      "KJAN.SV.W.0174.2020",
+      "KJAN.SV.W.0175.2020",
+      "KJAN.TO.W.0043.2020",
+      "KJAN.TO.W.0044.2020",
+      "KLIX.SV.W.0031.2020",
+      "KLIX.SV.W.0032.2020",
+      "KLIX.SV.W.0033.2020",
+      "KLIX.SV.W.0034.2020",
+      "KLIX.SV.W.0035.2020",
+      "KLIX.TO.W.0007.2020",
+      "KLIX.TO.W.0008.2020",
+      "KMOB.SV.W.0088.2020",
+      "KMOB.SV.W.0089.2020",
+      "KMOB.TO.W.0022.2020",
+      "KMOB.TO.W.0023.2020",
+      "KMOB.TO.W.0024.2020",
+      "KMOB.TO.W.0025.2020"
+    ]
+  }
+]

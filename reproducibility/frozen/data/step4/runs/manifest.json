@@ -1,0 +1,37 @@
+{
+ "provenance_sha256": "2ae322b65d458e65402c20389e708c4ff54c9ba501b8746b82c8dd285c521786",
+ "decodes_new": 1304,
+ "decodes_cached": 86,
+ "check_failures": [],
+ "files": {
+  "none.jsonl": {
+   "rows": 120,
+   "sha256": "2de18af6a331600d364133cfa441911eadf71bea51c966e6e88f815c6a6fcf2b"
+  },
+  "active_only.jsonl": {
+   "rows": 120,
+   "sha256": "50f25541da497972702061efde85e836e309c67509aa7992106d0df62e14b0ac"
+  },
+  "accumulate_60m.jsonl": {
+   "rows": 120,
+   "sha256": "92e7c6f611e3a8d0087c12d605fff4c91eace799bb52bbdd318ab6ec7a99bf3c"
+  },
+  "recency_15m.jsonl": {
+   "rows": 120,
+   "sha256": "4a90e70c846b561c94fd8a1d6f4e8933dd0c4728dd2a17fe1062564bec25a8a1"
+  },
+  "delayed_5m.jsonl": {
+   "rows": 120,
+   "sha256": "08c5fb2dd26c0d5b506267793dc2c02b490e7f71d0c2330a76903f015c5f5cbd"
+  },
+  "delayed_15m.jsonl": {
+   "rows": 120,
+   "sha256": "f1f76a2b1c530ffcd950b819e38862aa770f1717a2de7860e8f392e6cc7c091d"
+  },
+  "history_aware.jsonl": {
+   "rows": 670,
+   "sha256": "ca02fedd35fdd94e82bc6d70664b3fa7ff2c789971fc039ec504738362a67e78"
+  }
+ },
+ "freeze_sha256": "b74e3907c19e41dcab1efb14d61ef2ad8b609b5733fd5caa7e434c57adf58c04"
+}

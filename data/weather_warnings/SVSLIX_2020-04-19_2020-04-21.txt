@@ -1,0 +1,2372 @@
+
+395 
+WWUS54 KLIX 200436
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1136 PM CDT Sun Apr 19 2020
+
+LAC103-MSC045-200445-
+/O.EXP.KLIX.SV.W.0041.000000T0000Z-200420T0430Z/
+St. Tammany LA-Hancock MS-
+1136 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN ST. TAMMANY
+PARISH IN SOUTHEASTERN LOUISIANA AND SOUTHERN HANCOCK COUNTIES HAS
+EXPIRED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been allowed to expire.
+
+LAT...LON 3025 8942 3023 8942 3021 8944 3018 8975
+      3021 8978 3023 8985 3033 8987 3042 8939
+      3037 8935 3034 8938 3034 8934 3032 8932
+TIME...MOT...LOC 0435Z 258DEG 29KT 3034 8939 
+
+$$
+
+
+
+538 
+WWUS54 KLIX 200432
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1132 PM CDT Sun Apr 19 2020
+
+MSC059-200442-
+/O.CAN.KLIX.SV.W.0039.000000T0000Z-200420T0445Z/
+Jackson MS-
+1132 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHERN JACKSON COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southern
+Mississippi.
+
+LAT...LON 3036 8845 3033 8845 3032 8850 3034 8851
+      3034 8857 3037 8858 3034 8873 3037 8878
+      3037 8883 3038 8878 3043 8884 3043 8887
+      3046 8887 3056 8860 3061 8842 3035 8840
+TIME...MOT...LOC 0432Z 286DEG 34KT 3047 8814 
+
+$$
+
+
+
+041 
+WWUS54 KLIX 200415
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1115 PM CDT Sun Apr 19 2020
+
+MSC045-047-200425-
+/O.CAN.KLIX.SV.W.0040.000000T0000Z-200420T0445Z/
+Harrison MS-Hancock MS-
+1115 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHERN HARRISON AND EAST
+CENTRAL HANCOCK COUNTIES IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southern and
+southeastern Mississippi.
+
+LAT...LON 3038 8907 3030 8927 3031 8929 3036 8928
+      3037 8935 3034 8938 3034 8934 3032 8932
+      3027 8939 3037 8939 3055 8889 3043 8888
+      3043 8899 3042 8901 3042 8891 3039 8887
+TIME...MOT...LOC 0413Z 290DEG 34KT 3032 8892 
+
+$$
+
+
+
+924 
+WWUS54 KLIX 200410
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1110 PM CDT Sun Apr 19 2020
+
+LAC103-MSC045-200430-
+/O.CON.KLIX.SV.W.0041.000000T0000Z-200420T0430Z/
+St. Tammany LA-Hancock MS-
+1110 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1130 PM CDT
+FOR SOUTHEASTERN ST. TAMMANY PARISH IN SOUTHEASTERN LOUISIANA AND
+SOUTHERN HANCOCK COUNTIES...
+
+At 1110 PM CDT, a severe thunderstorm was located near Pearlington,
+or 9 miles east of Slidell, moving east at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Slidell, Bay St. Louis, Waveland, Diamondhead, Pearlington, Shoreline
+Park and Kiln.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3025 8942 3023 8942 3021 8944 3018 8975
+      3021 8978 3023 8985 3033 8987 3042 8939
+      3037 8935 3034 8938 3034 8934 3032 8932
+TIME...MOT...LOC 0410Z 258DEG 29KT 3030 8962 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+GP
+
+
+
+012 
+WWUS54 KLIX 200404
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1104 PM CDT Sun Apr 19 2020
+
+MSC059-200445-
+/O.CON.KLIX.SV.W.0039.000000T0000Z-200420T0445Z/
+Jackson MS-
+1104 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1145 PM CDT
+FOR SOUTHERN JACKSON COUNTY...
+
+At 1104 PM CDT, a severe thunderstorm was located near Big Point, or
+7 miles northwest of Grand Bay, moving southeast at 45 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Ocean Springs, Moss Point, Escatawpa, St. Martin, Gautier, Helena,
+Gulf Hills, Big Point, Gulf Park Estates, Hickory Hills, Vancleave
+and Latimer.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3036 8845 3033 8845 3032 8850 3034 8851
+      3034 8857 3037 8858 3034 8873 3037 8878
+      3037 8883 3038 8878 3043 8884 3043 8887
+      3046 8887 3056 8860 3061 8842 3035 8840
+TIME...MOT...LOC 0404Z 301DEG 38KT 3054 8844 
+
+TORNADO...POSSIBLE
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+877 
+WWUS54 KLIX 200354 RRA
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1054 PM CDT Sun Apr 19 2020
+
+MSC045-047-200445-
+/O.CON.KLIX.SV.W.0040.000000T0000Z-200420T0445Z/
+Harrison MS-Hancock MS-
+1054 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1145 PM CDT
+FOR SOUTHERN HARRISON AND EAST CENTRAL HANCOCK COUNTIES...
+
+At 1054 PM CDT, a severe thunderstorm was located over Long Beach,
+moving southeast at 30 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Gulfport, Biloxi, Long Beach, Bay St. Louis, Waveland, Diamondhead,
+St. Martin, D'iberville, Shoreline Park and Gulfport Airport.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southern and
+southeastern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3038 8907 3030 8927 3031 8929 3036 8928
+      3037 8935 3034 8938 3034 8934 3032 8932
+      3027 8939 3037 8939 3055 8889 3043 8888
+      3043 8899 3042 8901 3042 8891 3039 8887
+TIME...MOT...LOC 0354Z 295DEG 26KT 3039 8914 
+
+TORNADO...POSSIBLE
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+CAB
+
+
+
+531 
+WWUS54 KLIX 200354
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1054 PM CDT Sun Apr 19 2020
+
+MSC059-200445-
+/O.CON.KLIX.SV.W.0039.000000T0000Z-200420T0445Z/
+Jackson MS-
+1054 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1145 PM CDT
+FOR JACKSON COUNTY...
+
+At 1053 PM CDT, a severe thunderstorm was located over Wade, or 10
+miles north of Escatawpa, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Ocean Springs, Moss Point, St. Martin, Escatawpa, Gautier, Wade,
+Latimer, Big Point, Helena, Gulf Hills, Hurley, Vancleave, Gulf Park
+Estates and Hickory Hills.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3036 8845 3033 8845 3032 8850 3034 8851
+      3034 8857 3037 8858 3034 8873 3037 8878
+      3037 8883 3038 8878 3043 8884 3043 8887
+      3055 8887 3066 8862 3072 8842 3035 8840
+TIME...MOT...LOC 0353Z 284DEG 41KT 3065 8853 
+
+TORNADO...POSSIBLE
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+229 
+WWUS54 KLIX 200317
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1017 PM CDT Sun Apr 19 2020
+
+LAC103-MSC045-109-200345-
+/O.CON.KLIX.SV.W.0038.000000T0000Z-200420T0345Z/
+St. Tammany LA-Hancock MS-Pearl River MS-
+1017 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1045 PM CDT
+FOR CENTRAL ST. TAMMANY PARISH...WEST CENTRAL HANCOCK AND
+SOUTHWESTERN PEARL RIVER COUNTIES...
+
+At 1015 PM CDT, a severe thunderstorm was located 7 miles east of
+Madisonville, or 8 miles south of Covington, moving east at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Slidell, Picayune, Covington, Pearl River, Abita Springs, Lacombe,
+Mcneil and Slidell Airport.
+
+Watching a small area near Mandeville that could have some enhanced 
+winds.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3072 8961 3044 8951 3027 8994 3026 8995
+      3026 8998 3030 8999 3032 9003 3035 9007
+      3046 9012
+TIME...MOT...LOC 0315Z 278DEG 29KT 3036 9006 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+138 
+WWUS54 KLIX 200304
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1004 PM CDT Sun Apr 19 2020
+
+MSC109-200313-
+/O.CAN.KLIX.TO.W.0009.000000T0000Z-200420T0315Z/
+Pearl River MS-
+1004 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN PEARL RIVER COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 400 AM CDT for southern and
+southeastern Mississippi.
+
+LAT...LON 3055 8934 3058 8954 3064 8954 3065 8952
+      3065 8934
+TIME...MOT...LOC 0303Z 292DEG 36KT 3063 8943 
+
+$$
+
+MSC045-200315-
+/O.CON.KLIX.TO.W.0009.000000T0000Z-200420T0315Z/
+Hancock MS-
+1004 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR
+NORTHEASTERN HANCOCK COUNTY...
+    
+At 1003 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 12 miles east of Mcneil, or 15 miles southeast of
+Poplarville, moving southeast at 40 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Hancock County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3055 8934 3058 8954 3064 8954 3065 8952
+      3065 8934
+TIME...MOT...LOC 0303Z 292DEG 36KT 3063 8943 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+CAB
+
+
+
+565 
+WWUS54 KLIX 200258
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+958 PM CDT Sun Apr 19 2020
+
+MSC045-109-200315-
+/O.CON.KLIX.TO.W.0009.000000T0000Z-200420T0315Z/
+Hancock MS-Pearl River MS-
+958 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR
+NORTHEASTERN HANCOCK AND SOUTHEASTERN PEARL RIVER COUNTIES...
+    
+At 958 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 8 miles east of Mcneil, or 13 miles south of Poplarville,
+moving east at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Hancock and southeastern Pearl River Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3055 8934 3060 8966 3070 8951 3074 8934
+TIME...MOT...LOC 0258Z 285DEG 38KT 3065 8950 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+CAB
+
+
+
+268 
+WWUS54 KLIX 200257
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+957 PM CDT Sun Apr 19 2020
+
+LAC063-103-105-200315-
+/O.CON.KLIX.SV.W.0037.000000T0000Z-200420T0315Z/
+St. Tammany LA-Livingston LA-Tangipahoa LA-
+957 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT
+FOR NORTHWESTERN ST. TAMMANY...SOUTHEASTERN LIVINGSTON AND SOUTHERN
+TANGIPAHOA PARISHES...
+
+At 956 PM CDT, a severe thunderstorm was located near Robert, or 9
+miles southeast of Hammond, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Hammond, Covington, Ponchatoula, Albany, Madisonville, Folsom,
+Springfield, Natalbany, Robert and Killian.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southeastern
+Louisiana.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3039 9001 3036 9011 3039 9021 3032 9028
+      3029 9041 3032 9043 3034 9049 3030 9054
+      3030 9056 3024 9059 3023 9063 3045 9070
+      3068 9020
+TIME...MOT...LOC 0256Z 258DEG 36KT 3041 9033 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+GP
+
+
+
+789 
+WWUS54 KLIX 200256
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+956 PM CDT Sun Apr 19 2020
+
+MSC045-109-200315-
+/O.CON.KLIX.TO.W.0009.000000T0000Z-200420T0315Z/
+Hancock MS-Pearl River MS-
+956 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR
+NORTHEASTERN HANCOCK AND SOUTHERN PEARL RIVER COUNTIES...
+    
+At 956 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Mcneil, or 11 miles south of Poplarville, moving
+east at 45 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Hancock and southern Pearl River Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3055 8934 3061 8974 3072 8952 3077 8934
+TIME...MOT...LOC 0256Z 277DEG 40KT 3067 8953 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+CAB
+
+
+
+169 
+WWUS54 KLIX 200253
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+953 PM CDT Sun Apr 19 2020
+
+MSC045-109-200315-
+/O.CON.KLIX.TO.W.0009.000000T0000Z-200420T0315Z/
+Hancock MS-Pearl River MS-
+953 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1015 PM CDT FOR
+NORTHEASTERN HANCOCK AND SOUTHERN PEARL RIVER COUNTIES...
+    
+At 953 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Mcneil, or 11 miles south of Poplarville, moving
+east at 50 mph.
+
+HAZARD...Tornado.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Mcneil.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3055 8934 3061 8974 3073 8959 3079 8934
+TIME...MOT...LOC 0253Z 273DEG 45KT 3068 8953 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+CAB
+
+
+
+072 
+WWUS54 KLIX 200035
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+735 PM CDT Sun Apr 19 2020
+
+MSC157-200045-
+/O.CAN.KLIX.SV.W.0035.000000T0000Z-200420T0100Z/
+Wilkinson MS-
+735 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN WILKINSON COUNTY
+IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for southern
+Mississippi.
+
+LAT...LON 3134 9114 3132 9112 3132 9110 3128 9106
+      3111 9106 3106 9150 3111 9155 3135 9116
+TIME...MOT...LOC 0033Z 241DEG 60KT 3120 9126 
+
+$$
+
+24/RR
+
+
+
+723 
+WWUS54 KLIX 200017
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+717 PM CDT Sun Apr 19 2020
+
+MSC147-200027-
+/O.CAN.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Walthall MS-
+717 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN WALTHALL COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Louisiana...and southern Mississippi.
+
+LAT...LON 3113 9000 3113 8994 3107 8992 3107 8984
+      3100 8984 3100 9000
+TIME...MOT...LOC 0015Z 266DEG 43KT 3108 8984 
+
+$$
+
+CAB
+
+
+
+770 
+WWUS54 KLIX 200012
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+712 PM CDT Sun Apr 19 2020
+
+MSC147-200045-
+/O.CON.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Walthall MS-
+712 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CDT FOR
+SOUTHEASTERN WALTHALL COUNTY...
+    
+At 712 PM CDT, a confirmed tornado was located near Dexter, or 7
+miles northwest of Sandy Hook, moving east at 50 mph.
+
+HAZARD...Damaging tornado and golf ball size hail.
+
+SOURCE...Emergency management confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+southeastern Walthall County.
+
+There are reports of damage in Walthall with numerous trees down and 
+on houses.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a tornado is on the ground. TAKE COVER NOW! Move to an
+interior room on the lowest floor of a sturdy building. Avoid
+windows. If you are outdoors, in a mobile home, or in a vehicle, move
+to the closest substantial shelter and protect yourself from flying
+debris.
+
+&&
+
+LAT...LON 3113 9000 3113 8994 3107 8992 3107 8984
+      3100 8984 3100 9000
+TIME...MOT...LOC 0012Z 266DEG 43KT 3108 8991 
+
+TORNADO...OBSERVED
+HAIL...1.75IN
+
+$$
+
+CAB
+
+
+
+259 
+WWUS54 KLIX 200008
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+708 PM CDT Sun Apr 19 2020
+
+MSC147-200045-
+/O.CON.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Walthall MS-
+708 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CDT FOR
+SOUTHEASTERN WALTHALL COUNTY...
+    
+At 708 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Dexter, or 7 miles south of Kokomo, moving east at
+50 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+southeastern Walthall County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3113 9000 3113 8994 3107 8992 3107 8984
+      3100 8984 3100 9006 3116 9006 3117 9000
+TIME...MOT...LOC 0008Z 263DEG 43KT 3109 8997 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+CAB
+
+
+
+744 
+WWUS54 KLIX 200005
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+705 PM CDT Sun Apr 19 2020
+
+MSC147-200045-
+/O.CON.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Walthall MS-
+705 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CDT FOR
+SOUTHEASTERN WALTHALL COUNTY...
+    
+At 705 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Dexter, or 8 miles south of Kokomo, moving east at
+50 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+southeastern Walthall County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3113 9000 3113 8994 3107 8992 3107 8984
+      3100 8984 3100 9016 3115 9015 3117 9000
+TIME...MOT...LOC 0005Z 263DEG 42KT 3108 9003 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+CAB
+
+
+
+180 
+WWUS54 KLIX 200001
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+701 PM CDT Sun Apr 19 2020
+
+LAC117-200010-
+/O.CAN.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Washington LA-
+701 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN WASHINGTON PARISH IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until midnight CDT for southeastern
+Louisiana...and southern Mississippi.
+
+LAT...LON 3113 9000 3113 8994 3107 8992 3107 8984
+      3100 8984 3100 9016 3115 9015 3117 9000
+TIME...MOT...LOC 0000Z 265DEG 45KT 3107 9007 
+
+$$
+
+MSC147-200045-
+/O.CON.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Walthall MS-
+701 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CDT FOR
+SOUTHEASTERN WALTHALL COUNTY...
+    
+At 700 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Dexter, or 9 miles southwest of Kokomo, moving east
+at 50 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Dexter around 705 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3113 9000 3113 8994 3107 8992 3107 8984
+      3100 8984 3100 9016 3115 9015 3117 9000
+TIME...MOT...LOC 0000Z 265DEG 45KT 3107 9007 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+
+
+862 
+WWUS54 KLIX 192357
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+657 PM CDT Sun Apr 19 2020
+
+LAC117-MSC147-200045-
+/O.CON.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Washington LA-Walthall MS-
+657 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CDT FOR
+NORTHEASTERN WASHINGTON PARISH IN SOUTHEASTERN LOUISIANA AND SOUTHERN
+WALTHALL COUNTIES...
+    
+At 657 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Tylertown, or 10 miles southwest of Kokomo, moving
+east at 55 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Dexter around 705 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Angie.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3114 9000 3113 8994 3107 8992 3107 8984
+      3100 8983 3100 8973 3097 8973 3094 8976
+      3100 9022 3114 9020 3117 9000
+TIME...MOT...LOC 2357Z 259DEG 47KT 3109 9011 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+CAB
+
+
+
+212 
+WWUS54 KLIX 192353
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+653 PM CDT Sun Apr 19 2020
+
+LAC117-MSC147-200045-
+/O.CON.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Washington LA-Walthall MS-
+653 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CDT FOR
+NORTHEASTERN WASHINGTON PARISH IN SOUTHEASTERN LOUISIANA AND SOUTHERN
+WALTHALL COUNTIES...
+    
+At 653 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Tylertown, or 12 miles southwest of Kokomo, moving
+east at 60 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Dexter around 705 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Angie.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3114 9000 3113 8994 3107 8992 3107 8984
+      3100 8983 3100 8973 3097 8973 3094 8976
+      3100 9026 3114 9026 3117 9000
+TIME...MOT...LOC 2353Z 258DEG 50KT 3109 9018 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+CAB
+
+
+
+876 
+WWUS54 KLIX 192351
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+651 PM CDT Sun Apr 19 2020
+
+MSC113-200001-
+/O.EXP.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+Pike MS-
+651 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR SOUTH CENTRAL PIKE COUNTY WILL EXPIRE AT
+700 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+LAT...LON 3118 9034 3100 9035 3100 9046 3108 9043
+      3112 9041
+TIME...MOT...LOC 2351Z 249DEG 43KT 3109 9026 
+
+$$
+
+
+
+077 
+WWUS54 KLIX 192350
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+650 PM CDT Sun Apr 19 2020
+
+MSC113-200000-
+/O.CAN.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Pike MS-
+650 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN PIKE COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southern
+Mississippi.
+
+LAT...LON 3114 9000 3113 8994 3107 8992 3107 8984
+      3100 8983 3100 8973 3097 8973 3094 8976
+      3092 8975 3091 8976 3089 8976 3099 9026
+      3114 9026 3117 9000
+TIME...MOT...LOC 2350Z 263DEG 46KT 3105 9022 
+
+$$
+
+LAC117-MSC147-200045-
+/O.CON.KLIX.TO.W.0008.000000T0000Z-200420T0045Z/
+Washington LA-Walthall MS-
+650 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CDT FOR
+NORTHEASTERN WASHINGTON PARISH IN SOUTHEASTERN LOUISIANA AND SOUTHERN
+WALTHALL COUNTIES...
+    
+At 650 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Tylertown, or 14 miles north of Franklinton, moving
+east at 55 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Tylertown around 655 PM CDT.
+  Dexter around 705 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Angie.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3114 9000 3113 8994 3107 8992 3107 8984
+      3100 8983 3100 8973 3097 8973 3094 8976
+      3092 8975 3091 8976 3089 8976 3099 9026
+      3114 9026 3117 9000
+TIME...MOT...LOC 2350Z 263DEG 46KT 3105 9022 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+
+
+499 
+WWUS54 KLIX 192347
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+647 PM CDT Sun Apr 19 2020
+
+LAC105-192356-
+/O.CAN.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+Tangipahoa LA-
+647 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHWESTERN TANGIPAHOA PARISH IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+LAT...LON 3118 9034 3100 9035 3100 9046 3108 9043
+      3112 9041
+TIME...MOT...LOC 2346Z 249DEG 43KT 3107 9031 
+
+$$
+
+MSC113-200000-
+/O.CON.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+Pike MS-
+647 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 700 PM CDT FOR SOUTH
+CENTRAL PIKE COUNTY...
+    
+At 646 PM CDT, a severe thunderstorm capable of producing a tornado
+was located 7 miles north of Mount Herman, or 15 miles southeast of
+Mccomb, moving east at 50 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+south central Pike County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3118 9034 3100 9035 3100 9046 3108 9043
+      3112 9041
+TIME...MOT...LOC 2346Z 249DEG 43KT 3107 9031 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+
+
+168 
+WWUS54 KLIX 192335
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+635 PM CDT Sun Apr 19 2020
+
+LAC037-091-MSC005-192345-
+/O.EXP.KLIX.SV.W.0033.000000T0000Z-200419T2345Z/
+St. Helena LA-East Feliciana LA-Amite MS-
+635 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHERN ST. HELENA...
+NORTHEASTERN EAST FELICIANA PARISHES IN SOUTHEASTERN LOUISIANA AND
+SOUTHERN AMITE COUNTIES WILL EXPIRE AT 645 PM CDT...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+LAT...LON 3126 9055 3100 9056 3100 9057 3080 9057
+      3089 9108 3100 9106 3104 9106
+TIME...MOT...LOC 2335Z 243DEG 41KT 3116 9051 
+
+$$
+
+
+
+507 
+WWUS54 KLIX 192333
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+633 PM CDT Sun Apr 19 2020
+
+LAC091-MSC005-192343-
+/O.CAN.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+St. Helena LA-Amite MS-
+633 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN ST. HELENA PARISH IN
+SOUTHEASTERN LOUISIANA AND SOUTHEASTERN AMITE COUNTIES IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+LAT...LON 3118 9034 3091 9035 3096 9057 3100 9056
+      3100 9055 3106 9055 3110 9054
+TIME...MOT...LOC 2333Z 265DEG 41KT 3101 9049 
+
+$$
+
+LAC105-MSC113-200000-
+/O.CON.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+Tangipahoa LA-Pike MS-
+633 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 700 PM CDT FOR
+NORTHWESTERN TANGIPAHOA PARISH IN SOUTHEASTERN LOUISIANA AND
+SOUTHWESTERN PIKE COUNTIES...
+    
+At 633 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Osyka, or 16 miles northeast of Greensburg, moving
+east at 45 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northwestern Tangipahoa Parish in southeastern Louisiana and
+southwestern Pike Counties.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3118 9034 3091 9035 3096 9057 3100 9056
+      3100 9055 3106 9055 3110 9054
+TIME...MOT...LOC 2333Z 265DEG 41KT 3101 9049 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+
+
+344 
+WWUS54 KLIX 192330
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+630 PM CDT Sun Apr 19 2020
+
+LAC091-105-MSC005-113-200000-
+/O.CON.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+St. Helena LA-Tangipahoa LA-Pike MS-Amite MS-
+630 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 700 PM CDT FOR
+NORTHEASTERN ST. HELENA AND NORTHWESTERN TANGIPAHOA PARISHES...
+SOUTHERN PIKE AND SOUTHEASTERN AMITE COUNTIES...
+    
+At 630 PM CDT, a severe thunderstorm capable of producing a tornado
+was located near Osyka, or 14 miles northeast of Greensburg, moving
+east at 45 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern St. Helena and northwestern Tangipahoa Parishes,
+southern Pike and southeastern Amite Counties, including the
+following locations... Mccomb Airport.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3091 9035 3097 9070 3108 9068 3125 9033
+TIME...MOT...LOC 2330Z 265DEG 41KT 3100 9053 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+
+
+859 
+WWUS54 KLIX 192321
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+621 PM CDT Sun Apr 19 2020
+
+MSC005-192330-
+/O.CON.KLIX.SV.W.0034.000000T0000Z-200419T2330Z/
+Amite MS-
+621 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR NORTHEASTERN AMITE COUNTY...
+
+At 621 PM CDT, a severe thunderstorm was located over Smithdale, or
+12 miles northwest of Mccomb, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Smithdale.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3126 9055 3117 9076 3135 9076 3135 9055
+TIME...MOT...LOC 2321Z 259DEG 35KT 3133 9067 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+
+
+954 
+WWUS54 KLIX 192318
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+618 PM CDT Sun Apr 19 2020
+
+LAC037-192327-
+/O.CAN.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+East Feliciana LA-
+618 PM CDT Sun Apr 19 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN EAST FELICIANA PARISH IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+LAT...LON 3091 9035 3096 9084 3108 9075 3125 9033
+TIME...MOT...LOC 2317Z 254DEG 44KT 3103 9069 
+
+$$
+
+LAC091-105-MSC005-113-200000-
+/O.CON.KLIX.TO.W.0007.000000T0000Z-200420T0000Z/
+St. Helena LA-Tangipahoa LA-Pike MS-Amite MS-
+618 PM CDT Sun Apr 19 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 700 PM CDT FOR
+NORTHEASTERN ST. HELENA AND NORTHWESTERN TANGIPAHOA PARISHES...
+SOUTHERN PIKE AND SOUTHEASTERN AMITE COUNTIES...
+    
+At 617 PM CDT, a severe thunderstorm capable of producing a tornado
+was located over Gillsberg, or 11 miles southeast of Liberty, moving
+east at 50 mph.
+
+HAZARD...Tornado and golf ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Kentwood around 630 PM CDT.
+  Magnolia and Osyka around 635 PM CDT.
+
+Other locations impacted by this tornadic thunderstorm include Mccomb
+Airport.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to an interior room on the lowest floor of a
+sturdy building. Avoid windows. If you are outdoors, in a mobile
+home, or in a vehicle, move to the closest substantial shelter and
+protect yourself from flying debris.
+
+&&
+
+LAT...LON 3091 9035 3096 9084 3108 9075 3125 9033
+TIME...MOT...LOC 2317Z 254DEG 44KT 3103 9069 
+
+TORNADO...RADAR INDICATED
+HAIL...1.75IN
+
+$$
+
+
+
+974 
+WWUS54 KLIX 192257
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+557 PM CDT Sun Apr 19 2020
+
+LAC037-091-MSC005-192345-
+/O.CON.KLIX.SV.W.0033.000000T0000Z-200419T2345Z/
+St. Helena LA-East Feliciana LA-Amite MS-
+557 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 645 PM CDT
+FOR NORTHERN ST. HELENA...NORTHEASTERN EAST FELICIANA PARISHES IN
+SOUTHEASTERN LOUISIANA AND SOUTHERN AMITE COUNTIES...
+
+At 556 PM CDT, a severe thunderstorm was located over Felps, or 8
+miles northeast of Clinton, moving northeast at 45 mph.
+
+HAZARD...Two inch hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Liberty, Greensburg, Felps, Darlington, Gillsberg and Easleyville. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3126 9055 3100 9056 3100 9057 3080 9057
+      3089 9108 3100 9106 3104 9106
+TIME...MOT...LOC 2256Z 245DEG 39KT 3097 9095 
+
+TORNADO...POSSIBLE
+HAIL...2.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+532 
+WWUS54 KLIX 192253
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+553 PM CDT Sun Apr 19 2020
+
+MSC005-192330-
+/O.CON.KLIX.SV.W.0034.000000T0000Z-200419T2330Z/
+Amite MS-
+553 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CDT
+FOR NORTHERN AMITE COUNTY...
+
+At 553 PM CDT, a severe thunderstorm was located 8 miles northeast of
+Gloster, or 14 miles northwest of Liberty, moving east at 50 mph.
+
+HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Liberty, Centreville, Gloster, Smithdale and Crosby. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3126 9055 3104 9106 3128 9106 3132 9109
+      3133 9106 3133 9103 3135 9102 3133 9099
+      3135 9098 3135 9055
+TIME...MOT...LOC 2253Z 248DEG 46KT 3131 9096 
+
+TORNADO...POSSIBLE
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+156 
+WWUS54 KLIX 192251
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+551 PM CDT Sun Apr 19 2020
+
+LAC037-091-MSC005-192345-
+/O.CON.KLIX.SV.W.0033.000000T0000Z-200419T2345Z/
+St. Helena LA-East Feliciana LA-Amite MS-
+551 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 645 PM CDT
+FOR NORTHERN ST. HELENA...NORTHEASTERN EAST FELICIANA PARISHES IN
+SOUTHEASTERN LOUISIANA AND SOUTHERN AMITE COUNTIES...
+
+At 551 PM CDT, a severe thunderstorm was located near Felps, or near
+Clinton, moving east at 45 mph.
+
+HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Clinton, Liberty, Greensburg, Wilson, Norwood, Felps, Darlington,
+Gillsberg and Easleyville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3126 9055 3100 9056 3100 9057 3080 9057
+      3087 9116 3099 9111 3100 9106 3104 9106
+TIME...MOT...LOC 2251Z 247DEG 41KT 3096 9101 
+
+TORNADO...POSSIBLE
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+316 
+WWUS54 KLIX 192244
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+544 PM CDT Sun Apr 19 2020
+
+LAC125-192254-
+/O.CAN.KLIX.SV.W.0031.000000T0000Z-200419T2300Z/
+West Feliciana LA-
+544 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EASTERN WEST FELICIANA PARISH
+IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana.
+
+LAT...LON 3096 9151 3099 9118 3096 9120 3094 9119
+      3071 9131 3070 9132 3071 9135 3076 9137
+      3076 9139 3084 9146
+TIME...MOT...LOC 2243Z 228DEG 52KT 3106 9109 
+
+$$
+
+
+
+139 
+WWUS54 KLIX 192232
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+532 PM CDT Sun Apr 19 2020
+
+MSC157-192300-
+/O.CON.KLIX.SV.W.0032.000000T0000Z-200419T2300Z/
+Wilkinson MS-
+532 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CDT
+FOR EASTERN WILKINSON COUNTY...
+
+At 532 PM CDT, a severe thunderstorm was located 8 miles northeast of
+Woodville, or 24 miles west of Liberty, moving northeast at 50 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Centreville, Woodville and Crosby. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3100 9106 3110 9143 3123 9139 3136 9129
+      3137 9122 3135 9121 3132 9110 3128 9106
+TIME...MOT...LOC 2232Z 242DEG 42KT 3121 9122 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+
+
+760 
+WWUS54 KLIX 192231
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+531 PM CDT Sun Apr 19 2020
+
+LAC077-192241-
+/O.CAN.KLIX.SV.W.0031.000000T0000Z-200419T2300Z/
+Pointe Coupee LA-
+531 PM CDT Sun Apr 19 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN POINTE COUPEE
+PARISH IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana.
+
+LAT...LON 3096 9151 3099 9118 3096 9120 3094 9119
+      3071 9131 3070 9132 3071 9135 3076 9137
+      3076 9139 3084 9146
+TIME...MOT...LOC 2231Z 228DEG 52KT 3093 9126 
+
+$$
+
+LAC125-192300-
+/O.CON.KLIX.SV.W.0031.000000T0000Z-200419T2300Z/
+West Feliciana LA-
+531 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CDT
+FOR EASTERN WEST FELICIANA PARISH...
+
+At 531 PM CDT, a severe thunderstorm was located over Spillman, or 7
+miles northwest of Jackson, moving northeast at 60 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+St. Francisville, Wakefield and Spillman. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3096 9151 3099 9118 3096 9120 3094 9119
+      3071 9131 3070 9132 3071 9135 3076 9137
+      3076 9139 3084 9146
+TIME...MOT...LOC 2231Z 228DEG 52KT 3093 9126 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+
+
+536 
+WWUS54 KLIX 192223
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+523 PM CDT Sun Apr 19 2020
+
+MSC157-192300-
+/O.CON.KLIX.SV.W.0032.000000T0000Z-200419T2300Z/
+Wilkinson MS-
+523 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CDT
+FOR WILKINSON COUNTY...
+
+At 523 PM CDT, a severe thunderstorm was located near Woodville, or
+24 miles north of Jackson, moving northeast at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Centreville, Woodville and Crosby. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3100 9106 3110 9143 3120 9147 3136 9129
+      3137 9122 3135 9121 3132 9110 3128 9106
+TIME...MOT...LOC 2223Z 238DEG 47KT 3118 9128 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+682 
+WWUS54 KLIX 192222
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+522 PM CDT Sun Apr 19 2020
+
+LAC077-125-192300-
+/O.CON.KLIX.SV.W.0031.000000T0000Z-200419T2300Z/
+West Feliciana LA-Pointe Coupee LA-
+522 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CDT
+FOR WEST FELICIANA AND NORTHEASTERN POINTE COUPEE PARISHES...
+
+At 522 PM CDT, a severe thunderstorm was located near St.
+Francisville, moving northeast at 50 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+St. Francisville, Wakefield and Spillman. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3096 9151 3099 9118 3098 9118 3096 9120
+      3094 9119 3071 9130 3070 9132 3075 9158
+TIME...MOT...LOC 2222Z 238DEG 42KT 3084 9138 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+
+
+224 
+WWUS54 KLIX 192204
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+504 PM CDT Sun Apr 19 2020
+
+LAC077-125-192300-
+/O.CON.KLIX.SV.W.0031.000000T0000Z-200419T2300Z/
+West Feliciana LA-Pointe Coupee LA-
+504 PM CDT Sun Apr 19 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CDT
+FOR WEST FELICIANA AND CENTRAL POINTE COUPEE PARISHES...
+
+At 503 PM CDT, a severe thunderstorm was located over Morganza, or 8
+miles west of New Roads, moving northeast at 50 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+New Roads, St. Francisville, Fordoche, Morganza, Wakefield, Spillman
+and Batchelor.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1000 PM CDT for southeastern
+Louisiana...and southern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3100 9159 3099 9118 3098 9118 3096 9120
+      3094 9119 3071 9130 3070 9132 3068 9131
+      3065 9133 3058 9175 3071 9173 3075 9176
+TIME...MOT...LOC 2203Z 237DEG 43KT 3074 9158 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+CAB
+
+
+
+692 
+WWUS54 KLIX 190301
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+1001 PM CDT Sat Apr 18 2020
+
+LAC051-071-087-190311-
+/O.CAN.KLIX.SV.W.0030.000000T0000Z-200419T0330Z/
+St. Bernard LA-Orleans LA-Jefferson LA-
+1001 PM CDT Sat Apr 18 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHWESTERN ST. BERNARD...
+ORLEANS AND NORTHWESTERN JEFFERSON PARISHES IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.  However small hail and
+heavy rain are still possible with this thunderstorm.
+
+LAT...LON 2993 9027 3001 9028 3004 9022 3002 9018
+      3003 9003 3004 9003 3006 8997 3010 8993
+      3011 8984 3010 8981 3004 8982 3000 8985
+      2995 8984 2988 8986
+TIME...MOT...LOC 0300Z 273DEG 37KT 2996 9014 
+
+$$
+
+
+
+288 
+WWUS54 KLIX 190254
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+954 PM CDT Sat Apr 18 2020
+
+LAC089-190303-
+/O.CAN.KLIX.SV.W.0030.000000T0000Z-200419T0330Z/
+St. Charles LA-
+954 PM CDT Sat Apr 18 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTH CENTRAL ST. CHARLES
+PARISH IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 2993 9027 3001 9028 3004 9022 3002 9018
+      3003 9003 3004 9003 3006 8997 3010 8993
+      3011 8984 3010 8981 3004 8982 3000 8985
+      2995 8984 2988 8986
+TIME...MOT...LOC 0253Z 262DEG 28KT 2996 9024 
+
+$$
+
+LAC051-071-087-190330-
+/O.CON.KLIX.SV.W.0030.000000T0000Z-200419T0330Z/
+St. Bernard LA-Orleans LA-Jefferson LA-
+954 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1030 PM CDT
+FOR NORTHWESTERN ST. BERNARD...ORLEANS AND NORTHWESTERN JEFFERSON
+PARISHES...
+
+At 953 PM CDT, a severe thunderstorm was located over River Ridge, or
+near Avondale, moving east at 30 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+New Orleans, Metairie, Chalmette, East New Orleans, Avondale, Harvey,
+Marrero, Belle Chasse, Jefferson, Gretna, Harahan, Westwego, Elmwood,
+Violet, Terrytown, Meraux, Bridge City, River Ridge, Waggaman and
+Arabi.
+
+The main storm has wekaened but there is another storm in 
+northwestern Jefferson parish and could still be close to severe. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 2993 9027 3001 9028 3004 9022 3002 9018
+      3003 9003 3004 9003 3006 8997 3010 8993
+      3011 8984 3010 8981 3004 8982 3000 8985
+      2995 8984 2988 8986
+TIME...MOT...LOC 0253Z 262DEG 28KT 2996 9024 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+
+
+688 
+WWUS54 KLIX 190244
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+944 PM CDT Sat Apr 18 2020
+
+LAC051-071-087-089-190330-
+/O.CON.KLIX.SV.W.0030.000000T0000Z-200419T0330Z/
+St. Bernard LA-St. Charles LA-Orleans LA-Jefferson LA-
+944 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1030 PM CDT
+FOR NORTHWESTERN ST. BERNARD...NORTH CENTRAL ST. CHARLES...ORLEANS
+AND NORTHWESTERN JEFFERSON PARISHES...
+
+At 943 PM CDT, a severe thunderstorm was located over Metairie,
+moving east at 35 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+New Orleans, Metairie, Chalmette, East New Orleans, Avondale, Harvey,
+Belle Chasse, Jefferson, Gretna, Harahan, Westwego, Elmwood, Violet,
+Meraux, Bridge City, River Ridge, Ama, Waggaman, Arabi and St. Rose.
+
+There has been a report of penny size hail 2 miles southwest of 
+Metarie. 
+
+The storm is weakening but will hold on to the warning for now. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 2994 9031 3002 9032 3004 9022 3002 9018
+      3003 9003 3004 9003 3006 8997 3010 8993
+      3011 8984 3010 8981 3004 8982 3000 8985
+      2995 8984 2988 8986
+TIME...MOT...LOC 0243Z 261DEG 32KT 3000 9017 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+
+
+201 
+WWUS54 KLIX 190230
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+930 PM CDT Sat Apr 18 2020
+
+LAC057-093-095-190239-
+/O.CAN.KLIX.SV.W.0029.000000T0000Z-200419T0245Z/
+St. John The Baptist LA-St. James LA-Lafourche LA-
+930 PM CDT Sat Apr 18 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN ST. JOHN THE
+BAPTIST...SOUTHEASTERN ST. JAMES AND NORTH CENTRAL LAFOURCHE PARISHES
+IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.
+
+Small hail, cloud to ground lightning, and brief heavy downpours are 
+still possible.
+
+LAT...LON 2994 9085 3007 9057 2973 9050 2986 9086
+TIME...MOT...LOC 0228Z 268DEG 35KT 2988 9059 
+
+$$
+
+
+
+281 
+WWUS54 KLIX 190218
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+918 PM CDT Sat Apr 18 2020
+
+LAC007-190228-
+/O.CAN.KLIX.SV.W.0029.000000T0000Z-200419T0245Z/
+Assumption LA-
+918 PM CDT Sat Apr 18 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EAST CENTRAL ASSUMPTION PARISH
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 2994 9085 3007 9057 2973 9050 2986 9086
+TIME...MOT...LOC 0218Z 270DEG 37KT 2988 9072 
+
+$$
+
+LAC057-093-095-190245-
+/O.CON.KLIX.SV.W.0029.000000T0000Z-200419T0245Z/
+St. John The Baptist LA-St. James LA-Lafourche LA-
+918 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 945 PM CDT
+FOR SOUTHWESTERN ST. JOHN THE BAPTIST...SOUTHEASTERN ST. JAMES AND
+NORTH CENTRAL LAFOURCHE PARISHES...
+
+At 918 PM CDT, a severe thunderstorm was located near Chackbay, or 8
+miles northeast of Thibodaux, moving east at 45 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+Reserve, South Vacherie, Chackbay, North Vacherie, Wallace, Edgard,
+Garyville and Des Allemands.
+
+This storm is weaker but did produce near golf ball size hail south 
+of Pierre Part. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 2994 9085 3007 9057 2973 9050 2986 9086
+TIME...MOT...LOC 0218Z 270DEG 37KT 2988 9072 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+
+
+326 
+WWUS54 KLIX 190158
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+858 PM CDT Sat Apr 18 2020
+
+LAC007-057-093-095-190245-
+/O.CON.KLIX.SV.W.0029.000000T0000Z-200419T0245Z/
+St. John The Baptist LA-St. James LA-Lafourche LA-Assumption LA-
+858 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 945 PM CDT
+FOR SOUTHWESTERN ST. JOHN THE BAPTIST...SOUTHERN ST. JAMES...
+NORTHWESTERN LAFOURCHE AND EAST CENTRAL ASSUMPTION PARISHES...
+
+At 858 PM CDT, a severe thunderstorm was located near Supreme, or
+near Napoleonville, moving east at 40 mph.
+
+HAZARD...Quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+Thibodaux, Reserve, Wallace, Supreme, South Vacherie, Chackbay, North
+Vacherie, Labadieville, Edgard, Garyville and Des Allemands.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3007 9057 2973 9050 2978 9078 2978 9082
+      2982 9107 2992 9107
+TIME...MOT...LOC 0158Z 267DEG 35KT 2989 9096 
+
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+
+
+204 
+WWUS54 KLIX 190054
+SVSLIX
+
+Severe Weather Statement
+National Weather Service New Orleans LA
+754 PM CDT Sat Apr 18 2020
+
+LAC077-125-MSC157-190145-
+/O.CON.KLIX.SV.W.0028.000000T0000Z-200419T0145Z/
+West Feliciana LA-Pointe Coupee LA-Wilkinson MS-
+754 PM CDT Sat Apr 18 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 845 PM CDT
+FOR WEST FELICIANA...NORTHWESTERN POINTE COUPEE PARISHES IN
+SOUTHEASTERN LOUISIANA AND SOUTHERN WILKINSON COUNTIES...
+
+At 754 PM CDT, a severe thunderstorm was located near Batchelor, or 7
+miles northeast of Bayou Current, moving northeast at 40 mph.
+
+HAZARD...Half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+Woodville, Wakefield, Lettsworth, Spillman and Batchelor. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+This storm is producing large hail. SEEK SHELTER NOW inside a sturdy
+structure and stay away from windows.
+
+&&
+
+LAT...LON 3092 9180 3098 9167 3097 9166 3100 9164
+      3124 9116 3087 9122 3085 9123 3080 9176
+      3084 9180
+TIME...MOT...LOC 0054Z 244DEG 35KT 3088 9171 
+
+HAIL...1.25IN
+WIND...<50MPH
+ 
+$$
+
+

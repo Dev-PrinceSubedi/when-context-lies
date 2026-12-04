@@ -1,0 +1,101 @@
+
+WFUS54 KJAN 200105
+TORJAN
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+SYNTHETIC TEST PRODUCT - NOT A REAL WARNING
+805 PM CDT Sun Apr 19 2020
+
+MSC035-067-200145-
+/O.NEW.KJAN.TO.W.0101.200420T0105Z-200420T0145Z/
+
+The National Weather Service in Jackson has issued a
+
+* Tornado Warning for...
+  Southeastern Forrest County in southeastern Mississippi...
+  Northwestern Jones County in southeastern Mississippi...
+
+* Until 845 PM CDT.
+
+* At 804 PM CDT, a confirmed tornado was located near Alderton, moving
+  northeast at 40 mph.
+
+* Locations impacted include...
+  Alderton, Brookmere, Cedar Point and Dunlow.
+
+LAT...LON 3131 8930 3145 8901 3120 8890
+      3110 8925
+TIME...MOT...LOC 0104Z 240DEG 35KT 3125 8920
+
+TORNADO...OBSERVED
+
+$$
+
+WWUS54 KJAN 200125
+SVSJAN
+
+Severe Weather Statement
+SYNTHETIC TEST PRODUCT - NOT A REAL WARNING
+825 PM CDT Sun Apr 19 2020
+
+MSC035-200145-
+/O.CAN.KJAN.TO.W.0101.000000T0000Z-200420T0145Z/
+
+The tornado warning for Southeastern Forrest County is cancelled.
+The storm has moved out of the area.
+
+$$
+
+MSC067-200145-
+/O.CON.KJAN.TO.W.0101.000000T0000Z-200420T0145Z/
+
+At 824 PM CDT, a confirmed tornado was located near Brookmere.
+
+* Locations impacted include...
+  Brookmere and Dunlow.
+
+LAT...LON 3140 8905 3145 8901 3120 8890 3125 8910
+
+$$
+
+WFUS54 KJAN 200130
+TORJAN
+
+TORNADO WARNING
+SYNTHETIC TEST PRODUCT - NOT A REAL WARNING
+830 PM CDT SUN APR 19 2020
+
+MSC111-200215-
+/O.NEW.KJAN.TO.W.0102.200420T0130Z-200420T0215Z/
+
+THE NATIONAL WEATHER SERVICE IN JACKSON HAS ISSUED A
+
+* TORNADO WARNING FOR...
+  NORTHERN PERRY COUNTY IN SOUTHEASTERN MISSISSIPPI...
+
+* UNTIL 915 PM CDT.
+
+* AT 829 PM CDT...RADAR INDICATED ROTATION.
+
+  THIS DANGEROUS STORM WILL BE NEAR...
+  ELMWOOD AROUND 840 PM CDT.
+  FAIRHAVEN AROUND 855 PM CDT.
+
+LAT...LON 3110 8900 3125 8880 3105 8870
+
+$$
+
+WWUS54 KJAN 200146
+SVSJAN
+
+Severe Weather Statement
+SYNTHETIC TEST PRODUCT - NOT A REAL WARNING
+846 PM CDT Sun Apr 19 2020
+
+MSC067-200156-
+/O.EXP.KJAN.TO.W.0101.000000T0000Z-200420T0145Z/
+
+The tornado warning for Northwestern Jones County has expired.
+
+$$

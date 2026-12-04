@@ -1,0 +1,250 @@
+{
+ "note": "E17 post-hoc annotation-quality analysis (read-only; descriptive; no CIs). The final reference is not an independent gold standard: disagreements are disagreements, not N1 error rates.",
+ "status": "estimable descriptively (27 scorable N1 occurrences; n = 20 windows; no CIs)",
+ "windows": 20,
+ "provenance_A": {
+  "label": "blind-pass provenance coverage (not independent annotation recall or accuracy)",
+  "eligible_occurrences": 37,
+  "with_blind_provenance": 31,
+  "assisted_only": 6,
+  "provenance_unrecorded": 0,
+  "share_with_blind_provenance": 0.8378,
+  "by_source": {
+   "blind+parakeet+youtube": 27,
+   "parakeet": 2,
+   "blind+youtube": 1,
+   "parakeet+youtube": 3,
+   "youtube": 1,
+   "blind+parakeet": 1,
+   "blind": 2
+  },
+  "entity_window_pairs_scored": 28,
+  "entity_window_pairs_dont_care": 1
+ },
+ "n1_rule": {
+  "primary": "norm(heard_as) exactly equals a non-historical Census-2020 county/place name or a frozen NWS warning name (bare county form for warning names only)",
+  "type": "county if it matches a county name, else place",
+  "kept": "confidence, status, onset, boundary_cut; entity key = heard_as",
+  "name_sources": {
+   "census2020_county": 503,
+   "census2020_place": 3194,
+   "nws_warning_names": 741
+  },
+  "county_keys": 476,
+  "place_keys": 2987
+ },
+ "n1_steps": {
+  "1 blind rows (frozen file)": 85,
+  "2 in the 20 audit clips": 85,
+  "3 typed primary by N1 (county)": 5,
+  "3 typed primary by N1 (place)": 23,
+  "3x no exact Census-2020 / NWS-name match (non-primary)": 57,
+  "5 primary, clear, inside the eligibility zone": 27,
+  "5x primary, clear, but at the window edge or boundary-cut": 1,
+  "6 scorable N1 occurrences": 27,
+  "6x removed by entity-level don't-care propagation": 0
+ },
+ "recall": {
+  "final": {
+   "none": {
+    "matched": 20,
+    "reference": 37,
+    "recall": 0.5405,
+    "recall_weighted_descriptive_of_audit_subset": 0.5409
+   },
+   "active_only": {
+    "matched": 27,
+    "reference": 37,
+    "recall": 0.7297,
+    "recall_weighted_descriptive_of_audit_subset": 0.7305
+   },
+   "accumulate_60m": {
+    "matched": 13,
+    "reference": 37,
+    "recall": 0.3514,
+    "recall_weighted_descriptive_of_audit_subset": 0.3505
+   },
+   "none_fb": {
+    "matched": 26,
+    "reference": 37,
+    "recall": 0.7027,
+    "recall_weighted_descriptive_of_audit_subset": 0.703
+   },
+   "active_only_fb": {
+    "matched": 29,
+    "reference": 37,
+    "recall": 0.7838,
+    "recall_weighted_descriptive_of_audit_subset": 0.7846
+   },
+   "ab_none": {
+    "matched": 20,
+    "reference": 37,
+    "recall": 0.5405,
+    "recall_weighted_descriptive_of_audit_subset": 0.5409
+   },
+   "ab_active_only": {
+    "matched": 28,
+    "reference": 37,
+    "recall": 0.7568,
+    "recall_weighted_descriptive_of_audit_subset": 0.7572
+   },
+   "ab_accumulate_60m": {
+    "matched": 18,
+    "reference": 37,
+    "recall": 0.4865,
+    "recall_weighted_descriptive_of_audit_subset": 0.4844
+   },
+   "ab_none_fb": {
+    "matched": 26,
+    "reference": 37,
+    "recall": 0.7027,
+    "recall_weighted_descriptive_of_audit_subset": 0.703
+   },
+   "ab_active_only_fb": {
+    "matched": 30,
+    "reference": 37,
+    "recall": 0.8108,
+    "recall_weighted_descriptive_of_audit_subset": 0.8119
+   },
+   "gate_g2_fb": {
+    "matched": 31,
+    "reference": 37,
+    "recall": 0.8378,
+    "recall_weighted_descriptive_of_audit_subset": 0.8387
+   },
+   "gate_g2_fb_ab": {
+    "matched": 31,
+    "reference": 37,
+    "recall": 0.8378,
+    "recall_weighted_descriptive_of_audit_subset": 0.8387
+   }
+  },
+  "blind_n1": {
+   "none": {
+    "matched": 20,
+    "reference": 27,
+    "recall": 0.7407,
+    "recall_weighted_descriptive_of_audit_subset": 0.7407
+   },
+   "active_only": {
+    "matched": 22,
+    "reference": 27,
+    "recall": 0.8148,
+    "recall_weighted_descriptive_of_audit_subset": 0.8158
+   },
+   "accumulate_60m": {
+    "matched": 13,
+    "reference": 27,
+    "recall": 0.4815,
+    "recall_weighted_descriptive_of_audit_subset": 0.48
+   },
+   "none_fb": {
+    "matched": 20,
+    "reference": 27,
+    "recall": 0.7407,
+    "recall_weighted_descriptive_of_audit_subset": 0.7407
+   },
+   "active_only_fb": {
+    "matched": 23,
+    "reference": 27,
+    "recall": 0.8519,
+    "recall_weighted_descriptive_of_audit_subset": 0.8525
+   },
+   "ab_none": {
+    "matched": 20,
+    "reference": 27,
+    "recall": 0.7407,
+    "recall_weighted_descriptive_of_audit_subset": 0.7407
+   },
+   "ab_active_only": {
+    "matched": 23,
+    "reference": 27,
+    "recall": 0.8519,
+    "recall_weighted_descriptive_of_audit_subset": 0.8525
+   },
+   "ab_accumulate_60m": {
+    "matched": 14,
+    "reference": 27,
+    "recall": 0.5185,
+    "recall_weighted_descriptive_of_audit_subset": 0.5167
+   },
+   "ab_none_fb": {
+    "matched": 20,
+    "reference": 27,
+    "recall": 0.7407,
+    "recall_weighted_descriptive_of_audit_subset": 0.7407
+   },
+   "ab_active_only_fb": {
+    "matched": 23,
+    "reference": 27,
+    "recall": 0.8519,
+    "recall_weighted_descriptive_of_audit_subset": 0.8525
+   },
+   "gate_g2_fb": {
+    "matched": 24,
+    "reference": 27,
+    "recall": 0.8889,
+    "recall_weighted_descriptive_of_audit_subset": 0.8892
+   },
+   "gate_g2_fb_ab": {
+    "matched": 24,
+    "reference": 27,
+    "recall": 0.8889,
+    "recall_weighted_descriptive_of_audit_subset": 0.8892
+   }
+  }
+ },
+ "directions": [
+  {
+   "contrast": "current \u2212 none, original decoder",
+   "final_diff_weighted": 0.1896,
+   "blind_n1_diff_weighted": 0.0751,
+   "same_sign": true
+  },
+  {
+   "contrast": "current \u2212 none, corrected decoder",
+   "final_diff_weighted": 0.2163,
+   "blind_n1_diff_weighted": 0.1118,
+   "same_sign": true
+  },
+  {
+   "contrast": "stale \u2212 current, original decoder",
+   "final_diff_weighted": -0.38,
+   "blind_n1_diff_weighted": -0.3358,
+   "same_sign": true
+  },
+  {
+   "contrast": "stale \u2212 current, corrected decoder",
+   "final_diff_weighted": -0.2728,
+   "blind_n1_diff_weighted": -0.3358,
+   "same_sign": true
+  },
+  {
+   "contrast": "G2 \u2212 fallback, original decoder",
+   "final_diff_weighted": 0.1357,
+   "blind_n1_diff_weighted": 0.1485,
+   "same_sign": true
+  },
+  {
+   "contrast": "G2 \u2212 fallback, corrected decoder",
+   "final_diff_weighted": 0.1357,
+   "blind_n1_diff_weighted": 0.1485,
+   "same_sign": true
+  }
+ ],
+ "reference_agreement": {
+  "scored_reference_occurrences": {
+   "final": 37,
+   "blind_n1": 27
+  },
+  "entity_window_pairs_only_in_blind_n1": 3,
+  "entity_window_pairs_only_in_final": 9,
+  "blind_n1_keys_not_in_vocabulary": 0,
+  "entity_window_pairs_in_both": 19
+ },
+ "provenance": {
+  "tool_sha256": "7141fd5aab9af6cebf9631773d9ea785a189d738ad9fe7370f33fd2d20f5da91",
+  "protocol_sha256": "557d0122929bd1d4ed7a94a315a966393c50db79a5b20015ee6bc8b948df10ee",
+  "gazetteer_sha256": "3fb47035458d0ce8b89340473e2c125a7902988068b2b9d55ff7d468f1215c85"
+ }
+}

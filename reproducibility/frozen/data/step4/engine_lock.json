@@ -1,0 +1,10 @@
+{
+ "files": {
+  ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+  "README.md": "1194c9a3805b7c80adf0017e92c72db0bbb14ab64462eb64d548c1c532b7aa56",
+  "config.json": "34982ce6ae286095000f82ae9583b3431639e8b092bf60c961f203745e6500e3",
+  "weights.npz": "05ff791ce3630fae47e7c51004e9666204d786246ec07cac6110af768099b40d"
+ },
+ "repo": "mlx-community/whisper-large-v3-mlx",
+ "revision": "49e6aa286ad60c14352c404340ded53710378a11"
+}

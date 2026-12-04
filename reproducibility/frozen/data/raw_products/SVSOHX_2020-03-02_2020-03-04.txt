@@ -1,0 +1,1674 @@
+
+145 
+WWUS54 KOHX 031004
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+404 AM CST Tue Mar 3 2020
+
+TNC021-037-147-165-031014-
+/O.CAN.KOHX.SV.W.0047.000000T0000Z-200303T1015Z/
+Davidson TN-Sumner TN-Cheatham TN-Robertson TN-
+404 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHERN DAVIDSON...
+SOUTHWESTERN SUMNER...NORTHEASTERN CHEATHAM AND SOUTHERN ROBERTSON
+COUNTIES IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 600 AM CST for Middle
+Tennessee.
+
+LAT...LON 3628 8653 3629 8654 3632 8654 3631 8656
+      3626 8657 3625 8659 3622 8659 3626 8708
+      3641 8708 3646 8646
+TIME...MOT...LOC 1001Z 265DEG 52KT 3634 8667 
+
+$$
+
+Barnwell
+
+
+
+094 
+WWUS54 KOHX 030850
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+250 AM CST Tue Mar 3 2020
+
+TNC035-049-133-141-030900-
+/O.EXP.KOHX.SV.W.0044.000000T0000Z-200303T0900Z/
+Overton TN-Cumberland TN-Putnam TN-Fentress TN-
+250 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN OVERTON...NORTH
+CENTRAL CUMBERLAND...EAST CENTRAL PUTNAM AND SOUTHERN FENTRESS
+COUNTIES WILL EXPIRE AT 300 AM CST...
+            
+The storms which prompted the warning have weakened below severe
+limits, and no longer pose an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.  However small hail
+and gusty winds are still possible with these thunderstorms.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3633 8477 3632 8479 3632 8478 3630 8480
+      3630 8482 3629 8484 3629 8487 3628 8488
+      3624 8488 3621 8491 3618 8490 3615 8491
+      3613 8487 3609 8484 3611 8532 3630 8522
+      3634 8476 3633 8476
+TIME...MOT...LOC 0850Z 261DEG 59KT 3625 8518 3615 8524 
+
+$$
+
+Hawblitzel
+
+
+
+373 
+WWUS54 KOHX 030844
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+244 AM CST Tue Mar 3 2020
+
+TNC087-141-159-030854-
+/O.CAN.KOHX.SV.W.0046.000000T0000Z-200303T0900Z/
+Smith TN-Jackson TN-Putnam TN-
+244 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN SMITH...SOUTHERN
+JACKSON AND NORTHWESTERN PUTNAM COUNTIES IS CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.  However small hail and
+gusty winds are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3617 8596 3635 8594 3634 8551 3615 8550
+TIME...MOT...LOC 0843Z 273DEG 27KT 3625 8565 
+
+$$
+
+07
+
+
+
+617 
+WWUS54 KOHX 030840
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+240 AM CST Tue Mar 3 2020
+
+TNC035-049-030850-
+/O.EXP.KOHX.TO.W.0011.000000T0000Z-200303T0845Z/
+Cumberland TN-Fentress TN-
+240 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN CUMBERLAND AND SOUTHWESTERN
+FENTRESS COUNTIES WILL EXPIRE AT 245 AM CST...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire. However small hail 
+and gusty winds are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3604 8477 3606 8512 3613 8512 3614 8510
+      3615 8511 3620 8508 3622 8509 3624 8489
+      3621 8491 3618 8490 3615 8491 3613 8487
+      3608 8483 3610 8482 3609 8481 3606 8479
+TIME...MOT...LOC 0840Z 267DEG 51KT 3615 8482 
+
+$$
+
+Schaper
+
+
+
+814 
+WWUS54 KOHX 030828
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+228 AM CST Tue Mar 3 2020
+
+TNC081-085-135-030837-
+/O.CAN.KOHX.SV.W.0045.000000T0000Z-200303T0900Z/
+Perry TN-Humphreys TN-Hickman TN-
+228 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN PERRY...
+SOUTHEASTERN HUMPHREYS AND NORTHWESTERN HICKMAN COUNTIES IS
+CANCELLED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been cancelled.  However small hail and
+gusty winds are still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3584 8796 3599 8757 3574 8750 3568 8789
+TIME...MOT...LOC 0826Z 248DEG 35KT 3580 8763 
+
+$$
+
+10
+
+
+
+185 
+WWUS54 KOHX 030828 RRA
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+228 AM CST Tue Mar 3 2020
+
+TNC133-141-030837-
+/O.CAN.KOHX.TO.W.0011.000000T0000Z-200303T0845Z/
+Overton TN-Putnam TN-
+228 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN OVERTON AND EAST CENTRAL
+PUTNAM COUNTIES IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3604 8477 3606 8512 3613 8512 3614 8510
+      3615 8511 3620 8508 3622 8509 3624 8489
+      3621 8491 3618 8490 3615 8491 3613 8487
+      3608 8483 3610 8482 3609 8481 3606 8479
+TIME...MOT...LOC 0827Z 267DEG 51KT 3614 8503 
+
+$$
+
+TNC035-049-030845-
+/O.CON.KOHX.TO.W.0011.000000T0000Z-200303T0845Z/
+Cumberland TN-Fentress TN-
+228 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 245 AM CST FOR
+NORTHEASTERN CUMBERLAND AND SOUTHWESTERN FENTRESS COUNTIES...
+    
+At 227 AM CST, a severe thunderstorm capable of producing a tornado
+was located 11 miles east of Monterey, or 13 miles north of
+Crossville, moving east at 60 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Clarkrange.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3604 8477 3606 8512 3613 8512 3614 8510
+      3615 8511 3620 8508 3622 8509 3624 8489
+      3621 8491 3618 8490 3615 8491 3613 8487
+      3608 8483 3610 8482 3609 8481 3606 8479
+TIME...MOT...LOC 0827Z 267DEG 51KT 3614 8503 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+466 
+WWUS54 KOHX 030825
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+225 AM CST Tue Mar 3 2020
+
+TNC081-085-135-030835-
+/O.EXP.KOHX.SV.W.0043.000000T0000Z-200303T0830Z/
+Perry TN-Humphreys TN-Hickman TN-
+225 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN PERRY...
+SOUTHEASTERN HUMPHREYS AND NORTHWESTERN HICKMAN COUNTIES WILL EXPIRE
+AT 230 AM CST...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.  However small hail
+is still possible with this thunderstorm.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3584 8796 3599 8757 3574 8750 3568 8789
+      3583 8797
+TIME...MOT...LOC 0825Z 268DEG 49KT 3570 8752 
+
+$$
+
+10
+
+
+
+778 
+WWUS54 KOHX 030816
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+216 AM CST Tue Mar 3 2020
+
+TNC035-141-185-030826-
+/O.CAN.KOHX.TO.W.0010.000000T0000Z-200303T0830Z/
+Cumberland TN-White TN-Putnam TN-
+216 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR NORTHWESTERN CUMBERLAND...NORTHERN WHITE
+AND SOUTHERN PUTNAM COUNTIES IS CANCELLED...
+    
+The Tornado Warning that was previously in effect has been reissued 
+for Overton, Cumberland, Putnam, and Fentress Counties and is in 
+effect until 245 AM CST. Please refer to that bulletin for the 
+latest severe weather information.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3595 8522 3601 8565 3606 8568 3617 8566
+      3615 8521 3614 8510
+TIME...MOT...LOC 0815Z 278DEG 40KT 3607 8529 
+
+$$
+
+Schaper
+
+
+
+579 
+WWUS54 KOHX 030815
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+215 AM CST Tue Mar 3 2020
+
+TNC087-133-141-030824-
+/O.EXP.KOHX.TO.W.0009.000000T0000Z-200303T0815Z/
+Overton TN-Jackson TN-Putnam TN-
+215 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR SOUTHERN OVERTON...SOUTHEASTERN JACKSON
+AND CENTRAL PUTNAM COUNTIES WILL EXPIRE AT 215 AM CST...
+    
+The Tornado Warning that was previously in effect has been reissued 
+for Overton, Cumberland, Putnam, and Fentress Counties and is in 
+effect until 245 AM CST. Please refer to that bulletin for the 
+latest severe weather information.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3612 8514 3614 8569 3625 8567 3632 8514
+      3617 8510 3614 8512 3614 8510
+TIME...MOT...LOC 0814Z 265DEG 50KT 3622 8515 
+
+$$
+
+Schaper
+
+
+
+903 
+WWUS54 KOHX 030815 RRA
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+215 AM CST Tue Mar 3 2020
+
+TNC081-085-135-030830-
+/O.CON.KOHX.SV.W.0043.000000T0000Z-200303T0830Z/
+Perry TN-Humphreys TN-Hickman TN-
+215 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 230 AM CST
+FOR NORTHEASTERN PERRY...SOUTHEASTERN HUMPHREYS AND NORTHWESTERN
+HICKMAN COUNTIES...
+
+At 215 AM CST, a severe thunderstorm was located 11 miles northeast
+of Linden, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Lobelville and Bucksnort. 
+
+This includes Interstate 40 between mile markers 138 and 158.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3584 8796 3599 8757 3574 8750 3568 8789
+      3583 8797
+TIME...MOT...LOC 0815Z 268DEG 49KT 3570 8768 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+911 
+WWUS54 KOHX 030805 CCA
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+205 AM CST Tue Mar 3 2020
+
+TNC035-141-185-030830-
+/O.COR.KOHX.TO.W.0010.000000T0000Z-200303T0830Z/
+Cumberland TN-White TN-Putnam TN-
+205 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 230 AM CST FOR
+NORTHWESTERN CUMBERLAND...NORTHERN WHITE AND SOUTHERN PUTNAM
+COUNTIES...
+        
+At 205 AM CST, a confirmed large and extremely dangerous tornado was
+located near Cookeville, moving east at 45 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Monterey around 220 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Burgess Falls State Park, Hamptons Crossroads, Bakers Crossroads and
+Pleasant Hill.
+
+This includes Interstate 40 between mile markers 278 and 310.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3595 8522 3601 8565 3606 8568 3617 8566
+      3615 8521 3614 8510
+TIME...MOT...LOC 0801Z 278DEG 40KT 3609 8550 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+017 
+WWUS54 KOHX 030802
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+202 AM CST Tue Mar 3 2020
+
+TNC035-141-185-030830-
+/O.CON.KOHX.TO.W.0010.000000T0000Z-200303T0830Z/
+Cumberland TN-White TN-Putnam TN-
+202 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 230 AM CST FOR
+NORTHWESTERN CUMBERLAND...NORTHERN WHITE AND SOUTHERN PUTNAM
+COUNTIES...
+        
+At 201 AM CST, a confirmed tornado was located near Cookeville,
+moving east at 45 mph.
+
+HAZARD...Damaging tornado and quarter size hail.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornado will be near...
+  Monterey around 220 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Burgess Falls State Park, Hamptons Crossroads, Bakers Crossroads and
+Pleasant Hill.
+
+This includes Interstate 40 between mile markers 278 and 310.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a tornado is on the ground. TAKE COVER NOW! Move to a
+basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3595 8522 3601 8565 3606 8568 3617 8566
+      3615 8521 3614 8510
+TIME...MOT...LOC 0801Z 278DEG 40KT 3609 8550 
+
+TORNADO...OBSERVED
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+950 
+WWUS54 KOHX 030758
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+158 AM CST Tue Mar 3 2020
+
+TNC087-133-141-030815-
+/O.CON.KOHX.TO.W.0009.000000T0000Z-200303T0815Z/
+Overton TN-Jackson TN-Putnam TN-
+158 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 215 AM CST FOR SOUTHERN
+OVERTON...SOUTHEASTERN JACKSON AND CENTRAL PUTNAM COUNTIES...
+        
+At 157 AM CST, a confirmed tornado was located over Algood, or near
+Cookeville, moving east at 60 mph.
+
+HAZARD...Damaging tornado and quarter size hail.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornado will be near...
+  Monterey around 210 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Crawford, Rickman and Cummins Falls State Park.
+
+This includes Interstate 40 between mile markers 281 and 302.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a tornado is on the ground. TAKE COVER NOW! Move to a
+basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3612 8514 3614 8569 3625 8567 3632 8514
+      3617 8510 3614 8512 3614 8510
+TIME...MOT...LOC 0757Z 265DEG 50KT 3620 8544 
+
+TORNADO...OBSERVED
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+965 
+WWUS54 KOHX 030754
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+154 AM CST Tue Mar 3 2020
+
+TNC159-030803-
+/O.CAN.KOHX.SV.W.0042.000000T0000Z-200303T0815Z/
+Smith TN-
+154 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN SMITH COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3629 8525 3605 8524 3600 8526 3598 8526
+      3598 8527 3606 8569 3608 8572 3632 8565
+TIME...MOT...LOC 0753Z 279DEG 41KT 3617 8557 
+
+$$
+
+TNC087-133-141-185-030815-
+/O.CON.KOHX.SV.W.0042.000000T0000Z-200303T0815Z/
+Overton TN-Jackson TN-White TN-Putnam TN-
+154 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 215 AM CST
+FOR SOUTHWESTERN OVERTON...SOUTHEASTERN JACKSON...NORTHEASTERN WHITE
+AND PUTNAM COUNTIES...
+
+At 153 AM CST, a severe thunderstorm was located near Cookeville,
+moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Cookeville, Algood, Monterey, Baxter, Hamptons Crossroads, Burgess
+Falls State Park, Rickman and Cummins Falls State Park.
+
+This includes Interstate 40 between mile markers 274 and 303.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3629 8525 3605 8524 3600 8526 3598 8526
+      3598 8527 3606 8569 3608 8572 3632 8565
+TIME...MOT...LOC 0753Z 279DEG 41KT 3617 8557 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+Schaper
+
+
+
+758 
+WWUS54 KOHX 030752
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+152 AM CST Tue Mar 3 2020
+
+TNC087-159-169-189-030801-
+/O.EXP.KOHX.SV.W.0041.000000T0000Z-200303T0800Z/
+Smith TN-Jackson TN-Wilson TN-Trousdale TN-
+152 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SMITH...SOUTHWESTERN
+JACKSON...NORTHERN WILSON AND SOUTHWESTERN TROUSDALE COUNTIES WILL
+EXPIRE AT 200 AM CST...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3625 8578 3621 8578 3621 8581 3618 8580
+      3617 8579 3617 8581 3615 8581 3617 8654
+      3629 8654 3628 8652 3633 8646 3633 8642
+      3631 8641 3631 8639 3634 8639 3634 8635
+      3631 8636 3631 8630 3635 8628 3640 8585
+TIME...MOT...LOC 0751Z 268DEG 49KT 3627 8602 
+
+$$
+
+10
+
+
+
+580 
+WWUS54 KOHX 030730
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+130 AM CST Tue Mar 3 2020
+
+TNC087-159-189-030740-
+/O.CAN.KOHX.TO.W.0008.000000T0000Z-200303T0745Z/
+Smith TN-Jackson TN-Wilson TN-
+130 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR CENTRAL SMITH...SOUTHWESTERN JACKSON AND
+EAST CENTRAL WILSON COUNTIES IS CANCELLED...
+    
+The tornado threat has diminished and the Tornado Warning has been
+cancelled. However, large hail and damaging winds remain likely and a
+Severe Thunderstorm Warning remains in effect for the area.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3626 8578 3621 8578 3621 8581 3620 8580
+      3618 8581 3618 8579 3617 8579 3617 8581
+      3614 8580 3616 8622 3625 8623 3633 8582
+TIME...MOT...LOC 0729Z 265DEG 42KT 3621 8598 
+
+$$
+
+Schaper
+
+
+
+004 
+WWUS54 KOHX 030723
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+123 AM CST Tue Mar 3 2020
+
+TNC189-030733-
+/O.EXP.KOHX.TO.W.0007.000000T0000Z-200303T0730Z/
+Wilson TN-
+123 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR CENTRAL WILSON COUNTY WILL EXPIRE AT 130
+AM CST...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+Remember, a Tornado Warning still remains in effect for Wilson, 
+Smith, and Jackson Counties until 145 AM CST.
+
+LAT...LON 3615 8632 3622 8633 3625 8620 3616 8619
+TIME...MOT...LOC 0723Z 263DEG 40KT 3620 8613 
+
+$$
+
+Schaper
+
+
+
+513 
+WWUS54 KOHX 030721
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+121 AM CST Tue Mar 3 2020
+
+TNC037-030730-
+/O.CAN.KOHX.SV.W.0040.000000T0000Z-200303T0730Z/
+Davidson TN-
+121 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN DAVIDSON COUNTY
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3613 8597 3613 8643 3619 8658 3624 8659
+      3625 8661 3626 8664 3629 8664 3630 8667
+      3632 8668 3632 8670 3634 8672 3637 8673
+      3643 8602
+TIME...MOT...LOC 0720Z 268DEG 49KT 3625 8610 
+
+$$
+
+TNC159-165-169-189-030730-
+/O.CON.KOHX.SV.W.0040.000000T0000Z-200303T0730Z/
+Smith TN-Sumner TN-Wilson TN-Trousdale TN-
+121 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 130 AM CST
+FOR WESTERN SMITH...SOUTHERN SUMNER...NORTHERN WILSON AND TROUSDALE
+COUNTIES...
+
+At 120 AM CST, a severe thunderstorm was located 8 miles west of
+Carthage, moving east at 55 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...National Weather Service employee reported 60 mph winds 
+         with this storm.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Gallatin, Lebanon, Hartsville, Hendersonville, Mount Juliet,
+Goodlettsville, Millersville, Belinda City, Tuckers Crossroads, Dixon
+Springs, Bledsoe Creek State Park and Dickerson Chapel Recreation
+Area.
+
+This includes the following highways...
+ Interstate 40 between mile markers 226 and 256.
+ Interstate 65 between mile markers 98 and 100.
+ Interstate 840 between mile markers 72 and 76.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3613 8597 3613 8643 3619 8658 3624 8659
+      3625 8661 3626 8664 3629 8664 3630 8667
+      3632 8668 3632 8670 3634 8672 3637 8673
+      3643 8602
+TIME...MOT...LOC 0720Z 268DEG 49KT 3625 8610 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+755 
+WWUS54 KOHX 030713
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+113 AM CST Tue Mar 3 2020
+
+TNC037-159-165-169-189-030730-
+/O.CON.KOHX.SV.W.0040.000000T0000Z-200303T0730Z/
+Smith TN-Davidson TN-Sumner TN-Wilson TN-Trousdale TN-
+113 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 130 AM CST
+FOR WESTERN SMITH...NORTHEASTERN DAVIDSON...SOUTHERN SUMNER...
+NORTHERN WILSON AND TROUSDALE COUNTIES...
+
+At 112 AM CST, a severe thunderstorm was located near Lebanon, moving
+east at 55 mph.
+
+HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Gallatin, Lebanon, Hartsville, Madison, Hendersonville, Mount Juliet,
+Goodlettsville, Millersville, Lakewood, Hermitage, Belinda City, Old
+Hickory, Tuckers Crossroads, Dixon Springs, Bledsoe Creek State Park
+and Dickerson Chapel Recreation Area.
+
+This includes the following highways...
+ Interstate 40 between mile markers 220 and 256.
+ Interstate 65 between mile markers 87 and 100.
+ Interstate 24 between mile markers 40 and 44.
+ Interstate 840 between mile markers 72 and 76.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3613 8597 3613 8643 3619 8677 3622 8680
+      3626 8683 3630 8680 3635 8679 3637 8679
+      3643 8602
+TIME...MOT...LOC 0712Z 268DEG 49KT 3625 8624 
+
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+098 
+WWUS54 KOHX 030711
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+111 AM CST Tue Mar 3 2020
+
+TNC189-030730-
+/O.CON.KOHX.TO.W.0007.000000T0000Z-200303T0730Z/
+Wilson TN-
+111 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 130 AM CST FOR CENTRAL
+WILSON COUNTY...
+        
+At 111 AM CST, a confirmed large and extremely dangerous tornado was
+located near Lebanon, moving east at 50 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+central Wilson County.
+
+This includes Interstate 40 between mile markers 237 and 243.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3615 8632 3622 8633 3625 8620 3616 8619
+TIME...MOT...LOC 0711Z 265DEG 44KT 3619 8627 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+149 
+WWUS54 KOHX 030702
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+102 AM CST Tue Mar 3 2020
+
+TNC037-030711-
+/O.CAN.KOHX.TO.W.0007.000000T0000Z-200303T0730Z/
+Davidson TN-
+102 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR EAST CENTRAL DAVIDSON COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3614 8651 3626 8648 3630 8620 3614 8619
+TIME...MOT...LOC 0701Z 263DEG 40KT 3620 8647 
+
+$$
+
+TNC189-030730-
+/O.CON.KOHX.TO.W.0007.000000T0000Z-200303T0730Z/
+Wilson TN-
+102 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 130 AM CST FOR CENTRAL
+WILSON COUNTY...
+        
+At 101 AM CST, a confirmed large and extremely dangerous tornado was
+located over Belinda City, or 8 miles west of Lebanon, moving east at
+45 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Lebanon around 105 AM CST.
+
+This includes the following highways...
+ Interstate 40 between mile markers 227 and 243.
+ Interstate 840 between mile markers 73 and 76.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. take
+immediate tornado precautions. this is an emergency situation.
+
+&&
+
+LAT...LON 3614 8651 3626 8648 3630 8620 3614 8619
+TIME...MOT...LOC 0701Z 263DEG 40KT 3620 8647 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.25IN
+
+$$
+
+Schaper
+
+
+
+806 
+WWUS54 KOHX 030659
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1259 AM CST Tue Mar 3 2020
+
+TNC037-165-189-030707-
+/O.EXP.KOHX.TO.W.0006.000000T0000Z-200303T0700Z/
+Davidson TN-Sumner TN-Wilson TN-
+1259 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR EAST CENTRAL DAVIDSON...SOUTH CENTRAL
+SUMNER AND WEST CENTRAL WILSON COUNTIES WILL EXPIRE AT 100 AM CST...
+    
+The Tornado Warning that was previously in effect has been reissued 
+for Davidson and Wilson Counties and is in effect until 130 AM CST. 
+Please refer to that bulletin for the latest severe weather 
+information.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3612 8682 3626 8679 3631 8652 3610 8651
+TIME...MOT...LOC 0657Z 264DEG 39KT 3619 8658 
+
+$$
+
+Schaper
+
+
+
+071 
+WWUS54 KOHX 030645
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1245 AM CST Tue Mar 3 2020
+
+TNC037-165-189-030700-
+/O.CON.KOHX.TO.W.0006.000000T0000Z-200303T0700Z/
+Davidson TN-Sumner TN-Wilson TN-
+1245 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 100 AM CST FOR EAST
+CENTRAL DAVIDSON...SOUTH CENTRAL SUMNER AND WEST CENTRAL WILSON
+COUNTIES...
+    
+At 1245 AM CST, a confirmed large and extremely dangerous tornado was
+located near Nashville, moving east at 45 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...NWS employee confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Lakewood, Hermitage and Old Hickory around 1250 AM CST.
+  Mount Juliet and Rural Hill around 100 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include Berry
+Hill and Percy Priest Lake.
+
+This includes the following highways...
+ Interstate 40 between mile markers 208 and 225.
+ Interstate 65 between mile markers 81 and 92.
+ Interstate 24 between mile markers 42 and 53.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3612 8682 3626 8679 3631 8652 3610 8651
+TIME...MOT...LOC 0645Z 266DEG 41KT 3618 8672 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.25IN
+
+$$
+
+Schaper
+
+
+
+004 
+WWUS54 KOHX 030638
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1238 AM CST Tue Mar 3 2020
+
+TNC037-165-189-030700-
+/O.CON.KOHX.TO.W.0006.000000T0000Z-200303T0700Z/
+Davidson TN-Sumner TN-Wilson TN-
+1238 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 100 AM CST FOR CENTRAL
+DAVIDSON...SOUTH CENTRAL SUMNER AND WEST CENTRAL WILSON COUNTIES...
+        
+At 1238 AM CST, a confirmed large and extremely dangerous tornado was
+located near Nashville, moving east at 45 mph.
+
+This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+HAZARD...Damaging tornado.
+
+SOURCE...Radar confirmed tornado.
+
+IMPACT...You are in a life-threatening situation. Flying debris may 
+         be deadly to those caught without shelter. Mobile homes 
+         will be destroyed. Considerable damage to homes, 
+         businesses, and vehicles is likely and complete destruction 
+         is possible.
+
+The tornado will be near...
+  Madison around 1250 AM CST.
+  Lakewood, Hermitage and Old Hickory around 1255 AM CST.
+  Rural Hill around 100 AM CST.
+  Mount Juliet around 105 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include Berry
+Hill, Percy Priest Lake and Bells Bend.
+
+This includes the following highways...
+ Interstate 40 between mile markers 201 and 225.
+ Interstate 65 between mile markers 81 and 92.
+ Interstate 24 between mile markers 43 and 53.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3613 8694 3623 8692 3631 8652 3610 8651
+TIME...MOT...LOC 0638Z 264DEG 39KT 3619 8684 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.25IN
+
+$$
+
+Schaper
+
+
+
+620 
+WWUS54 KOHX 030626
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1226 AM CST Tue Mar 3 2020
+
+TNC043-083-125-030636-
+/O.EXP.KOHX.SV.W.0038.000000T0000Z-200303T0630Z/
+Dickson TN-Montgomery TN-Houston TN-
+1226 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHWESTERN DICKSON...SOUTH
+CENTRAL MONTGOMERY AND EAST CENTRAL HOUSTON COUNTIES WILL EXPIRE AT
+1230 AM CST...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3626 8734 3623 8761 3625 8762 3628 8762
+      3631 8758 3638 8746 3639 8733
+TIME...MOT...LOC 0626Z 259DEG 43KT 3631 8729 
+
+$$
+
+10
+
+
+
+809 
+WWUS54 KOHX 030619
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1219 AM CST Tue Mar 3 2020
+
+TNC021-037-043-165-189-030645-
+/O.CON.KOHX.SV.W.0039.000000T0000Z-200303T0645Z/
+Davidson TN-Dickson TN-Sumner TN-Wilson TN-Cheatham TN-
+1219 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CST
+FOR DAVIDSON...NORTHEASTERN DICKSON...SOUTHWESTERN SUMNER...WEST
+CENTRAL WILSON AND CENTRAL CHEATHAM COUNTIES...
+
+At 1219 AM CST, a severe thunderstorm was located near Ashland City,
+moving east at 45 mph.
+
+HAZARD...Tennis ball size hail and 60 mph wind gusts.
+
+SOURCE...Trained weather spotters.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Ashland City, Nashville, Madison, Hendersonville, Mount Juliet,
+Goodlettsville, Millersville, Belle Meade, Lakewood, Hermitage, Old
+Hickory, Joelton, Rural Hill, Berry Hill, Bells Bend, Whites Creek,
+Beaman Park and Percy Priest Lake.
+
+This includes the following highways...
+ Interstate 40 between mile markers 200 and 225.
+ Interstate 65 between mile markers 80 and 101.
+ Interstate 24 between mile markers 31 and 53.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+This storm is producing large hail. SEEK SHELTER NOW inside a sturdy
+structure and stay away from windows.
+
+&&
+
+LAT...LON 3625 8652 3610 8652 3613 8719 3632 8721
+      3637 8685 3635 8682 3636 8679 3637 8679
+      3639 8664
+TIME...MOT...LOC 0619Z 264DEG 39KT 3621 8702 
+
+HAIL...2.50IN
+WIND...60MPH
+ 
+$$
+
+Schaper
+
+
+
+983 
+WWUS54 KOHX 030614
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1214 AM CST Tue Mar 3 2020
+
+TNC043-083-125-030630-
+/O.CON.KOHX.SV.W.0038.000000T0000Z-200303T0630Z/
+Dickson TN-Montgomery TN-Houston TN-
+1214 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1230 AM CST
+FOR NORTHWESTERN DICKSON...SOUTH CENTRAL MONTGOMERY AND EAST CENTRAL
+HOUSTON COUNTIES...
+
+At 1213 AM CST, a severe thunderstorm was located 12 miles east of
+Erin, moving east at 35 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Vanleer and Slayden. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3626 8734 3623 8761 3625 8762 3628 8762
+      3631 8758 3638 8746 3639 8733
+TIME...MOT...LOC 0613Z 268DEG 31KT 3628 8748 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+187 
+WWUS54 KOHX 030603
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1203 AM CST Tue Mar 3 2020
+
+TNC085-161-030613-
+/O.CAN.KOHX.SV.W.0038.000000T0000Z-200303T0630Z/
+Stewart TN-Humphreys TN-
+1203 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN STEWART AND NORTH
+CENTRAL HUMPHREYS COUNTIES IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3626 8734 3622 8769 3624 8774 3625 8780
+      3632 8777 3635 8774 3637 8768 3637 8759
+      3639 8760 3648 8733
+TIME...MOT...LOC 0603Z 272DEG 43KT 3629 8758 
+
+$$
+
+TNC043-083-125-030630-
+/O.CON.KOHX.SV.W.0038.000000T0000Z-200303T0630Z/
+Dickson TN-Montgomery TN-Houston TN-
+1203 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1230 AM CST
+FOR NORTHWESTERN DICKSON...SOUTHWESTERN MONTGOMERY AND NORTHEASTERN
+HOUSTON COUNTIES...
+
+At 1203 AM CST, a severe thunderstorm was located near Erin, moving
+east at 50 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Erin, Tennessee Ridge, Vanleer, Slayden and Cunningham. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3626 8734 3622 8769 3624 8774 3625 8780
+      3632 8777 3635 8774 3637 8768 3637 8759
+      3639 8760 3648 8733
+TIME...MOT...LOC 0603Z 272DEG 43KT 3629 8758 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+10
+
+
+
+968 
+WWUS54 KOHX 030600
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1200 AM CST Tue Mar 3 2020
+
+TNC083-085-030609-
+/O.CAN.KOHX.TO.W.0005.000000T0000Z-200303T0615Z/
+Houston TN-Humphreys TN-
+1200 AM CST Tue Mar 3 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN HOUSTON AND NORTHEASTERN
+HUMPHREYS COUNTIES IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+LAT...LON 3631 8718 3631 8716 3629 8714 3629 8717
+      3627 8715 3625 8719 3623 8717 3621 8719
+      3619 8715 3617 8716 3617 8717 3606 8717
+      3611 8750 3626 8749
+TIME...MOT...LOC 0559Z 263DEG 41KT 3619 8732 
+
+$$
+
+TNC043-030615-
+/O.CON.KOHX.TO.W.0005.000000T0000Z-200303T0615Z/
+Dickson TN-
+1200 AM CST Tue Mar 3 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1215 AM CST FOR CENTRAL
+DICKSON COUNTY...
+    
+At 1159 PM CST, a severe thunderstorm capable of producing a tornado
+was located 8 miles north of Dickson, moving east at 45 mph.
+
+HAZARD...Tornado and ping pong ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  White Bluff around 1205 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Charlotte and Vanleer.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3631 8718 3631 8716 3629 8714 3629 8717
+      3627 8715 3625 8719 3623 8717 3621 8719
+      3619 8715 3617 8716 3617 8717 3606 8717
+      3611 8750 3626 8749
+TIME...MOT...LOC 0559Z 263DEG 41KT 3619 8732 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+Schaper
+
+
+
+781 
+WWUS54 KOHX 030545
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1145 PM CST Mon Mar 2 2020
+
+TNC083-085-030554-
+/O.EXP.KOHX.TO.W.0004.000000T0000Z-200303T0545Z/
+Houston TN-Humphreys TN-
+1145 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN HOUSTON AND NORTHEASTERN
+HUMPHREYS COUNTIES WILL EXPIRE AT 1145 PM CST...
+    
+The Tornado Warning that was previously in effect has been reissued 
+for Dickson, Houston, and Humphreys Counties and is in effect until 
+1215 AM CST. Please refer to that bulletin for the latest severe 
+weather information.
+
+A Tornado Watch remains in effect until 300 AM CST for Middle
+Tennessee.
+
+Remember, a Tornado Warning still remains in effect for Dickson, 
+Houston, and Humphreys Counties!
+
+LAT...LON 3631 8754 3622 8754 3618 8757 3610 8754
+      3604 8755 3604 8782 3627 8783
+TIME...MOT...LOC 0544Z 262DEG 42KT 3619 8753 
+
+$$
+
+Schaper
+
+
+
+662 
+WWUS54 KOHX 030531
+SVSOHX
+
+Severe Weather Statement
+National Weather Service Nashville TN
+1131 PM CST Mon Mar 2 2020
+
+TNC083-085-030545-
+/O.CON.KOHX.TO.W.0004.000000T0000Z-200303T0545Z/
+Houston TN-Humphreys TN-
+1131 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1145 PM CST FOR
+SOUTHEASTERN HOUSTON AND NORTHEASTERN HUMPHREYS COUNTIES...
+    
+At 1131 PM CST, a severe thunderstorm capable of producing a tornado
+was located near McEwen, or 7 miles northeast of Waverly, moving east
+at 50 mph.
+
+HAZARD...Tornado and half dollar size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  McEwen around 1135 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3631 8754 3622 8754 3618 8757 3610 8754
+      3604 8755 3604 8782 3627 8783
+TIME...MOT...LOC 0531Z 262DEG 42KT 3617 8770 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+Schaper
+
+

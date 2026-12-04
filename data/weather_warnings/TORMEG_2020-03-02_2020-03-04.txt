@@ -1,0 +1,235 @@
+
+651 
+WFUS54 KMEG 031601
+TORMEG
+MOC069-155-031615-
+/T.NEW.KMEG.TO.W.0011.200303T1601Z-200303T1615Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+TEST...Tornado Warning...TEST
+National Weather Service Memphis TN
+1001 AM CST Tue Mar 3 2020
+
+...THIS MESSAGE IS FOR TEST PURPOSES ONLY...
+
+The National Weather Service in Memphis has issued a
+
+* THIS IS A TEST MESSAGE. Tornado Warning for...
+  Pemiscot County in southeastern Missouri...
+  Dunklin County in southeastern Missouri...
+
+* THIS IS A TEST MESSAGE. Until 1015 AM CST.
+    
+* THIS IS A TEST MESSAGE. At 1000 AM CST, doppler radar indicated a 
+  severe thunderstorm producing a tornado was located near your 
+  location, moving toward your location.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* THIS IS A TEST MESSAGE. Locations impacted include...
+  Kennett, Caruthersville, Hayti, Steele, Campbell, Senath, Malden,
+  Cardwell, Hornersville, Holcomb, Hayti Heights, Arbyrd, Cooter,
+  Wardell, Glennonville, Bolton, Deering, Holland, Bragg City and
+  Pascola.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+THIS IS A TEST MESSAGE. DO NOT TAKE ACTION BASED ON THIS MESSAGE.
+
+LAT...LON 3663 8996 3639 8997 3639 8975 3640 8959
+      3634 8955 3634 8961 3632 8962 3626 8953
+      3625 8970 3624 8971 3613 8959 3609 8968
+      3600 8971 3600 9037 3630 9006 3639 9007
+      3644 9013 3650 9016 3650 9022 3663 9015
+TIME...MOT...LOC 1600Z 240DEG 49KT 3622 8992 
+
+TORNADO...RADAR INDICATED
+HAIL...0.00IN
+
+$$
+
+
+
+466 
+WFUS54 KMEG 031600
+TORMEG
+MOC069-155-031600-
+/T.NEW.KMEG.TO.W.0010.200303T1600Z-200303T1600Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+TEST...Tornado Warning...TEST
+National Weather Service Memphis TN
+1000 AM CST Tue Mar 3 2020
+
+...THIS MESSAGE IS FOR TEST PURPOSES ONLY...
+
+The National Weather Service in Memphis has issued a
+
+* THIS IS A TEST MESSAGE. Tornado Warning for...
+  Pemiscot County in southeastern Missouri...
+  Dunklin County in southeastern Missouri...
+
+* THIS IS A TEST MESSAGE. Until 1015 AM CST.
+    
+* THIS IS A TEST MESSAGE. At 1000 AM CST, doppler radar indicated a 
+  severe thunderstorm producing a tornado was located near your 
+  location, moving toward your location.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* THIS IS A TEST MESSAGE. Locations impacted include...
+  Kennett, Caruthersville, Hayti, Steele, Campbell, Senath, Malden,
+  Cardwell, Hornersville, Holcomb, Hayti Heights, Arbyrd, Cooter,
+  Wardell, Glennonville, Bolton, Deering, Holland, Bragg City and
+  Pascola.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+THIS IS A TEST MESSAGE. DO NOT TAKE ACTION BASED ON THIS MESSAGE.
+
+LAT...LON 3663 8996 3639 8997 3639 8975 3640 8959
+      3634 8955 3634 8961 3632 8962 3626 8953
+      3625 8970 3624 8971 3613 8959 3609 8968
+      3600 8971 3600 9037 3630 9006 3639 9007
+      3644 9013 3650 9016 3650 9022 3663 9015
+TIME...MOT...LOC 1552Z 240DEG 49KT 3616 9004 
+
+TORNADO...RADAR INDICATED
+HAIL...0.00IN
+
+$$
+
+
+
+857 
+WFUS54 KMEG 030502
+TORMEG
+TNC005-079-030545-
+/O.NEW.KMEG.TO.W.0009.200303T0502Z-200303T0545Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+1102 PM CST Mon Mar 2 2020
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Central Benton County in western Tennessee...
+  South central Henry County in western Tennessee...
+
+* Until 1145 PM CST.
+    
+* At 1102 PM CST, doppler radar indicated a severe thunderstorm
+  producing a tornado was located near Camden, moving east at 45 mph.
+
+  HAZARD...Tornado and ping pong ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Camden, New Johnsonville and Nathan Bedford Forrest State Park. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3613 8792 3611 8794 3608 8796 3605 8799
+      3602 8800 3602 8821 3614 8821 3615 8825
+      3620 8825 3623 8795 3619 8794 3616 8792
+TIME...MOT...LOC 0502Z 267DEG 40KT 3612 8816 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+
+
+375 
+WFUS54 KMEG 030400
+TORMEG
+MOC069-030445-
+/O.NEW.KMEG.TO.W.0008.200303T0400Z-200303T0445Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+1000 PM CST Mon Mar 2 2020
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Northeastern Dunklin County in southeastern Missouri...
+
+* Until 1045 PM CST.
+    
+* At 1000 PM CST, doppler radar indicated a severe thunderstorm
+  producing a tornado was located near Malden, moving east at 50 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Malden, Brian, Valley Ridge and Townley. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3663 8996 3655 8995 3655 9014 3663 9015
+TIME...MOT...LOC 0400Z 268DEG 44KT 3659 9005 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+

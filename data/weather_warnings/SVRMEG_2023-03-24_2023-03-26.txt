@@ -1,0 +1,724 @@
+
+022 
+WUUS54 KMEG 250329
+SVRMEG
+MSC017-057-095-250415-
+/O.NEW.KMEG.SV.W.0046.230325T0329Z-230325T0415Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+1029 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Eastern Chickasaw County in northeastern Mississippi...
+  Southern Itawamba County in northeastern Mississippi...
+  Monroe County in northeastern Mississippi...
+
+* Until 1115 PM CDT.
+
+* At 1028 PM CDT, a severe thunderstorm was located over Trebloc, or
+  7 miles southeast of Houston, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts and nickel size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Amory, Aberdeen, Houston, Okolona, Smithville, Tremont, Prairie,
+  New Salem, New Wren, Trebloc, Nettleton, Hatley, Gattman, Quincy,
+  Turon, Egypt, Wise Gap, Wren, McCondy and Buena Vista.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+Torrential rainfall is occurring with this storm, and may lead to
+flash flooding. Do not drive your vehicle through flooded roadways.
+
+
+&&
+
+LAT...LON 3396 8902 3409 8867 3409 8855 3414 8854
+      3427 8818 3385 8824 3376 8872 3381 8872
+      3381 8893 3375 8893 3375 8902
+TIME...MOT...LOC 0328Z 255DEG 47KT 3386 8889 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.88 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+189 
+WUUS54 KMEG 250227
+SVRMEG
+MSC057-081-115-117-145-250315-
+/O.NEW.KMEG.SV.W.0045.230325T0227Z-230325T0315Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+927 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Union County in northeastern Mississippi...
+  Northern Pontotoc County in northeastern Mississippi...
+  Northwestern Itawamba County in northeastern Mississippi...
+  Northern Lee County in northeastern Mississippi...
+  Southwestern Prentiss County in northeastern Mississippi...
+
+* Until 1015 PM CDT.
+
+* At 926 PM CDT, a severe thunderstorm was located near Ecru, or near
+  Pontotoc, moving east at 60 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Tupelo, Pontotoc, Baldwyn, Trace State Park, Saltillo, Guntown,
+  Mantachie, Ecru, New Harmony, Pratts Friendship, Blair, Sherman,
+  Thaxton, Marietta, Blue Springs, Hortontown, Esperanza, Endville,
+  Cherry Creek and Branyan.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3421 8923 3440 8918 3457 8847 3429 8849
+TIME...MOT...LOC 0226Z 262DEG 51KT 3432 8909 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+565 
+WUUS54 KMEG 250221
+SVRMEG
+MSC003-117-139-145-250300-
+/O.NEW.KMEG.SV.W.0044.230325T0221Z-230325T0300Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+921 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Eastern Union County in northeastern Mississippi...
+  Southern Tippah County in northeastern Mississippi...
+  Prentiss County in northeastern Mississippi...
+  Southern Alcorn County in northeastern Mississippi...
+
+* Until 1000 PM CDT.
+
+* At 920 PM CDT, a severe thunderstorm was located near Etta, or near
+  New Albany, moving northeast at 60 mph.
+
+  HAZARD...60 mph wind gusts and penny size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Corinth, Booneville, New Albany, Ripley, Baldwyn, Jumpertown,
+  Thrashers, Hinkle, Keownville, Wheeler, Dumas, Rienzi, Kossuth,
+  Shari, Graham, Jericho, Collinstown, Biggersville, Pumpkin Center
+  and Jobes.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3451 8864 3451 8873 3450 8874 3450 8879
+      3446 8879 3440 8899 3460 8912 3460 8909
+      3462 8909 3494 8851 3460 8833
+TIME...MOT...LOC 0220Z 244DEG 53KT 3449 8914 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+029 
+WUUS54 KMEG 250157
+SVRMEG
+TNC023-039-071-077-109-113-250245-
+/O.NEW.KMEG.SV.W.0043.230325T0157Z-230325T0245Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+857 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Henderson County in west Tennessee...
+  Northern McNairy County in west Tennessee...
+  Northern Hardin County in west Tennessee...
+  Eastern Madison County in west Tennessee...
+  Chester County in west Tennessee...
+  Decatur County in west Tennessee...
+
+* Until 945 PM CDT.
+
+* At 857 PM CDT, severe thunderstorms were located along a line
+  extending from near Blue Goose to near Mifflin to near Masseyville,
+  moving east at 55 mph.
+
+  HAZARD...70 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect considerable tree damage. Damage is likely to 
+           mobile homes, roofs, and outbuildings.
+
+* Locations impacted include...
+  Lexington, Henderson, Natchez Trace State Park, Natchez Trace State
+  Forest, Parsons, Adamsville, Decaturville, Sardis, Masseyville,
+  Reagan, Blue Goose, Mifflin, Bargerton, Morris Chapel, Jacks Creek,
+  Olive Hill, Darden, Parkers Crossroads, Montgomery and Robertson.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+&&
+
+LAT...LON 3539 8799 3539 8803 3535 8800 3530 8802
+      3529 8798 3525 8798 3523 8877 3551 8872
+      3575 8872 3580 8797 3577 8798 3572 8803
+      3566 8802 3562 8804 3551 8797 3549 8798
+      3547 8803 3544 8804 3543 8803 3541 8797
+TIME...MOT...LOC 0157Z 264DEG 47KT 3572 8867 3555 8862 3532 8869 
+
+THUNDERSTORM DAMAGE THREAT...CONSIDERABLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...70 MPH
+
+$$
+
+
+
+654 
+WUUS54 KMEG 250122
+SVRMEG
+TNC023-047-069-075-077-109-113-250200-
+/O.NEW.KMEG.SV.W.0042.230325T0122Z-230325T0200Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+822 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Henderson County in west Tennessee...
+  Northeastern Fayette County in west Tennessee...
+  Northern Hardeman County in west Tennessee...
+  Northwestern McNairy County in west Tennessee...
+  Southeastern Haywood County in west Tennessee...
+  Madison County in west Tennessee...
+  Chester County in west Tennessee...
+
+* Until 900 PM CDT.
+
+* At 822 PM CDT, severe thunderstorms were located along a line
+  extending from near Brownsville to near Hillville to 7 miles
+  southwest of Whiteville, moving east at 50 mph.
+
+  HAZARD...70 mph wind gusts and penny size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect considerable tree damage. Damage is likely to 
+           mobile homes, roofs, and outbuildings.
+
+* Locations impacted include...
+  Jackson, Brownsville, Henderson, Bolivar, Chickasaw State Forest,
+  Chickasaw State Park, Whiteville, Silerton, Masseyville, Blue
+  Goose, Hillville, Mifflin, Bemis, Holly Grove, Jacks Creek,
+  Cloverport, Mercer, Robertson, McNairy and Bethel Springs.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+A Tornado Watch remains in effect until midnight CDT for west
+Tennessee.
+
+&&
+
+LAT...LON 3525 8854 3519 8928 3567 8926 3569 8906
+      3568 8906 3567 8902 3569 8900 3573 8850
+      3551 8849
+TIME...MOT...LOC 0122Z 257DEG 45KT 3553 8919 3539 8918 3522 8923 
+
+THUNDERSTORM DAMAGE THREAT...CONSIDERABLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...70 MPH
+
+$$
+
+
+
+785 
+WUUS54 KMEG 250057
+SVRMEG
+MSC009-033-093-TNC047-069-075-157-167-250145-
+/O.NEW.KMEG.SV.W.0041.230325T0057Z-230325T0145Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+757 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern DeSoto County in northwestern Mississippi...
+  Northern Marshall County in northwestern Mississippi...
+  Northwestern Benton County in northeastern Mississippi...
+  Southeastern Tipton County in west Tennessee...
+  Fayette County in west Tennessee...
+  Western Hardeman County in west Tennessee...
+  Southern Haywood County in west Tennessee...
+  Southeastern Shelby County in west Tennessee...
+
+* Until 845 PM CDT.
+
+* At 757 PM CDT, severe thunderstorms were located along a line
+  extending from 8 miles northeast of Arlington to Lewisburg, moving
+  east at 50 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Collierville, Germantown, Olive Branch, Holly Springs, Lamar,
+  Lakeland, Arlington, Whiteville, Somerville, Byhalia, Snow Lake
+  Shores, Mt Pleasant, Hillville, Lewisburg, Michigan City, Red
+  Banks, Canaan, Lagrange, Eads and Dancyville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+and northwestern Mississippi...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+A Tornado Watch remains in effect until midnight CDT for northeastern
+and northwestern Mississippi...and west Tennessee.
+
+&&
+
+LAT...LON 3546 8910 3479 8912 3478 8994 3544 8964
+TIME...MOT...LOC 0057Z 262DEG 41KT 3538 8961 3486 8985 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+610 
+WUUS54 KMEG 250011
+SVRMEG
+ARC035-093-TNC097-157-167-250100-
+/O.NEW.KMEG.SV.W.0040.230325T0011Z-230325T0100Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+711 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Mississippi County in eastern Arkansas...
+  Northeastern Crittenden County in eastern Arkansas...
+  Central Tipton County in west Tennessee...
+  Southwestern Lauderdale County in west Tennessee...
+  Northwestern Shelby County in west Tennessee...
+
+* Until 800 PM CDT.
+
+* At 711 PM CDT, a severe thunderstorm was located over Wilson,
+  moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Millington, Osceola, Luxora, Wilson, Keiser, Meeman Shelby Forest
+  State Park, Fort Pillow State Park, Munford, Joiner, Dyess,
+  Gilmore, Bassett, Marie, Fulton, Dixonville, Ashport, Ft Pillow,
+  Tipton, Atoka and Turrell.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+&&
+
+LAT...LON 3544 9031 3544 9029 3549 9029 3573 9020
+      3580 8968 3528 8981 3530 9036
+TIME...MOT...LOC 0011Z 249DEG 36KT 3558 9006 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+933 
+WUUS54 KMEG 250007
+SVRMEG
+ARC035-037-077-123-MSC033-TNC157-250045-
+/O.NEW.KMEG.SV.W.0039.230325T0007Z-230325T0045Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+707 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Lee County in eastern Arkansas...
+  St. Francis County in eastern Arkansas...
+  Crittenden County in eastern Arkansas...
+  Southeastern Cross County in eastern Arkansas...
+  Northwestern DeSoto County in northwestern Mississippi...
+  Central Shelby County in west Tennessee...
+
+* Until 745 PM CDT.
+
+* At 707 PM CDT, a severe thunderstorm was located near Widener, or
+  near Madison, moving northeast at 70 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Bartlett, Southaven, Olive Branch, West Memphis, Horn Lake, Forrest
+  City, Marion, Millington, Hughes, Madison, T O Fuller State Park,
+  Meeman Shelby Forest State Park, Memphis, Walls, Caldwell,
+  Crawfordsville, Edmondson, Horseshoe Lake, Widener and Sunset.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...northwestern Mississippi...and west Tennessee.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...northwestern Mississippi...and west Tennessee.
+
+&&
+
+LAT...LON 3538 9017 3538 9014 3540 9012 3528 8981
+      3496 8992 3488 9043 3489 9047 3487 9049
+      3481 9084 3507 9090
+TIME...MOT...LOC 0007Z 244DEG 60KT 3494 9068 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.25 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+MJ
+
+
+
+518 
+WUUS54 KMEG 242332
+SVRMEG
+ARC077-107-123-250015-
+/O.NEW.KMEG.SV.W.0038.230324T2332Z-230325T0015Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+632 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Lee County in eastern Arkansas...
+  Western St. Francis County in eastern Arkansas...
+  Northwestern Phillips County in eastern Arkansas...
+
+* Until 715 PM CDT.
+
+* At 632 PM CDT, a severe thunderstorm was located near Clarendon,
+  moving northeast at 55 mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Forrest City, Marianna, Madison, Palestine, Caldwell, Colt,
+  Wheatley, Widener, Moro, Rondo, Aubrey, Haynes, Garret Grove, New
+  Salem, Lagrange, Oak Forest, Slonikers Mill, Westor, New Castle and
+  Goodwin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+&&
+
+LAT...LON 3500 9104 3504 9105 3515 9104 3514 9069
+      3463 9068 3456 9105 3473 9105 3474 9110
+      3487 9110 3487 9112 3491 9112 3491 9115
+      3500 9115
+TIME...MOT...LOC 2332Z 241DEG 48KT 3471 9136 
+
+TORNADO...POSSIBLE
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...1.25 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+MJ
+
+
+
+821 
+WUUS54 KMEG 242329
+SVRMEG
+ARC031-035-037-093-111-250015-
+/O.NEW.KMEG.SV.W.0037.230324T2329Z-230325T0015Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+629 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Craighead County in eastern Arkansas...
+  Eastern Poinsett County in eastern Arkansas...
+  Western Mississippi County in eastern Arkansas...
+  Northwestern Crittenden County in eastern Arkansas...
+  Northeastern Cross County in eastern Arkansas...
+
+* Until 715 PM CDT.
+
+* At 629 PM CDT, a severe thunderstorm was located near Greenfield,
+  or near Harrisburg, moving east at 40 mph.
+
+  HAZARD...60 mph wind gusts and penny size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Jonesboro, Trumann, Manila, Marked Tree, Harrisburg, Lake City,
+  Lepanto, Bay, Caraway, Tyronza, Keiser, Cherry Valley, Joiner,
+  Dyess, Gilmore, Bassett, Marie, Little River, Turrell and Etowah.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+A Tornado Watch remains in effect for the warned area. Tornadoes can
+develop quickly from severe thunderstorms. Although a tornado is not
+immediately likely, if one is spotted, act quickly and move to a
+place of safety inside a sturdy structure such as a basement or small
+interior room.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas...and west Tennessee.
+
+&&
+
+LAT...LON 3561 9071 3582 9072 3588 9007 3565 9007
+      3534 9020 3527 9077
+TIME...MOT...LOC 2329Z 257DEG 34KT 3564 9066 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.75 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+
+
+688 
+WUUS54 KMEG 242243
+SVRMEG
+ARC031-037-055-111-242330-
+/O.NEW.KMEG.SV.W.0036.230324T2243Z-230324T2330Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Memphis TN
+543 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Greene County in eastern Arkansas...
+  Western Craighead County in eastern Arkansas...
+  Poinsett County in eastern Arkansas...
+  Cross County in eastern Arkansas...
+
+* Until 630 PM CDT.
+
+* At 542 PM CDT, severe thunderstorms were located along a line
+  extending from 8 miles northeast of Newark to 8 miles south of
+  Newport to 6 miles southeast of Hurricane Lake WMA, moving east at
+  55 mph.
+
+  HAZARD...60 mph wind gusts and nickel size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Jonesboro, Wynne, Harrisburg, Bono, Bay, Crowleys Ridge State Park,
+  Lake Frierson State Park, Weiner, Cherry Valley, Cash, Hickory
+  Ridge, Egypt, Waldenburg, Walcott, Fair Oaks, Vanndale, Fontaine,
+  Greenfield, Fisher and Apt.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Large hail and damaging winds and continuous cloud to ground
+lightning is occurring with these storms. Move indoors immediately.
+Lightning is one of nature's leading killers. Remember, if you can
+hear thunder, you are close enough to be struck by lightning.
+
+A Tornado Watch remains in effect until midnight CDT for eastern
+Arkansas.
+
+&&
+
+LAT...LON 3588 9103 3588 9087 3608 9082 3615 9067
+      3571 9055 3524 9065 3516 9104
+TIME...MOT...LOC 2242Z 250DEG 47KT 3581 9136 3551 9128 3518 9135 
+
+HAIL THREAT...RADAR INDICATED
+MAX HAIL SIZE...0.88 IN
+WIND THREAT...RADAR INDICATED
+MAX WIND GUST...60 MPH
+
+$$
+
+

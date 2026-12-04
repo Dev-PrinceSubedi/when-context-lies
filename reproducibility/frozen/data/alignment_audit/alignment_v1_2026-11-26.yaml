@@ -1,0 +1,35 @@
+version: v1 (2026-11-26)
+method: fixed-rate mean offset; clock read as HH:MM:30; media = link second + 10 s
+broadcasts:
+  WHLT_2020-04-19:
+  - media: 00:02:30
+    clock: '2020-04-19 18:11:30'
+    tz: America/Chicago
+    source: on-screen clock 6:11 pm, read by PS 2026-11-26
+  - media: 01:00:30
+    clock: '2020-04-19 19:09:30'
+    tz: America/Chicago
+    source: on-screen clock 7:09 pm, read by PS 2026-11-26; anchor also says 'nine
+      minutes after 7'
+  - media: 02:29:45
+    clock: '2020-04-19 20:38:30'
+    tz: America/Chicago
+    source: on-screen clock 8:38 pm, read by PS 2026-11-26
+  WKRN_2020-03-03_p1:
+  - media: 00:02:53
+    clock: '2020-03-02 23:13:30'
+    tz: America/Chicago
+    source: on-screen clock 11:13 pm, read by PS 2026-11-26
+  - media: 01:01:18
+    clock: '2020-03-03 00:12:30'
+    tz: America/Chicago
+    source: on-screen clock 12:12 am, read by PS 2026-11-26
+  WKRN_2020-03-03_p2:
+  - media: 00:10:10
+    clock: '2020-03-03 00:48:30'
+    tz: America/Chicago
+    source: on-screen clock 12:48 am, read by PS 2026-11-26
+  - media: 01:16:30
+    clock: '2020-03-03 01:55:30'
+    tz: America/Chicago
+    source: on-screen clock 1:55 am, read by PS 2026-11-26

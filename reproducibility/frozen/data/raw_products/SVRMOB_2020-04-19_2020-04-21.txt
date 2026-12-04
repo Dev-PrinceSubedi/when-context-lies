@@ -1,0 +1,1540 @@
+
+263 
+WUUS54 KMOB 200554
+SVRMOB
+ALC003-FLC033-091-113-200700-
+/O.NEW.KMOB.SV.W.0110.200420T0554Z-200420T0700Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1254 AM CDT Mon Apr 20 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southern Baldwin County in southwestern Alabama...
+  Southern Okaloosa County in northwestern Florida...
+  Southern Santa Rosa County in northwestern Florida...
+  Southeastern Escambia County in northwestern Florida...
+
+* Until 200 AM CDT.
+
+* At 1254 AM CDT, severe thunderstorms were located along a line
+  extending from 7 miles north of Oriole Beach to 3 miles east of
+  Alabama Port, moving east at 75 mph.
+
+  HAZARD...60 mph wind gusts and penny size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Pensacola, Ferry Pass, Brent, West Pensacola, Wright, Fort Walton
+  Beach, Ensley, Warrington, Niceville, Gonzalez, Destin, Gulf
+  Shores, Eglin AFB, Foley, Pace, Milton, Valparaiso, Gulf Breeze,
+  Orange Beach and Goulding.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3020 8805 3036 8799 3036 8797 3038 8799
+      3049 8794 3076 8639 3046 8639 3046 8638
+      3036 8640
+TIME...MOT...LOC 0554Z 266DEG 67KT 3048 8705 3037 8805 
+
+TORNADO...POSSIBLE
+HAIL...0.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+261 
+WUUS54 KMOB 200528
+SVRMOB
+ALC097-200615-
+/O.NEW.KMOB.SV.W.0109.200420T0528Z-200420T0615Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1228 AM CDT Mon Apr 20 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Mobile County in southwestern Alabama...
+
+* Until 115 AM CDT.
+
+* At 1227 AM CDT, a severe thunderstorm was located 8 miles south of
+  Coden, or 10 miles south of Bayou La Batre, moving east at 35 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Bayou La Batre, Dauphin Island, Fort Morgan, Coden and Alabama
+  Port.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Damaging winds and continuous cloud to ground lightning is occurring 
+with this storm. Move indoors immediately. Lightning is one of 
+nature's leading killers. Remember, if you can hear thunder, you are 
+close enough to be struck by lightning.
+
+&&
+
+LAT...LON 3022 8838 3039 8840 3041 8827 3041 8799
+      3037 8798 3038 8799 3035 8799 3036 8798
+      3024 8796 3023 8802 3023 8796 3022 8796
+TIME...MOT...LOC 0527Z 267DEG 29KT 3026 8828 
+
+TORNADO...POSSIBLE
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+797 
+WUUS54 KMOB 200510
+SVRMOB
+ALC003-FLC033-091-113-200600-
+/O.NEW.KMOB.SV.W.0108.200420T0510Z-200420T0600Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1210 AM CDT Mon Apr 20 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Baldwin County in southwestern Alabama...
+  Okaloosa County in northwestern Florida...
+  Santa Rosa County in northwestern Florida...
+  Southeastern Escambia County in northwestern Florida...
+
+* Until 100 AM CDT.
+
+* At 1209 AM CDT, severe thunderstorms were located along a line
+  extending from 7 miles east of Molino to Ensley to 3 miles
+  northwest of Bon Secour, moving east at 60 mph.
+
+  HAZARD...70 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect considerable tree damage. Damage is likely to 
+           mobile homes, roofs, and outbuildings.
+
+* Locations impacted include...
+  Pensacola, Ferry Pass, Brent, West Pensacola, Wright, Fort Walton
+  Beach, Ensley, Warrington, Crestview, Niceville, Gonzalez, Destin,
+  Gulf Shores, Eglin AFB, Foley, Pace, Milton, Valparaiso, Gulf
+  Breeze and Orange Beach.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3022 8796 3033 8797 3054 8736 3079 8722
+      3086 8639 3046 8639 3046 8638 3039 8638
+      3040 8639 3035 8640 3022 8785
+TIME...MOT...LOC 0509Z 270DEG 54KT 3076 8719 3051 8727 3034 8779 
+
+HAIL...<.75IN
+WIND...70MPH
+ 
+$$
+
+
+
+878 
+WUUS54 KMOB 200505
+SVRMOB
+ALC035-039-053-FLC033-091-113-200545-
+/O.NEW.KMOB.SV.W.0107.200420T0505Z-200420T0545Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1205 AM CDT Mon Apr 20 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Eastern Escambia County in south central Alabama...
+  Southeastern Conecuh County in south central Alabama...
+  Covington County in south central Alabama...
+  Northern Okaloosa County in northwestern Florida...
+  Northern Santa Rosa County in northwestern Florida...
+  Northeastern Escambia County in northwestern Florida...
+
+* Until 1245 AM CDT.
+
+* At 1204 AM CDT, severe thunderstorms were located along a line
+  extending from 3 miles north of Brewton to 7 miles southeast of Jay
+  to 3 miles southwest of Molino, moving east at 80 mph.
+
+  HAZARD...70 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect considerable tree damage. Damage is likely to 
+           mobile homes, roofs, and outbuildings.
+
+* Locations impacted include...
+  Andalusia, Opp, Brewton, Florala, Century, Flomaton, East Brewton,
+  Jay, Laurel Hill, Lockhart, Pollard and Riverview.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3099 8639 3085 8639 3078 8722 3110 8730
+      3141 8620 3100 8619
+TIME...MOT...LOC 0504Z 253DEG 71KT 3116 8708 3086 8708 3069 8737 
+
+TORNADO...POSSIBLE
+HAIL...<.75IN
+WIND...70MPH
+ 
+$$
+
+
+
+858 
+WUUS54 KMOB 200458
+SVRMOB
+FLC091-200600-
+/O.NEW.KMOB.SV.W.0106.200420T0458Z-200420T0600Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1158 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Okaloosa County in northwestern Florida...
+
+* Until 100 AM CDT.
+
+* At 1158 PM CDT, a severe thunderstorm was located over Crestview,
+  moving northeast at 55 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Crestview, Baker and Laurel Hill. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3063 8665 3078 8673 3100 8641 3099 8639
+      3069 8639
+TIME...MOT...LOC 0458Z 241DEG 48KT 3074 8661 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+508 
+WUUS54 KMOB 200455
+SVRMOB
+FLC091-200600-
+/O.NEW.KMOB.SV.W.0105.200420T0455Z-200420T0600Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1155 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Okaloosa County in northwestern Florida...
+
+* Until 100 AM CDT.
+
+* At 1155 PM CDT, a severe thunderstorm was located over Eglin AFB,
+  moving northeast at 60 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Wright, Niceville, Eglin AFB, Valparaiso, Ocean City, Lake Lorraine
+  and Shalimar.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for northwestern
+Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3053 8670 3072 8639 3050 8639 3041 8665
+TIME...MOT...LOC 0455Z 243DEG 76KT 3049 8658 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+
+
+740 
+WUUS54 KMOB 200443
+SVRMOB
+ALC097-200530-
+/O.NEW.KMOB.SV.W.0104.200420T0443Z-200420T0530Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1143 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Mobile County in southwestern Alabama...
+
+* Until 1230 AM CDT.
+
+* At 1142 PM CDT, severe thunderstorms were located along a line
+  extending from 8 miles southwest of Coden to 5 miles northeast of
+  Alabama Port to near Daphne, moving southeast at 40 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Bayou La Batre, Dauphin Island, Coden and Alabama Port. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Damaging winds and continuous cloud to ground lightning is occurring 
+with these storms. Move indoors immediately. Lightning is one of 
+nature's leading killers. Remember, if you can hear thunder, you are 
+close enough to be struck by lightning.
+
+&&
+
+LAT...LON 3033 8840 3034 8840 3035 8839 3039 8840
+      3042 8840 3054 8801 3035 8799 3035 8800
+      3023 8798 3023 8802 3022 8803 3022 8838
+TIME...MOT...LOC 0442Z 295DEG 34KT 3029 8833 3041 8804 3059 8786 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+232 
+WUUS54 KMOB 200441
+SVRMOB
+ALC053-FLC033-113-200515-
+/O.NEW.KMOB.SV.W.0103.200420T0441Z-200420T0515Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1141 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Escambia County in south central Alabama...
+  Northwestern Santa Rosa County in northwestern Florida...
+  Northwestern Escambia County in northwestern Florida...
+
+* Until 1215 AM CDT.
+
+* At 1140 PM CDT, a severe thunderstorm was located 4 miles southwest
+  of Bratt, or 7 miles south of Atmore, moving east at 65 mph.
+
+  HAZARD...70 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect considerable tree damage. Damage is likely to 
+           mobile homes, roofs, and outbuildings.
+
+* Locations impacted include...
+  Atmore, Brewton, Century, Flomaton, East Brewton, Jay, Pollard,
+  Riverview and Bratt.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+and southwestern Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3080 8757 3094 8760 3096 8759 3100 8760
+      3100 8761 3102 8762 3118 8700 3079 8691
+      3079 8756
+TIME...MOT...LOC 0440Z 258DEG 55KT 3091 8747 
+
+HAIL...<.75IN
+WIND...70MPH
+ 
+$$
+
+
+
+364 
+WUUS54 KMOB 200414
+SVRMOB
+ALC003-FLC033-113-200515-
+/O.NEW.KMOB.SV.W.0102.200420T0414Z-200420T0515Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1114 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Baldwin County in southwestern Alabama...
+  Northwestern Santa Rosa County in northwestern Florida...
+  Escambia County in northwestern Florida...
+
+* Until 1215 AM CDT.
+
+* At 1114 PM CDT, severe thunderstorms were located along a line
+  extending from Stockton to Tillmans Corner to 3 miles east of
+  Gautier, moving east at 55 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Ferry Pass, Brent, West Pensacola, Ensley, Daphne, Warrington,
+  Fairhope, Gonzalez, Gulf Shores, Bay Minette, Foley, Pace, Orange
+  Beach, Spanish Fort, Goulding, Robertsdale, Point Clear, Dauphin
+  Island, Loxley and Lillian.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+and southwestern Alabama...and northwestern Florida.
+
+A Tornado Watch remains in effect for the warned area. Tornadoes can
+develop quickly from severe thunderstorms. Although a tornado is not
+immediately likely, if one is spotted, act quickly and move to a
+place of safety inside a sturdy structure such as a basement or small
+interior room.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3022 8761 3026 8839 3038 8841 3041 8835
+      3032 8819 3035 8812 3061 8812 3066 8804
+      3065 8803 3079 8808 3076 8803 3093 8796
+      3094 8795 3092 8796 3095 8787 3103 8792
+      3102 8794 3107 8790 3089 8699 3033 8727
+TIME...MOT...LOC 0414Z 287DEG 47KT 3099 8787 3060 8815 3040 8858 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+710 
+WUUS54 KMOB 200354
+SVRMOB
+ALC097-200445-
+/O.NEW.KMOB.SV.W.0100.200420T0354Z-200420T0445Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1054 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southwestern Mobile County in southwestern Alabama...
+
+* Until 1145 PM CDT.
+
+* At 1054 PM CDT, severe thunderstorms were located along a line
+  extending from near Tanner Williams to near Big Point to 4 miles
+  northeast of Gulfport, moving east at 50 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Tillmans Corner, Theodore, Grand Bay, Bayou La Batre, Dauphin
+  Island, Coden and Alabama Port.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Large hail and damaging winds and continuous cloud to ground
+lightning is occurring with these storms. Move indoors immediately.
+Lightning is one of nature's leading killers. Remember, if you can
+hear thunder, you are close enough to be struck by lightning.
+
+&&
+
+LAT...LON 3022 8804 3022 8838 3033 8840 3035 8839
+      3037 8840 3038 8841 3039 8841 3038 8840
+      3059 8841 3061 8804
+TIME...MOT...LOC 0354Z 284DEG 43KT 3076 8836 3062 8847 3043 8901 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+073 
+WUUS54 KMOB 200354 RRA
+SVRMOB
+ALC039-FLC091-200430-
+/O.NEW.KMOB.SV.W.0101.200420T0354Z-200420T0430Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1054 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Covington County in south central Alabama...
+  Northeastern Okaloosa County in northwestern Florida...
+
+* Until 1130 PM CDT.
+
+* At 1054 PM CDT, a severe thunderstorm was located 11 miles
+  northwest of Lockhart, or 11 miles south of Andalusia, moving
+  southeast at 55 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Andalusia, Florala, Laurel Hill, Lockhart and Heath. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3099 8639 3076 8639 3109 8670 3113 8670
+      3142 8647 3118 8619 3100 8619
+TIME...MOT...LOC 0354Z 310DEG 48KT 3115 8644 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+161 
+WUUS54 KMOB 200340
+SVRMOB
+ALC039-041-200415-
+/O.NEW.KMOB.SV.W.0099.200420T0340Z-200420T0415Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1040 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Crenshaw County in south central Alabama...
+  Northeastern Covington County in south central Alabama...
+
+* Until 1115 PM CDT.
+
+* At 1039 PM CDT, severe thunderstorms were located along a line
+  extending from 3 miles north of Petrey to 4 miles north of Gantt,
+  moving east at 60 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Opp, Luverne, Brantley, Rutledge, Dozier, Glenwood and Petrey. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3153 8620 3117 8619 3148 8654 3152 8654
+      3153 8650 3159 8650 3197 8626 3196 8619
+      3189 8617 3179 8620 3179 8615 3166 8615
+      3162 8618 3162 8615 3154 8614
+TIME...MOT...LOC 0339Z 283DEG 53KT 3189 8623 3147 8646 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+160 
+WUUS54 KMOB 200338
+SVRMOB
+ALC097-MSC039-200430-
+/O.NEW.KMOB.SV.W.0098.200420T0338Z-200420T0430Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1038 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  West central Mobile County in southwestern Alabama...
+  Southern George County in southeastern Mississippi...
+
+* Until 1130 PM CDT.
+
+* At 1038 PM CDT, a severe thunderstorm was located 10 miles
+  northwest of Wade, or 14 miles southwest of Lucedale, moving east
+  at 65 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Midtown Mobile, Downtown Mobile, Prichard, Tillmans Corner,
+  Saraland, Chickasaw, Satsuma, Semmes, Tanner Williams, I65 And
+  I165, Mobile Regional Airport, Wilmer, I65 And AL 158 and I10 And
+  I65.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for southwestern
+Alabama...and southeastern Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3074 8841 3074 8884 3085 8885 3086 8800
+      3077 8802 3067 8802 3075 8803 3074 8805
+      3066 8803 3064 8806 3060 8806 3060 8811
+      3059 8812 3058 8841
+TIME...MOT...LOC 0338Z 270DEG 56KT 3074 8871 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+046 
+WUUS54 KMOB 200335
+SVRMOB
+ALC035-039-053-200400-
+/O.NEW.KMOB.SV.W.0097.200420T0335Z-200420T0400Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+1035 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Escambia County in south central Alabama...
+  Southeastern Conecuh County in south central Alabama...
+  Covington County in south central Alabama...
+
+* Until 1100 PM CDT.
+
+* At 1035 PM CDT, a severe thunderstorm was located 11 miles
+  southwest of River Falls, or 12 miles west of Andalusia, moving
+  southeast at 80 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Andalusia, Florala, River Falls, Red Level, Lockhart, Heath and
+  Gantt.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3099 8627 3099 8670 3123 8688 3153 8659
+      3152 8658 3117 8619 3100 8619
+TIME...MOT...LOC 0335Z 307DEG 68KT 3125 8669 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+127 
+WUUS54 KMOB 200242
+SVRMOB
+ALC003-025-053-097-FLC033-200330-
+/O.NEW.KMOB.SV.W.0096.200420T0242Z-200420T0330Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+942 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northeastern Mobile County in southwestern Alabama...
+  Northern Baldwin County in southwestern Alabama...
+  Southern Clarke County in southwestern Alabama...
+  Southwestern Escambia County in south central Alabama...
+  Northwestern Escambia County in northwestern Florida...
+
+* Until 1030 PM CDT.
+
+* At 942 PM CDT, a severe thunderstorm was located over Calvert, or
+  14 miles east of Citronelle, moving southeast at 45 mph.
+
+  HAZARD...60 mph wind gusts and nickel size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Bay Minette, Atmore, Century, Flomaton, Stockton, McCullough, Mount
+  Vernon, Pollard, Bratt, I65 And CR 1, I65 And AL 21, I65 And AL
+  225, Movico and Poarch Creek Reservation.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 400 AM CDT for south central
+and southwestern Alabama...and northwestern Florida.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3105 8818 3114 8810 3114 8802 3117 8799
+      3116 8794 3121 8795 3123 8793 3126 8799
+      3127 8798 3113 8707 3100 8716 3096 8722
+      3097 8723 3092 8729 3089 8728 3085 8731
+      3081 8729 3066 8738
+TIME...MOT...LOC 0242Z 300DEG 37KT 3115 8799 
+
+HAIL...0.88IN
+WIND...60MPH
+ 
+$$
+
+JLH
+
+
+
+333 
+WUUS54 KMOB 200203
+SVRMOB
+MSC041-200300-
+/O.NEW.KMOB.SV.W.0095.200420T0203Z-200420T0300Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+903 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Greene County in southeastern Mississippi...
+
+* Until 1000 PM CDT.
+
+* At 902 PM CDT, a severe thunderstorm was located over New Augusta, 
+  or 14 miles southwest of Richton, moving east at 45 mph. 
+  Additional strong to severe storms are also occurring in Greene 
+  County. 
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Leakesville and McLain. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southeastern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Torrential rainfall is occurring with this storm, and may lead to
+flash flooding. Do not drive your vehicle through flooded roadways.
+
+&&
+
+LAT...LON 3139 8884 3143 8845 3114 8844 3106 8884
+TIME...MOT...LOC 0202Z 261DEG 39KT 3117 8905 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+966 
+WUUS54 KMOB 200150
+SVRMOB
+ALC129-200245-
+/O.NEW.KMOB.SV.W.0094.200420T0150Z-200420T0245Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+850 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southern Washington County in southwestern Alabama...
+
+* Until 945 PM CDT.
+
+* At 849 PM CDT, a severe thunderstorm was located 10 miles west of
+  Fruitdale, or 10 miles north of Leakesville, moving east at 45 mph.
+
+  HAZARD...60 mph wind gusts and penny size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Wagarville, Deer Park, Tibbie, Fruitdale and McIntosh. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3148 8792 3145 8792 3144 8793 3143 8792
+      3140 8791 3138 8794 3139 8791 3132 8790
+      3134 8792 3131 8793 3131 8796 3129 8795
+      3127 8795 3126 8799 3123 8793 3118 8795
+      3116 8843 3145 8845
+TIME...MOT...LOC 0149Z 261DEG 39KT 3130 8858 
+
+TORNADO...POSSIBLE
+HAIL...0.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+563 
+WUUS54 KMOB 200145
+SVRMOB
+MSC111-200230-
+/O.NEW.KMOB.SV.W.0093.200420T0145Z-200420T0230Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+845 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Perry County in southeastern Mississippi...
+
+* Until 930 PM CDT.
+
+* At 845 PM CDT, a severe thunderstorm was located 10 miles west of 
+  New Augusta, moving east at 45 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Richton, Beaumont and New Augusta. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southeastern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3137 8915 3138 8884 3105 8884 3103 8915
+TIME...MOT...LOC 0145Z 268DEG 41KT 3121 8926 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+538 
+WUUS54 KMOB 200058
+SVRMOB
+MSC111-200145-
+/O.NEW.KMOB.SV.W.0092.200420T0058Z-200420T0145Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+758 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Perry County in southeastern Mississippi...
+
+* Until 845 PM CDT.
+
+* At 758 PM CDT, a severe thunderstorm was located 5 miles northwest
+  of Mclaurin, or 6 miles south of Hattiesburg, moving east at 45
+  mph.
+
+  HAZARD...60 mph wind gusts and half dollar size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Richton, Beaumont and New Augusta. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southeastern
+Mississippi.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Large hail and damaging winds and continuous cloud to ground
+lightning is occurring with this storm. Move indoors immediately.
+Lightning is one of nature's leading killers. Remember, if you can
+hear thunder, you are close enough to be struck by lightning.
+
+&&
+
+LAT...LON 3143 8915 3143 8884 3114 8884 3111 8915
+TIME...MOT...LOC 0058Z 262DEG 40KT 3122 8928 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+
+
+308 
+WUUS54 KMOB 200054
+SVRMOB
+ALC041-200145-
+/O.NEW.KMOB.SV.W.0091.200420T0054Z-200420T0145Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+754 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Crenshaw County in south central Alabama...
+
+* Until 845 PM CDT.
+
+* At 754 PM CDT, a severe thunderstorm was located 8 miles east of
+  Greenville, moving east at 50 mph.
+
+  HAZARD...70 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect considerable 
+           tree damage. Wind damage is also likely to mobile homes, 
+           roofs, and outbuildings.
+
+* Locations impacted include...
+  Luverne, Rutledge, Petrey and Highland Home. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+Remain alert for a possible tornado! Tornadoes can develop quickly
+from severe thunderstorms. If you spot a tornado go at once into the
+basement or small central room in a sturdy structure.
+
+&&
+
+LAT...LON 3170 8615 3172 8644 3183 8645 3184 8644
+      3186 8645 3196 8645 3196 8641 3197 8640
+      3202 8641 3205 8640 3205 8630 3197 8630
+      3196 8618 3189 8617 3183 8618 3181 8620
+      3179 8620 3179 8615
+TIME...MOT...LOC 0054Z 263DEG 43KT 3184 8648 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...70MPH
+ 
+$$
+
+JLH
+
+
+
+136 
+WUUS54 KMOB 200030
+SVRMOB
+ALC013-200100-
+/O.NEW.KMOB.SV.W.0090.200420T0030Z-200420T0100Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+730 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Butler County in south central Alabama...
+
+* Until 800 PM CDT.
+
+* At 730 PM CDT, severe thunderstorms were located along a line
+  extending from 16 miles south of Belknap to 16 miles west of
+  Lowndes County Airport to 14 miles west of Greenville to 6 miles
+  southeast of Pine Apple, moving east at 50 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Greenville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3175 8645 3177 8691 3182 8691 3196 8687
+      3196 8645 3178 8645 3176 8644
+TIME...MOT...LOC 0030Z 267DEG 42KT 3198 8693 3194 8687 3188 8685 3180
+8692
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+JLH
+
+
+
+066 
+WUUS54 KMOB 192314
+SVRMOB
+ALC025-192345-
+/O.NEW.KMOB.SV.W.0089.200419T2314Z-200419T2345Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+614 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Clarke County in southwestern Alabama...
+
+* Until 645 PM CDT.
+
+* At 613 PM CDT, severe thunderstorms were located along a line
+  extending from 8 miles southwest of Dixons Mill to 13 miles
+  northwest of Grove Hill to Coffeeville, moving east at 45 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Grove Hill, Coffeeville and Fulton. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+and southwestern Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3189 8767 3188 8767 3188 8765 3177 8762
+      3169 8771 3175 8810 3183 8806 3191 8801
+TIME...MOT...LOC 2313Z 273DEG 39KT 3197 8789 3183 8796 3174 8808 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+836 
+WUUS54 KMOB 192200
+SVRMOB
+ALC023-025-192300-
+/O.NEW.KMOB.SV.W.0088.200419T2200Z-200419T2300Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+500 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Choctaw County in southwestern Alabama...
+  Northwestern Clarke County in southwestern Alabama...
+
+* Until 600 PM CDT.
+
+* At 459 PM CDT, severe thunderstorms were located along a line
+  extending from Meridian to 4 miles north of Stonewall to 6 miles
+  northwest of Heidelberg, moving east at 65 mph.
+
+  HAZARD...60 mph wind gusts.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Expect damage to roofs, siding, and trees.
+
+* Locations impacted include...
+  Butler, Lisman, Pennington and Toxey. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3230 8794 3230 8798
+      3228 8802 3218 8801 3215 8802 3214 8804
+      3211 8805 3209 8804 3206 8807 3207 8810
+      3205 8812 3201 8811 3201 8809 3199 8806
+      3193 8809 3190 8847 3231 8842
+TIME...MOT...LOC 2159Z 263DEG 56KT 3237 8873 3220 8880 3193 8909 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+
+
+525 
+WUUS54 KMOB 192115
+SVRMOB
+ALC023-192200-
+/O.NEW.KMOB.SV.W.0087.200419T2115Z-200419T2200Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+415 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Choctaw County in southwestern Alabama...
+
+* Until 500 PM CDT.
+
+* At 414 PM CDT, a severe thunderstorm was located near Snell, or 14
+  miles west of Butler, moving northeast at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Butler, Lisman and Pennington. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for southwestern
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Large hail and damaging winds and continuous cloud to ground
+lightning is occurring with this storm. Move indoors immediately.
+Lightning is one of nature's leading killers. Remember, if you can
+hear thunder, you are close enough to be struck by lightning.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3228 8794 3230 8794
+      3230 8800 3228 8801 3228 8802 3226 8801
+      3218 8801 3215 8802 3214 8804 3209 8805
+      3203 8846 3231 8842
+TIME...MOT...LOC 2114Z 243DEG 35KT 3216 8845 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+CGAL
+
+
+
+271 
+WUUS54 KMOB 192058
+SVRMOB
+ALC013-041-192145-
+/O.NEW.KMOB.SV.W.0086.200419T2058Z-200419T2145Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+358 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Butler County in south central Alabama...
+  Central Crenshaw County in south central Alabama...
+
+* Until 445 PM CDT.
+
+* At 358 PM CDT, a severe thunderstorm was located 11 miles southwest
+  of Rutledge, or 14 miles west of Luverne, moving northeast at 45
+  mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Luverne, Rutledge, Petrey and Highland Home. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 1100 PM CDT for south central
+Alabama.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3154 8649 3163 8661 3199 8630 3197 8630
+      3197 8620 3196 8619 3193 8618 3189 8617
+      3186 8618 3183 8618 3181 8620 3179 8620
+      3179 8615 3175 8615
+TIME...MOT...LOC 2058Z 220DEG 41KT 3165 8649 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+JLH
+
+
+
+882 
+WUUS54 KMOB 192050
+SVRMOB
+ALC041-192115-
+/O.NEW.KMOB.SV.W.0085.200419T2050Z-200419T2115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+350 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Southeastern Crenshaw County in south central Alabama...
+
+* Until 415 PM CDT.
+
+* At 350 PM CDT, a severe thunderstorm was located 6 miles south of
+  Brantley, or 10 miles northwest of Elba, moving northeast at 35
+  mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Glenwood.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3153 8616 3153 8620 3144 8619 3144 8626
+      3146 8626 3146 8628 3152 8628 3153 8629
+      3170 8615 3166 8615 3166 8616 3165 8616
+      3163 8618 3162 8618 3162 8615 3154 8614
+TIME...MOT...LOC 2050Z 222DEG 30KT 3150 8622 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+JLH
+
+
+
+005 
+WUUS54 KMOB 192024
+SVRMOB
+ALC023-192115-
+/O.NEW.KMOB.SV.W.0084.200419T2024Z-200419T2115Z/
+
+BULLETIN - IMMEDIATE BROADCAST REQUESTED
+Severe Thunderstorm Warning
+National Weather Service Mobile AL
+324 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Mobile has issued a
+
+* Severe Thunderstorm Warning for...
+  Northern Choctaw County in southwestern Alabama...
+
+* Until 415 PM CDT.
+
+* At 323 PM CDT, a severe thunderstorm was located 6 miles north of
+  Toxey, or 9 miles southwest of Butler, moving northeast at 40 mph.
+
+  HAZARD...60 mph wind gusts and quarter size hail.
+
+  SOURCE...Radar indicated.
+
+  IMPACT...Hail damage to vehicles is expected. Expect wind damage 
+           to roofs, siding, and trees.
+
+* Locations impacted include...
+  Butler, Lisman and Pennington. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3231 8793 3228 8793 3228 8794 3230 8794
+      3230 8798 3228 8802 3226 8801 3219 8801
+      3192 8825 3194 8847 3231 8842
+TIME...MOT...LOC 2023Z 207DEG 37KT 3201 8835 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+CGAL
+
+

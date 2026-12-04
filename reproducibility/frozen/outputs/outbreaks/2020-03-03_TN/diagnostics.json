@@ -1,0 +1,575 @@
+{
+  "n_events": 58,
+  "n_segments": 187,
+  "events_missing_new": [],
+  "events_end_inferred_from_vtec": [
+    "KMEG.SV.W.0049.2020",
+    "KOHX.SV.W.0039.2020",
+    "KPAH.TO.W.0009.2020",
+    "KPAH.TO.W.0011.2020",
+    "KPAH.TO.W.0016.2020",
+    "KPAH.TO.W.0018.2020"
+  ],
+  "etn_gaps": {},
+  "update_gaps": [
+    {
+      "event": "KPAH.SV.W.0016.2020",
+      "from": "2020-03-03T00:05:00+00:00",
+      "to": "2020-03-03T00:36:00+00:00",
+      "minutes": 31
+    },
+    {
+      "event": "KPAH.SV.W.0018.2020",
+      "from": "2020-03-03T01:13:00+00:00",
+      "to": "2020-03-03T01:56:00+00:00",
+      "minutes": 43
+    },
+    {
+      "event": "KPAH.SV.W.0019.2020",
+      "from": "2020-03-03T01:44:00+00:00",
+      "to": "2020-03-03T02:17:00+00:00",
+      "minutes": 33
+    },
+    {
+      "event": "KPAH.SV.W.0027.2020",
+      "from": "2020-03-03T06:33:00+00:00",
+      "to": "2020-03-03T07:06:00+00:00",
+      "minutes": 33
+    },
+    {
+      "event": "KOHX.SV.W.0044.2020",
+      "from": "2020-03-03T08:13:00+00:00",
+      "to": "2020-03-03T08:50:00+00:00",
+      "minutes": 37
+    }
+  ],
+  "segments_without_names_frac": 0.04201680672268908,
+  "per_event": {
+    "KMEG.SV.W.0045.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-02T00:55:00+00:00",
+      "last_issue": "2020-03-02T01:26:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.SV.W.0013.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-02T22:28:00+00:00",
+      "last_issue": "2020-03-02T23:01:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.SV.W.0014.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-02T23:13:00+00:00",
+      "last_issue": "2020-03-02T23:37:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.SV.W.0015.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-02T23:53:00+00:00",
+      "last_issue": "2020-03-03T00:08:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.SV.W.0016.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T00:05:00+00:00",
+      "last_issue": "2020-03-03T00:36:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0008.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T00:14:00+00:00",
+      "last_issue": "2020-03-03T00:46:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.SV.W.0017.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T00:26:00+00:00",
+      "last_issue": "2020-03-03T00:52:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0009.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": false,
+      "first_issue": "2020-03-03T00:53:00+00:00",
+      "last_issue": "2020-03-03T01:11:00+00:00",
+      "products_without_names": 0
+    },
+    "KPAH.SV.W.0018.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T01:13:00+00:00",
+      "last_issue": "2020-03-03T01:56:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0010.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T01:20:00+00:00",
+      "last_issue": "2020-03-03T01:46:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.TO.W.0011.2020": {
+      "n_updates": 1,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": false,
+      "first_issue": "2020-03-03T01:28:00+00:00",
+      "last_issue": "2020-03-03T01:28:00+00:00",
+      "products_without_names": 0
+    },
+    "KPAH.SV.W.0019.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T01:44:00+00:00",
+      "last_issue": "2020-03-03T02:17:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0012.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T01:55:00+00:00",
+      "last_issue": "2020-03-03T02:06:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.SV.W.0020.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T02:07:00+00:00",
+      "last_issue": "2020-03-03T02:44:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.SV.W.0021.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T02:08:00+00:00",
+      "last_issue": "2020-03-03T02:38:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0013.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T02:12:00+00:00",
+      "last_issue": "2020-03-03T02:40:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0014.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T02:16:00+00:00",
+      "last_issue": "2020-03-03T02:49:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0015.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T02:22:00+00:00",
+      "last_issue": "2020-03-03T02:50:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.TO.W.0016.2020": {
+      "n_updates": 1,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": false,
+      "first_issue": "2020-03-03T02:45:00+00:00",
+      "last_issue": "2020-03-03T02:45:00+00:00",
+      "products_without_names": 0
+    },
+    "KPAH.SV.W.0022.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T02:56:00+00:00",
+      "last_issue": "2020-03-03T03:43:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.SV.W.0023.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T03:04:00+00:00",
+      "last_issue": "2020-03-03T03:23:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.TO.W.0017.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T03:13:00+00:00",
+      "last_issue": "2020-03-03T03:51:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.SV.W.0024.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T03:32:00+00:00",
+      "last_issue": "2020-03-03T04:04:00+00:00",
+      "products_without_names": 2
+    },
+    "KMEG.SV.W.0046.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T03:39:00+00:00",
+      "last_issue": "2020-03-03T04:17:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.TO.W.0008.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T04:00:00+00:00",
+      "last_issue": "2020-03-03T04:18:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0047.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T04:01:00+00:00",
+      "last_issue": "2020-03-03T04:41:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.TO.W.0018.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": false,
+      "first_issue": "2020-03-03T04:10:00+00:00",
+      "last_issue": "2020-03-03T04:21:00+00:00",
+      "products_without_names": 0
+    },
+    "KPAH.TO.W.0019.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T04:30:00+00:00",
+      "last_issue": "2020-03-03T05:06:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0048.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T04:45:00+00:00",
+      "last_issue": "2020-03-03T05:26:00+00:00",
+      "products_without_names": 2
+    },
+    "KMEG.TO.W.0009.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T05:02:00+00:00",
+      "last_issue": "2020-03-03T05:27:00+00:00",
+      "products_without_names": 2
+    },
+    "KPAH.SV.W.0025.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T05:10:00+00:00",
+      "last_issue": "2020-03-03T05:37:00+00:00",
+      "products_without_names": 2
+    },
+    "KOHX.TO.W.0004.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T05:13:00+00:00",
+      "last_issue": "2020-03-03T05:45:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.TO.W.0005.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T05:40:00+00:00",
+      "last_issue": "2020-03-03T06:00:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0038.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T05:43:00+00:00",
+      "last_issue": "2020-03-03T06:26:00+00:00",
+      "products_without_names": 2
+    },
+    "KMEG.SV.W.0049.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": false,
+      "first_issue": "2020-03-03T05:56:00+00:00",
+      "last_issue": "2020-03-03T06:32:00+00:00",
+      "products_without_names": 0
+    },
+    "KOHX.SV.W.0039.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": false,
+      "first_issue": "2020-03-03T06:11:00+00:00",
+      "last_issue": "2020-03-03T06:19:00+00:00",
+      "products_without_names": 0
+    },
+    "KPAH.SV.W.0026.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T06:13:00+00:00",
+      "last_issue": "2020-03-03T06:35:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0050.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T06:25:00+00:00",
+      "last_issue": "2020-03-03T06:45:00+00:00",
+      "products_without_names": 1
+    },
+    "KPAH.SV.W.0027.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T06:33:00+00:00",
+      "last_issue": "2020-03-03T07:06:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.TO.W.0006.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T06:35:00+00:00",
+      "last_issue": "2020-03-03T06:59:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0040.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T06:46:00+00:00",
+      "last_issue": "2020-03-03T07:21:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.TO.W.0007.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T06:53:00+00:00",
+      "last_issue": "2020-03-03T07:23:00+00:00",
+      "products_without_names": 3
+    },
+    "KOHX.TO.W.0008.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:17:00+00:00",
+      "last_issue": "2020-03-03T07:30:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0041.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:28:00+00:00",
+      "last_issue": "2020-03-03T07:52:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0042.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:37:00+00:00",
+      "last_issue": "2020-03-03T07:54:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0051.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:38:00+00:00",
+      "last_issue": "2020-03-03T08:08:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.TO.W.0009.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:48:00+00:00",
+      "last_issue": "2020-03-03T08:15:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0052.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:50:00+00:00",
+      "last_issue": "2020-03-03T08:09:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0043.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:50:00+00:00",
+      "last_issue": "2020-03-03T08:25:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.TO.W.0010.2020": {
+      "n_updates": 4,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T07:56:00+00:00",
+      "last_issue": "2020-03-03T08:16:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.TO.W.0011.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T08:12:00+00:00",
+      "last_issue": "2020-03-03T08:40:00+00:00",
+      "products_without_names": 2
+    },
+    "KOHX.SV.W.0044.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T08:13:00+00:00",
+      "last_issue": "2020-03-03T08:50:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0045.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T08:13:00+00:00",
+      "last_issue": "2020-03-03T08:28:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0046.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T08:18:00+00:00",
+      "last_issue": "2020-03-03T08:44:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0053.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T08:53:00+00:00",
+      "last_issue": "2020-03-03T09:22:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0054.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T09:11:00+00:00",
+      "last_issue": "2020-03-03T09:43:00+00:00",
+      "products_without_names": 1
+    },
+    "KOHX.SV.W.0047.2020": {
+      "n_updates": 2,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T09:47:00+00:00",
+      "last_issue": "2020-03-03T10:04:00+00:00",
+      "products_without_names": 1
+    },
+    "KMEG.SV.W.0055.2020": {
+      "n_updates": 3,
+      "first_action": "NEW",
+      "has_new": true,
+      "explicit_end": true,
+      "first_issue": "2020-03-03T09:55:00+00:00",
+      "last_issue": "2020-03-03T10:39:00+00:00",
+      "products_without_names": 2
+    }
+  },
+  "notes": [
+    "ETN gaps can be legitimate (warnings issued outside the fetched dates or for other phenomena); check each against the IEM VTEC browser before treating it as a missing product.",
+    "events_end_inferred_from_vtec are not leaks: the end time used is the one known at each moment."
+  ]
+}

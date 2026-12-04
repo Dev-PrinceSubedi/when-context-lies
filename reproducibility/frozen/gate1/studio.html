@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When Context Lies — Annotation Studio</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mute:#6b7280; --line:#e3e6eb; --acc:#2557d6;
+          --ok:#1b8a4b; --bad:#c0392b; --warn:#b7791f; --blind:#6b3fa0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; align-items:center; gap:16px; padding:10px 16px; background:var(--card); border-bottom:1px solid var(--line); }
+  header h1 { font-size:15px; margin:0; }
+  #progress, .kbd { color:var(--mute); font-size:12px; }
+  main { display:grid; grid-template-columns:210px 1fr; height:calc(100vh - 46px); }
+  #list { overflow:auto; border-right:1px solid var(--line); background:var(--card); }
+  #list .item { padding:7px 10px; border-bottom:1px solid var(--line); cursor:pointer; display:flex; justify-content:space-between; gap:6px; font-size:13px; }
+  #list .item:hover { background:#eef2fb; } #list .item.sel { background:#dfe7fb; }
+  .badge { font-size:11px; padding:1px 7px; border-radius:9px; background:#eceff3; color:var(--mute); white-space:nowrap; }
+  .b-blind { background:#efe6f8; color:var(--blind); } .b-done { background:#e3f3ea; color:var(--ok); }
+  .b-assisted { background:#e6edfb; color:var(--acc); } .b-wait { background:#fdf0dc; color:var(--warn); }
+  #pane { overflow:auto; padding:14px 18px 80px; max-width:1100px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin-bottom:12px; }
+  .banner { padding:8px 12px; border-radius:6px; margin:8px 0; font-weight:600; }
+  .banner.blind { background:#efe6f8; color:var(--blind); } .banner.assist { background:#e6edfb; color:var(--acc); } .banner.wait { background:#fdf0dc; color:var(--warn); }
+  #bar { position:relative; height:30px; background:#eceff3; border-radius:6px; cursor:pointer; margin:8px 0 4px; overflow:hidden; }
+  #scored { position:absolute; top:0; bottom:0; background:#cdd9f6; }
+  #heard { position:absolute; left:0; right:0; bottom:0; height:6px; }
+  #head { position:absolute; top:0; bottom:0; width:2px; background:var(--bad); }
+  .tick { position:absolute; top:0; height:24px; width:2px; background:var(--ink); opacity:.55; }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  button { font:inherit; font-size:14px; padding:6px 11px; border:1px solid var(--line); border-radius:7px; background:#fff; cursor:pointer; }
+  button:hover:not(:disabled) { border-color:var(--acc); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  button.primary { background:var(--acc); color:#fff; border-color:var(--acc); }
+  button.on { background:var(--ink); color:#fff; }
+  .text { line-height:1.9; font-size:15px; }
+  .w { padding:1px 1px; border-radius:3px; cursor:pointer; } .w:hover { background:#fff3bf; }
+  .w.out { color:#a0a4ab; } .w.now { background:#ffe066; } .w.nm { font-weight:600; border-bottom:2px solid var(--ok); }
+  .name { display:grid; grid-template-columns:70px 1fr auto; gap:10px; align-items:center; padding:8px 6px; border-bottom:1px solid var(--line); }
+  .name:last-child { border-bottom:none; }
+  .name.need { box-shadow: inset 4px 0 var(--warn); }
+  .name.st-accept, .name.st-correct, .name.st-added { background:#f1faf4; }
+  .name.st-reject, .name.st-duplicate { background:#fafafa; } .name.st-reject .nm-text, .name.st-duplicate .nm-text { text-decoration:line-through; color:var(--mute); }
+  .name.st-uncertain { background:#fff6e6; }
+  .nm-text { font-size:16px; font-weight:600; }
+  .meta { font-size:12px; color:var(--mute); }
+  .flag { font-size:12px; color:var(--warn); margin-left:6px; }
+  .acts button { padding:5px 9px; }
+  .acts .ok.sel { background:var(--ok); color:#fff; border-color:var(--ok); }
+  .acts .no.sel { background:var(--bad); color:#fff; border-color:var(--bad); }
+  .acts .un.sel { background:var(--warn); color:#fff; border-color:var(--warn); }
+  .acts .ed.sel { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .sub { grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:8px; align-items:center; padding:6px 0 2px 80px; }
+  input[type=text], select { font:inherit; font-size:14px; padding:4px 6px; border:1px solid var(--line); border-radius:5px; }
+  #addName { width:240px; }
+  #problems { color:var(--bad); white-space:pre-wrap; font-size:13px; }
+  #msg { color:var(--ok); font-weight:600; }
+  .row2 { display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+  .chip { padding:3px 9px; border-radius:12px; border:1px solid var(--line); cursor:pointer; font-size:13px; }
+  .chip.on { background:var(--ink); color:#fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>When Context Lies — Annotation Studio</h1>
+  <span id="progress"></span>
+  <span class="kbd">Space play/pause · ←/→ 2 s · A type a missing name · [ ] speed</span>
+</header>
+<main>
+  <div id="list"></div>
+  <div id="pane"><div class="card">Pick a clip on the left.</div></div>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script>
+"use strict";
+const $ = (s, el = document) => el.querySelector(s);
+const el = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v;
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v !== null && v !== undefined && v !== false) e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids) if (k !== null && k !== undefined && k !== false) e.append(k);
+  return e;
+};
+const TYPES = ["place", "county", "road", "state", "region", "water", "landmark", "other"];
+const KEEP = new Set(["accept", "correct", "uncertain", "added"]);
+const audio = $("#audio");
+let S = null, C = null, dirty = false, speed = 1, activeMs = 0, lastTick = null;
+let heard = null, lastT = null, newType = "place", open = {};
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+const stageLabel = s => ({"blind": ["blind pass", "b-blind"], "blind-done": ["blind done", "b-wait"],
+  "not-released": ["no transcript", "b-wait"], "assisted": ["to review", "b-assisted"], "assisted-done": ["finished", "b-done"]}[s]);
+const blindStage = () => C.stage === "blind" || C.stage === "blind-done";
+
+async function loadState(selectId) {
+  S = await api("/api/state");
+  const L = $("#list"); L.innerHTML = "";
+  for (const c of S.clips) {
+    const [lab, cls] = stageLabel(c.stage);
+    L.append(el("div", {class: "item" + (C && C.clip_id === c.clip_id ? " sel" : ""), onclick: () => openClip(c.clip_id)},
+      el("span", {text: `${c.order}. ${c.clip_id}${c.practice ? " · practice" : ""}`}), el("span", {class: "badge " + cls, text: lab})));
+  }
+  const done = S.clips.filter(c => c.stage === "assisted-done").length;
+  $("#progress").textContent = (S.max_tier === 0 ? "PRACTICE MODE · " : `tiers ≤ ${S.max_tier} · `) + `${done}/${S.clips.length} finished`;
+  if (selectId) openClip(selectId, true);
+}
+
+async function openClip(id, force) {
+  if (dirty && !force && !confirm("Unsaved changes on this clip. Leave without saving?")) return;
+  C = await api("/api/clip?id=" + id);
+  dirty = false; activeMs = 0; lastTick = performance.now(); open = {};
+  heard = new Uint8Array(Math.ceil(C.clip_len * 4) + 1); lastT = null;
+  if (!blindStage()) { const pb = C.window.played_bins || ""; if (pb.length === heard.length) for (let i = 0; i < pb.length; i++) heard[i] = pb[i] === "1" ? 1 : 0; }
+  if (!C.window.content) C.window.content = "weather";
+  if (!C.window.audio_quality) C.window.audio_quality = "good";
+  audio.src = "/audio?id=" + id; audio.playbackRate = speed;
+  render();
+  document.querySelectorAll("#list .item").forEach(e => e.classList.toggle("sel", e.textContent.startsWith(C.order + ". ")));
+}
+
+// ---------- listening coverage (scored part only); seeking does not count as heard
+function markHeard(a, b) { for (let i = Math.floor(a * 4); i <= Math.floor(b * 4) && i < heard.length; i++) heard[i] = 1; }
+function coverage() {
+  if (!heard) return 0; let n = 0, k = 0;
+  for (let i = Math.ceil(C.scored_from * 4); i < Math.floor(C.scored_to * 4); i++) { n++; k += heard[i]; }
+  return n ? k / n : 0;
+}
+const minutesKey = () => (!blindStage() && C.blind_first) ? "assisted_minutes" : "minutes_spent";
+const totalMinutes = () => (parseFloat(C.window[minutesKey()]) || 0) + activeMs / 60000;
+
+// ---------- layout
+function render() {
+  const P = $("#pane"); P.innerHTML = "";
+  const banner = blindStage()
+    ? el("div", {class: "banner blind", text: "BLIND PASS — no suggestions. Listen and add every place name you hear in the scored (blue) part."})
+    : C.stage === "not-released" ? el("div", {class: "banner wait", text: "No suggestions yet for this clip (run assist for its tier)."})
+    : el("div", {class: "banner assist", text: "Listen to the whole blue part. Fix what's wrong, add what's missing, then confirm the rest."});
+  P.append(el("div", {class: "card"},
+    el("div", {class: "row2"}, el("b", {text: `Clip ${C.order} — ${C.clip_id}`}),
+      el("span", {class: "badge", text: C.practice ? "practice (not scored)" : `tier ${C.tier}`}),
+      C.blind_first ? el("span", {class: "badge b-blind", text: "blind-first clip"}) : null),
+    banner, player()));
+  if (C.stage === "not-released") return;
+  if (C.transcript) P.append(transcript());
+  P.append(namesCard(), finishCard());
+  paintBar(); updateFoot();
+}
+
+function player() {
+  const bar = el("div", {id: "bar", onclick: e => { const r = e.currentTarget.getBoundingClientRect(); audio.currentTime = (e.clientX - r.left) / r.width * C.clip_len; }},
+    el("div", {id: "scored"}), el("canvas", {id: "heard"}), el("div", {id: "head"}));
+  return el("div", {}, bar, el("div", {class: "controls"},
+    el("button", {class: "primary", id: "play", text: "▶ Play", onclick: () => audio.paused ? audio.play() : audio.pause()}),
+    el("button", {text: "Play blue part", onclick: () => { gapMode = false; audio.currentTime = C.scored_from; audio.play(); }}),
+    blindStage() ? null : el("button", {id: "gapBtn", text: "▶ Play unheard parts", title: "plays only the grey parts of the blue bar, one after another",
+      onclick: () => { const g = nextGap(C.scored_from); if (g === null) { alert("Nothing left — you have heard the whole blue part."); return; } gapMode = true; audio.currentTime = Math.max(C.scored_from, g - 0.5); audio.play(); }}),
+    ...[0.75, 1, 1.25].map(v => el("button", {class: v === speed ? "on" : "", text: v + "×", onclick: () => setSpeed(v)})),
+    el("span", {id: "time", class: "kbd"}), el("span", {id: "cov", class: "kbd"})));
+}
+// gap listening: start of the first unheard 0.25 s bin at or after t (scored part only), or null
+let gapMode = false;
+function nextGap(t) {
+  if (!heard) return null;
+  for (let i = Math.max(Math.ceil(C.scored_from * 4), Math.floor(t * 4)); i < Math.floor(C.scored_to * 4); i++) if (!heard[i]) return i / 4;
+  return null;
+}
+function setSpeed(v) { speed = v; audio.playbackRate = v; document.querySelectorAll(".controls button").forEach(b => { if (/×$/.test(b.textContent)) b.classList.toggle("on", b.textContent === v + "×"); }); }
+function paintBar() {
+  const s = $("#scored"); if (!s) return;
+  s.style.left = (C.scored_from / C.clip_len * 100) + "%"; s.style.width = ((C.scored_to - C.scored_from) / C.clip_len * 100) + "%";
+  const bar = $("#bar"); bar.querySelectorAll(".tick").forEach(t => t.remove());
+  for (const r of C.rows) { const t = parseFloat(r.onset_s); if (isNaN(t) || r.status === "reject" || r.status === "duplicate") continue;
+    const k = el("div", {class: "tick"}); k.style.left = (t / C.clip_len * 100) + "%"; bar.append(k); }
+  drawHeard();
+}
+function drawHeard() {
+  const cv = $("#heard"); if (!cv || !heard) return;
+  cv.width = heard.length; cv.height = 1; const g = cv.getContext("2d"); g.clearRect(0, 0, cv.width, 1); g.fillStyle = "#1b8a4b";
+  for (let i = 0; i < heard.length; i++) if (heard[i]) g.fillRect(i, 0, 1, 1);
+  cv.style.width = "100%"; cv.style.height = "6px";
+}
+
+function transcript() {
+  const card = el("div", {class: "card"});
+  const nameTimes = C.rows.filter(r => r.status !== "reject" && r.status !== "duplicate").map(r => parseFloat(r.onset_s));
+  const line = (words) => {
+    const box = el("div", {class: "text"});
+    for (const w of words) {
+      const out = w.start < C.scored_from || w.start >= C.scored_to;
+      const nm = nameTimes.some(t => Math.abs(t - w.start) < 0.35);
+      box.append(el("span", {class: "w" + (out ? " out" : "") + (nm ? " nm" : ""), "data-t": w.start, text: w.text,
+        title: (w.approx ? "~" : "") + w.start.toFixed(1) + " s — click to play from here",
+        onclick: () => { audio.currentTime = Math.max(0, w.start - 0.5); audio.play(); }}), " ");
+    }
+    if (!words.length) box.append(el("i", {class: "kbd", text: "not available"}));
+    return box;
+  };
+  const yt = el("div", {style: "display:none"}, el("div", {class: "kbd", text: "YouTube automatic captions"}), line(C.transcript.youtube));
+  card.append(el("div", {class: "row2"}, el("span", {class: "kbd", text: "Parakeet transcript — click a word to hear it. Bold = a suggested name. Grey = outside the blue part."}),
+    el("button", {text: "Show YouTube text", onclick: e => { const v = yt.style.display === "none"; yt.style.display = v ? "" : "none"; e.target.textContent = v ? "Hide YouTube text" : "Show YouTube text"; }})),
+    line(C.transcript.parakeet), yt);
+  return card;
+}
+
+// ---------- names
+const srcLabel = s => !s ? "added by you" : s.includes("+") ? s.replace("blind", "you (blind)").split("+").join(" + ") + " agree" : (s === "blind" ? "you (blind) only" : s + " only");
+function flags(r) {
+  const out = [], t = parseFloat(r.onset_s);
+  if (!r.source && !isNaN(t) && (t - C.scored_from < C.edge_s || C.scored_to - t < C.edge_s))
+    out.push("added near the edge — use ✎ Edit to check when it starts");
+  if (!blindStage() && r.source && !r._batch_ok && !r.status) {
+    if (!isNaN(t) && (t - C.scored_from < C.edge_s || C.scored_to - t < C.edge_s)) out.push("near the edge — check when it starts");
+    if (r.alternatives) out.push("heard differently: " + r.alternatives);
+    else if ((r.notes || "").includes("different name near same time")) out.push("another name at the same moment");
+    const ss = r.source.split("+");
+    if (!(ss.includes("parakeet") && ss.includes("youtube"))) out.push(ss.length > 1 ? "the two models don't both have it" : "only one source");
+    if (r.confidence === "uncertain") out.push("marked unsure in the blind pass");
+    if (r.boundary_cut === "Y") out.push("runs past the edge");
+  }
+  return out;
+}
+function namesCard() {
+  const blind = blindStage();
+  const list = el("div", {});
+  C.rows.forEach((r, i) => list.append(nameRow(r, i, blind)));
+  if (!C.rows.length) list.append(el("div", {class: "kbd", text: blind ? "No names yet." : "No suggested names for this clip."}));
+  const add = el("input", {type: "text", id: "addName", placeholder: "missing name, e.g. Gloster", onkeydown: e => { if (e.key === "Enter") addMissing(); }});
+  const chips = el("span", {}, ...["place", "county", "road", "other"].map(t => el("span", {class: "chip" + (t === newType ? " on" : ""), text: t,
+    onclick: e => { newType = t; chips.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c.textContent === t)); }})));
+  return el("div", {class: "card"},
+    el("div", {class: "row2"}, el("b", {text: blind ? "Names you heard" : "Suggested names"})), list,
+    el("div", {class: "row2", style: "margin-top:10px"}, el("b", {text: "Missing name?"}), add, chips,
+      el("button", {class: "primary", text: "+ Add at playhead", onclick: addMissing}),
+      el("span", {class: "kbd", text: "pause right after the name, then add — the time is taken from the playhead"})));
+}
+function addMissing() {
+  const inp = $("#addName"); const name = (inp.value || "").trim(); if (!name) { inp.focus(); return; }
+  const t = Math.min(Math.max(audio.currentTime - 0.8, C.scored_from), C.scored_to - 0.01);
+  C.rows.push({onset_s: (Math.floor(t * 100) / 100).toFixed(2), heard_as: name, type: newType, confidence: "clear", alternatives: "",
+    boundary_cut: "N", speaker: "", notes: "onset approximate (playhead)", status: blindStage() ? "" : "added", source: ""});
+  inp.value = ""; dirty = true; rerenderNames(); $("#addName").focus();
+}
+function rerenderNames() {
+  const cards = [...document.querySelectorAll("#pane .card")];
+  const nc = cards.find(c => c.querySelector("#addName")); if (nc) nc.replaceWith(namesCard());
+  paintBar(); updateFoot();
+}
+function setStatus(r, st, extra) { Object.assign(r, extra || {}); r.status = st; dirty = true; rerenderNames(); }
+
+function nameRow(r, i, blind) {
+  const t = parseFloat(r.onset_s); const fl = flags(r);
+  const decided = blind || !r.source ? true : !!r.status;
+  const row = el("div", {class: "name " + (r.status ? "st-" + r.status : "") + (!decided ? " need" : "")});
+  const play = el("button", {text: "▶ " + (isNaN(t) ? "?" : t.toFixed(1)), title: "play from 1 s before",
+    onclick: () => { audio.currentTime = Math.max(0, (isNaN(t) ? 0 : t) - 1); audio.play(); }});
+  const label = el("div", {}, el("span", {class: "nm-text", text: r.heard_as || "(inaudible)"}),
+    el("span", {class: "meta", text: `  ${r.type}${r.confidence === "uncertain" ? " · unsure" : ""} · ${blind ? "you" : srcLabel(r.source)}`}),
+    ...fl.map(f => el("span", {class: "flag", text: "⚠ " + f})));
+  const acts = el("div", {class: "acts"});
+  const B = (cls, txt, title, on, sel) => el("button", {class: cls + (sel ? " sel" : ""), text: txt, title, onclick: on});
+  if (blind || !r.source) {
+    acts.append(B("ed", "✎ Edit", "change name, type or time", () => toggle(i, "edit")),
+      B("un", "? Unsure", "you are not sure what was said", () => toggle(i, "unsure"), r.confidence === "uncertain"),
+      B("no", "✕ Remove", "delete this row", () => { C.rows.splice(i, 1); dirty = true; rerenderNames(); }));
+  } else {
+    const edited = (() => { try { const o = JSON.parse(r.suggested || "null"); return !!o && (o[0] !== r.heard_as || o[2] !== r.type || Math.abs(parseFloat(o[1]) - parseFloat(r.onset_s)) > 1e-9); } catch (e) { return false; } })();
+    acts.append(B("ok", "✓ Correct", edited ? "said as now shown (your edit)" : "said exactly as shown",
+      () => setStatus(r, edited ? "correct" : "accept", {confidence: ""}), r.status === "accept" || (edited && r.status === "correct")),
+      B("no", "✗ Wrong", "not said (machine error)", () => setStatus(r, "reject"), r.status === "reject"),
+      B("ed", "✎ Edit", "said, but name/type/time needs fixing", () => toggle(i, "edit"), r.status === "correct"),
+      B("un", "? Unsure", "you can't tell what was said", () => toggle(i, "unsure"), r.status === "uncertain"),
+      B("", "⋯", "more options", () => toggle(i, "more")));
+  }
+  row.append(play, label, acts);
+  if (open[i] === "edit") row.append(editBox(r, i, blind));
+  if (open[i] === "unsure") row.append(unsureBox(r, i, blind));
+  if (open[i] === "more") row.append(moreBox(r, i));
+  return row;
+}
+function toggle(i, what) { open[i] = open[i] === what ? null : what; rerenderNames(); }
+function editBox(r, i, blind) {
+  const nm = el("input", {type: "text", value: r.heard_as || ""});
+  const ty = el("select", {}, ...TYPES.map(x => el("option", {value: x, text: x}))); ty.value = r.type || "place";
+  const on = el("input", {type: "text", value: r.onset_s || "", style: "width:70px"});
+  return el("div", {class: "sub"}, "Name", nm, "Type", ty, "Starts at (s)", on,
+    el("button", {text: "⌖ use playhead", onclick: () => { on.value = (Math.floor(audio.currentTime * 100) / 100).toFixed(2); }}),
+    el("button", {class: "primary", text: blind || !r.source ? "Save" : "Save as corrected", onclick: () => {
+      Object.assign(r, {heard_as: nm.value.trim(), type: ty.value, onset_s: on.value.trim()});
+      if (!blind && r.source) { r.status = "correct"; r.confidence = r.confidence === "uncertain" ? "" : r.confidence; }
+      open[i] = null; dirty = true; rerenderNames(); }}),
+    el("button", {text: "Cancel", onclick: () => toggle(i, "edit")}));
+}
+function unsureBox(r, i, blind) {
+  const alts = el("input", {type: "text", value: r.alternatives || "", placeholder: "other possible names, separated by ;", style: "width:320px"});
+  return el("div", {class: "sub"}, "What else could it be?", alts,
+    el("button", {class: "primary", text: "Mark unsure", onclick: () => {
+      if (!alts.value.trim()) { alert("Type at least one other possible name (or what it sounded like)."); return; }
+      r.alternatives = alts.value.trim(); r.confidence = "uncertain";
+      if (!blind && r.source) r.status = "uncertain";
+      open[i] = null; dirty = true; rerenderNames(); }}),
+    el("button", {text: "Cancel", onclick: () => toggle(i, "unsure")}));
+}
+function moreBox(r, i) {
+  const cut = el("input", {type: "checkbox", checked: r.boundary_cut === "Y", onchange: e => { r.boundary_cut = e.target.checked ? "Y" : "N"; dirty = true; }});
+  const notes = el("input", {type: "text", value: r.notes || "", style: "width:300px", oninput: e => { r.notes = e.target.value; dirty = true; }});
+  return el("div", {class: "sub"},
+    el("button", {text: "Duplicate of another row", onclick: () => { open[i] = null; setStatus(r, "duplicate"); }}),
+    el("label", {}, cut, " runs past the end of the blue part"), "Notes", notes,
+    el("span", {class: "kbd", text: "suggested as: " + (r.suggested || "—")}));
+}
+
+// ---------- finishing
+function finishCard() {
+  const w = C.window, blind = blindStage();
+  const sel = (k, opts) => { const s = el("select", {onchange: e => { w[k] = e.target.value; dirty = true; }}, ...opts.map(o => el("option", {value: o, text: o}))); s.value = w[k]; return s; };
+  return el("div", {class: "card"},
+    el("div", {class: "row2"}, el("span", {class: "kbd", text: "This clip is"}), sel("content", ["weather", "ad", "other", "no_speech"]),
+      el("span", {class: "kbd", text: "audio"}), sel("audio_quality", ["good", "fair", "poor"]), el("span", {id: "mins", class: "kbd"})),
+    el("div", {class: "row2", style: "margin-top:10px"},
+      blind ? null : el("button", {class: "primary", id: "confirmAll", onclick: () => save(true, true, true)}),
+      el("button", {class: "primary", id: "finishBtn", text: blind ? "Finish blind pass & next →" : "Finish & next →", onclick: () => save(true, false, true)}),
+      el("button", {text: "Save (keep open)", onclick: () => save(false, false)}),
+      C.stage === "blind-done" ? el("button", {class: "primary", text: "Show suggestions →", onclick: release}) : null,
+      el("button", {text: "Next clip →", onclick: nextClip}), el("span", {id: "msg"})),
+    el("div", {id: "foot", class: "kbd", style: "margin-top:6px"}), el("div", {id: "problems"}));
+}
+function updateFoot() {
+  const cov = coverage();
+  const c = $("#cov"); if (c) c.textContent = `heard ${(cov * 100).toFixed(0)}% of the blue part`;
+  const m = $("#mins"); if (m) m.textContent = `· ${totalMinutes().toFixed(1)} min on this clip`;
+  const b = $("#confirmAll");
+  const open_ = C.rows.filter(r => r.source && !r.status);
+  const batch = open_.filter(r => r._batch_ok).length, need = open_.length - batch;
+  if (b) {
+    b.textContent = `✓ Confirm ${batch} agreed name${batch === 1 ? "" : "s"} & finish`;
+    b.disabled = cov < C.batch_min_played;
+    b.title = b.disabled ? `Listen to at least ${(C.batch_min_played * 100).toFixed(0)}% of the blue part first` : "accepts the agreed, unflagged names you haven't marked";
+  }
+  const fb = $("#finishBtn"); if (fb && !blindStage()) { fb.disabled = cov < C.batch_min_played; fb.title = fb.disabled ? "Listen to the whole blue part first (gaps show on the bar)" : ""; }
+  const f = $("#foot");
+  if (f) f.textContent = blindStage() ? `${C.rows.length} name(s) so far` :
+    `${need} name(s) need your individual decision (⚠ or single source) · ${batch} agreed name(s) can be confirmed together after listening`;
+}
+async function save(finish, confirmAll, goNext) {
+  const payload = {version: C.version, finish, confirm_all: confirmAll, rows: C.rows.map(r => { const x = {...r}; delete x._batch_ok; return x; }),
+    window: {content: C.window.content, audio_quality: C.window.audio_quality, notes: C.window.notes || "",
+             minutes: totalMinutes().toFixed(2), played_bins: blindStage() ? "" : Array.from(heard).join("")}};
+  try {
+    const res = await api("/api/save?id=" + C.clip_id, payload);
+    const keepT = audio.currentTime, keepHeard = heard;
+    C = res.clip; dirty = false; activeMs = 0; open = {};
+    render(); heard = keepHeard; audio.currentTime = keepT; drawHeard(); updateFoot(); await loadState();
+    $("#msg").textContent = res.finished ? "Finished ✓" : (res.batch_accepted ? `Confirmed ${res.batch_accepted} — saved` : "Saved ✓");
+    $("#problems").textContent = res.problems.length ? "Still to do before finishing:\n• " + res.problems.join("\n• ") : "";
+    if (finish && !res.finished) alert("Saved, but NOT finished yet — see the red list under the buttons.");
+    if (goNext && res.finished) nextClip();
+  } catch (e) { alert("Not saved: " + e.message); }
+}
+async function release() {
+  if (dirty) { alert("Save first."); return; }
+  if (!confirm("Your blind names are locked (a read-only copy is kept) and the suggestions appear. Continue?")) return;
+  $("#msg").textContent = "Transcribing… (first time can take a minute)";
+  try { const res = await api("/api/release?id=" + C.clip_id, {}); C = res.clip; dirty = false; open = {};
+        activeMs = 0; lastTick = performance.now(); heard = new Uint8Array(Math.ceil(C.clip_len * 4) + 1); lastT = null;
+        if (!C.window.content) C.window.content = "weather"; if (!C.window.audio_quality) C.window.audio_quality = "good";
+        render(); await loadState(); }
+  catch (e) { alert("Could not show suggestions: " + e.message); $("#msg").textContent = ""; }
+}
+function nextClip() {
+  const i = S.clips.findIndex(c => c.clip_id === C.clip_id);
+  const nxt = S.clips.slice(i + 1).find(c => c.stage !== "assisted-done") || S.clips.find(c => c.stage !== "assisted-done");
+  if (nxt) openClip(nxt.clip_id);
+}
+
+// ---------- events
+audio.addEventListener("timeupdate", () => {
+  if (!C) return;
+  const t = audio.currentTime;
+  if (!audio.paused && lastT !== null && t > lastT && t - lastT < 1.0) markHeard(lastT, t);
+  lastT = audio.paused ? null : t;
+  const h = $("#head"); if (h) h.style.left = (t / C.clip_len * 100) + "%";
+  const tm = $("#time"); if (tm) tm.textContent = `${t.toFixed(1)} / ${C.clip_len.toFixed(1)} s`;
+  document.querySelectorAll(".w.now").forEach(e => e.classList.remove("now"));
+  document.querySelectorAll(".w").forEach(e => { const wt = +e.dataset.t; if (wt <= t && t - wt < 0.45) e.classList.add("now"); });
+  if (gapMode && !audio.paused) {          // skip over parts already heard; stop when the blue part is complete
+    if (t >= C.scored_to) { gapMode = false; audio.pause(); }
+    else if (heard[Math.floor(t * 4)] && heard[Math.floor(t * 4) + 1] && heard[Math.floor(t * 4) + 2]) {
+      const g = nextGap(t);
+      if (g === null) { gapMode = false; audio.pause(); } else if (g - t > 1.0) { lastT = null; audio.currentTime = Math.max(t, g - 0.5); }
+    }
+  }
+  drawHeard(); updateFoot();
+});
+audio.addEventListener("seeking", () => { lastT = null; });
+audio.addEventListener("pause", () => { gapMode = false; });
+audio.addEventListener("play", () => { lastT = audio.currentTime; const b = $("#play"); if (b) b.textContent = "❚❚ Pause"; });
+audio.addEventListener("pause", () => { if (lastT !== null) markHeard(lastT, audio.currentTime); lastT = null; const b = $("#play"); if (b) b.textContent = "▶ Play"; });
+audio.addEventListener("ended", () => { if (lastT !== null) markHeard(lastT, audio.currentTime); lastT = null; });
+setInterval(() => { const now = performance.now(); if (C && lastTick && !document.hidden) activeMs += Math.min(now - lastTick, 5000); lastTick = now; if (C) updateFoot(); }, 1000);
+document.addEventListener("keydown", e => {
+  const typing = ["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement.tagName);
+  if (typing || !C) return;
+  if (e.code === "Space") { e.preventDefault(); audio.paused ? audio.play() : audio.pause(); }
+  else if (e.key === "ArrowLeft") audio.currentTime = Math.max(0, audio.currentTime - 2);
+  else if (e.key === "ArrowRight") audio.currentTime = Math.min(C.clip_len, audio.currentTime + 2);
+  else if (e.key === "a" || e.key === "A") { e.preventDefault(); const a = $("#addName"); if (a) a.focus(); }
+  else if (e.key === "[") setSpeed(Math.max(0.75, speed - 0.25));
+  else if (e.key === "]") setSpeed(Math.min(1.25, speed + 0.25));
+});
+window.addEventListener("beforeunload", e => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
+const want = new URLSearchParams(location.search).get("clip");
+loadState(want || undefined).catch(e => { $("#pane").textContent = "Error: " + e.message; });
+</script>
+</body>
+</html>

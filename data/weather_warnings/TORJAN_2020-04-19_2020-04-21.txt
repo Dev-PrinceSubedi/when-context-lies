@@ -1,0 +1,181 @@
+
+000 
+WFUS54 KJAN 200044
+TORJAN
+MSC035-073-200115-
+/O.NEW.KJAN.TO.W.0044.200420T0044Z-200420T0115Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Jackson MS
+744 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Tornado Warning for...
+  East central Forrest County in southeastern Mississippi...
+  East central Lamar County in southeastern Mississippi...
+
+* Until 815 PM CDT.
+
+* At 744 PM CDT, a confirmed large and extremely dangerous tornado
+  was located near Baxterville, or 15 miles southwest of West
+  Hattiesburg, moving east at 55 mph.
+
+  This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+  HAZARD...Damaging tornado.
+
+  SOURCE...Weather spotters confirmed tornado.
+
+  IMPACT...You are in a life-threatening situation. Flying debris 
+           may be deadly to those caught without shelter. Mobile 
+           homes will be destroyed. Considerable damage to homes, 
+           businesses, and vehicles is likely and complete 
+           destruction is possible.
+
+* The tornado will be near...
+  Mclaurin around 805 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+&&
+
+LAT...LON 3109 8939 3127 8938 3131 8915 3112 8915
+TIME...MOT...LOC 0044Z 258DEG 49KT 3115 8954 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.75IN
+
+$$
+
+DC
+
+
+
+964 
+WFUS54 KJAN 192355
+TORJAN
+MSC073-091-200100-
+/O.NEW.KJAN.TO.W.0043.200419T2355Z-200420T0100Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Jackson MS
+655 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Tornado Warning for...
+  Marion County in south central Mississippi...
+  Lamar County in southeastern Mississippi...
+
+* Until 800 PM CDT.
+    
+* At 654 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located over Tylertown, or 11 miles southwest of Kokomo, moving
+  east at 55 mph.
+
+  HAZARD...Tornado and ping pong ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Kokomo around 705 PM CDT.
+  Columbia, Sandy Hook and Pickwick around 715 PM CDT.
+  Pinebur around 720 PM CDT.
+  Baxterville around 730 PM CDT.
+  Hattiesburg, Purvis, Pine Ridge and Oak Grove around 740 PM CDT.
+  West Hattiesburg around 745 PM CDT.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3101 8950 3101 8955 3100 8955 3100 8983
+      3107 8984 3108 8992 3113 8994 3113 9001
+      3117 9001 3118 9003 3128 9004 3134 8935
+      3101 8935 3101 8942 3098 8943 3098 8947
+TIME...MOT...LOC 2354Z 259DEG 49KT 3108 9014 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+DC
+
+
+
+158 
+WFUS54 KJAN 192100
+TORJAN
+MSC023-192130-
+/O.NEW.KJAN.TO.W.0042.200419T2100Z-200419T2130Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Jackson MS
+400 PM CDT Sun Apr 19 2020
+
+The National Weather Service in Jackson has issued a
+
+* Tornado Warning for...
+  Northeastern Clarke County in east central Mississippi...
+
+* Until 430 PM CDT.
+    
+* At 400 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located over Sykes, or 7 miles east of Quitman, moving east at
+  30 mph.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This tornadic thunderstorm will remain over mainly rural areas of
+  northeastern Clarke County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3203 8846 3201 8868 3212 8871 3220 8843
+TIME...MOT...LOC 2100Z 254DEG 28KT 3206 8860 
+
+TORNADO...RADAR INDICATED
+HAIL...<.75IN
+
+$$
+
+DC
+
+

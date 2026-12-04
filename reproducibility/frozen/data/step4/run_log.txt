@@ -1,0 +1,18 @@
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1197.94it/s]
+  50 decodes (50 new, 0 cached), 7.0 min
+  150 decodes (150 new, 0 cached), 21.8 min
+  250 decodes (250 new, 0 cached), 36.0 min
+  350 decodes (350 new, 0 cached), 47.6 min
+  450 decodes (450 new, 0 cached), 64.3 min
+  500 decodes (496 new, 4 cached), 71.5 min
+  550 decodes (543 new, 7 cached), 79.5 min
+  600 decodes (589 new, 11 cached), 86.9 min
+  700 decodes (682 new, 18 cached), 102.0 min
+  750 decodes (728 new, 22 cached), 109.4 min
+  850 decodes (813 new, 37 cached), 123.1 min
+  1000 decodes (943 new, 57 cached), 141.0 min
+  1100 decodes (1036 new, 64 cached), 151.2 min
+  1150 decodes (1081 new, 69 cached), 155.7 min
+  1200 decodes (1128 new, 72 cached), 162.8 min
+  1250 decodes (1176 new, 74 cached), 168.9 min
+done: 1304 new decodes, 86 cached, 185.4 min; manifest data/step4/runs/manifest.json (sha256 c163f24fa65a44fa075fa7b5326de25faf6f87c395078733dcc85572a0f9de56)

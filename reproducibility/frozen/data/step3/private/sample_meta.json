@@ -1,0 +1,74 @@
+{
+  "seed": 20261128,
+  "window_s": 30.0,
+  "pad_s": 3.0,
+  "allocation": [
+    {
+      "id": "WHLT_2020-04-19",
+      "N_full": 306,
+      "partial_tail_s": 18.6,
+      "zone_size": 90,
+      "R": 59,
+      "R_fallback": 37,
+      "E": 37,
+      "E_fallback": 21,
+      "R_in_zone": 14,
+      "R_fallback_in_zone": 8,
+      "practice": 2
+    },
+    {
+      "id": "WKRN_2020-03-03_p1",
+      "N_full": 135,
+      "partial_tail_s": 16.91,
+      "zone_size": 18,
+      "R": 26,
+      "R_fallback": 16,
+      "E": 7,
+      "E_fallback": 4,
+      "R_in_zone": 6,
+      "R_fallback_in_zone": 3,
+      "practice": 1
+    },
+    {
+      "id": "WKRN_2020-03-03_p2",
+      "N_full": 229,
+      "partial_tail_s": 17.67,
+      "zone_size": 64,
+      "R": 45,
+      "R_fallback": 27,
+      "E": 26,
+      "E_fallback": 15,
+      "R_in_zone": 9,
+      "R_fallback_in_zone": 4,
+      "practice": 2
+    }
+  ],
+  "notes": [],
+  "sample_plan_sha256": "d657b99d35cb7cd4b0a6b1816593c34b58c98b7174a2ae49dc1c17e20bf3d30a",
+  "inputs": {
+    "WHLT_2020-04-19": {
+      "media_duration_s": 9198.6,
+      "utc_at_media0": "2020-04-19T23:08:44.500000+00:00",
+      "ends_in_audio": 15,
+      "qualifying_ends": 15,
+      "timeline_sha256": "21a8b1a4eb4ab83fd1ac919d25a317e943b2af692c4995f9afe6e72a1c3e1591",
+      "episodes_sha256": "54a11e76cd995daf6f1f92d03997541d53fb94d9c6060dc940282cc7e62629d1"
+    },
+    "WKRN_2020-03-03_p1": {
+      "media_duration_s": 4066.91,
+      "utc_at_media0": "2020-03-03T05:10:53+00:00",
+      "ends_in_audio": 4,
+      "qualifying_ends": 3,
+      "timeline_sha256": "9a03603e75ced0e76b0c062535767a5f35354ee95c6f819f79d9ec420f4d3b24",
+      "episodes_sha256": "a10a206de372e54f22ceed9a2f8ff35f18f9dc48463a1e1ac2506437b596d651"
+    },
+    "WKRN_2020-03-03_p2": {
+      "media_duration_s": 6887.67,
+      "utc_at_media0": "2020-03-03T06:38:37+00:00",
+      "ends_in_audio": 11,
+      "qualifying_ends": 9,
+      "timeline_sha256": "746e5b22a640a08cf8047b71e3aed46533903bd33ba085be4e5cc359250f1bee",
+      "episodes_sha256": "00ec768b1b43d8ff926097d0312ec0d094a4bfbddb7b50edd672e2a507e2159a"
+    }
+  }
+}

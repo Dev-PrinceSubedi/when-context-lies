@@ -1,0 +1,2503 @@
+
+408 
+WWUS53 KPAH 030706
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+Issued by National Weather Service Springfield MO
+106 AM CST Tue Mar 3 2020
+
+KYC035-157-221-030716-
+/O.EXP.KPAH.SV.W.0027.000000T0000Z-200303T0700Z/
+Calloway KY-Marshall KY-Trigg KY-
+106 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN CALLOWAY...
+SOUTHEASTERN MARSHALL AND SOUTHWESTERN TRIGG COUNTIES HAS EXPIRED...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning has been allowed to expire.
+
+LAT...LON 3664 8832 3682 8830 3686 8791 3667 8791
+      3668 8807 3666 8807 3663 8806
+TIME...MOT...LOC 0706Z 260DEG 46KT 3680 8776 
+
+$$
+
+DSA
+
+
+
+841 
+WWUS53 KPAH 030635
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1235 AM CST Tue Mar 3 2020
+
+KYC083-030644-
+/O.CAN.KPAH.SV.W.0026.000000T0000Z-200303T0645Z/
+Graves KY-
+1235 AM CST Tue Mar 3 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN GRAVES COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+LAT...LON 3664 8843 3687 8838 3687 8830 3663 8829
+TIME...MOT...LOC 0634Z 263DEG 36KT 3674 8830 
+
+$$
+
+KYC035-157-030645-
+/O.CON.KPAH.SV.W.0026.000000T0000Z-200303T0645Z/
+Calloway KY-Marshall KY-
+1235 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CST
+FOR NORTHWESTERN CALLOWAY AND SOUTH CENTRAL MARSHALL COUNTIES...
+
+At 1234 AM CST, a severe thunderstorm was located 8 miles southeast
+of Benton, moving east at 40 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Murray, Benton, Hardin and Kirksey. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3664 8843 3687 8838 3687 8830 3663 8829
+TIME...MOT...LOC 0634Z 263DEG 36KT 3674 8830 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+SP
+
+
+
+191 
+WWUS53 KPAH 030624
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1224 AM CST Tue Mar 3 2020
+
+KYC035-083-157-030645-
+/O.CON.KPAH.SV.W.0026.000000T0000Z-200303T0645Z/
+Calloway KY-Marshall KY-Graves KY-
+1224 AM CST Tue Mar 3 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1245 AM CST
+FOR NORTHWESTERN CALLOWAY...SOUTHWESTERN MARSHALL AND NORTHEASTERN
+GRAVES COUNTIES...
+
+At 1224 AM CST, a severe thunderstorm was located 9 miles southwest
+of Benton, moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Murray, Benton, Hardin, Kirksey and Brewers. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3665 8855 3686 8859 3687 8830 3663 8829
+TIME...MOT...LOC 0624Z 259DEG 38KT 3673 8843 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+SP
+
+
+
+691 
+WWUS53 KPAH 030537
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1137 PM CST Mon Mar 2 2020
+
+MOC133-030547-
+/O.EXP.KPAH.SV.W.0025.000000T0000Z-200303T0545Z/
+Mississippi MO-
+1137 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR CENTRAL MISSISSIPPI COUNTY
+WILL EXPIRE AT 1145 PM CST...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky...and southeastern Missouri.
+
+LAT...LON 3674 8938 3682 8940 3690 8941 3690 8940
+      3694 8911 3689 8911 3686 8913 3685 8914
+      3684 8918 3680 8917 3679 8913 3675 8913
+      3676 8917 3674 8920
+TIME...MOT...LOC 0537Z 267DEG 42KT 3684 8909 
+
+$$
+
+SP
+
+
+
+216 
+WWUS53 KPAH 030527
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1127 PM CST Mon Mar 2 2020
+
+MOC143-030536-
+/O.CAN.KPAH.SV.W.0025.000000T0000Z-200303T0545Z/
+New Madrid MO-
+1127 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN NEW MADRID COUNTY
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky...and southeastern Missouri.
+
+LAT...LON 3674 8938 3682 8940 3690 8941 3690 8940
+      3694 8911 3689 8911 3686 8913 3685 8914
+      3684 8918 3680 8917 3679 8913 3675 8913
+      3676 8917 3674 8920
+TIME...MOT...LOC 0526Z 267DEG 42KT 3683 8921 
+
+$$
+
+MOC133-030545-
+/O.CON.KPAH.SV.W.0025.000000T0000Z-200303T0545Z/
+Mississippi MO-
+1127 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1145 PM CST
+FOR CENTRAL MISSISSIPPI COUNTY...
+
+At 1126 PM CST, a severe thunderstorm was located near Wyatt, or 9
+miles southeast of Charleston, moving east at 50 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Charleston, East Prairie, Wyatt, Anniston and Wilson City. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+To report severe weather contact your nearest law enforcement agency.
+They will send your report to the National Weather Service office in
+Paducah.
+
+&&
+
+LAT...LON 3674 8938 3682 8940 3690 8941 3690 8940
+      3694 8911 3689 8911 3686 8913 3685 8914
+      3684 8918 3680 8917 3679 8913 3675 8913
+      3676 8917 3674 8920
+TIME...MOT...LOC 0526Z 267DEG 42KT 3683 8921 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+SP
+
+
+
+111 
+WWUS53 KPAH 030506
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1106 PM CST Mon Mar 2 2020
+
+KYC075-MOC143-030515-
+/O.EXP.KPAH.TO.W.0019.000000T0000Z-200303T0515Z/
+Fulton KY-New Madrid MO-
+1106 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR WESTERN FULTON AND EAST CENTRAL NEW MADRID
+COUNTIES WILL EXPIRE AT 1115 PM CST...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer appears capable of producing a tornado.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky...and southeastern Missouri.
+
+LAT...LON 3651 8966 3666 8966 3670 8937 3667 8936
+      3667 8935 3665 8935 3664 8933 3663 8933
+      3661 8931 3651 8941
+TIME...MOT...LOC 0505Z 268DEG 30KT 3660 8940 
+
+$$
+
+SP
+
+
+
+191 
+WWUS53 KPAH 030446
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1046 PM CST Mon Mar 2 2020
+
+KYC075-MOC143-030515-
+/O.CON.KPAH.TO.W.0019.000000T0000Z-200303T0515Z/
+Fulton KY-New Madrid MO-
+1046 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1115 PM CST FOR WESTERN
+FULTON AND EAST CENTRAL NEW MADRID COUNTIES...
+    
+At 1045 PM CST, a severe thunderstorm capable of producing a tornado
+was located over Lilbourn, moving east at 35 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+New Madrid, Lilbourn, Hunter-Dawson State Historic Site, Marston,
+Howardville and North Lilbourn.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3651 8966 3666 8966 3670 8937 3667 8936
+      3667 8935 3665 8935 3664 8933 3663 8933
+      3661 8931 3651 8941
+TIME...MOT...LOC 0445Z 268DEG 30KT 3659 8960 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+SP
+
+
+
+339 
+WWUS53 KPAH 030421
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1021 PM CST Mon Mar 2 2020
+
+MOC143-207-030445-
+/O.CON.KPAH.TO.W.0018.000000T0000Z-200303T0445Z/
+New Madrid MO-Stoddard MO-
+1021 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1045 PM CST FOR WEST
+CENTRAL NEW MADRID AND SOUTHEASTERN STODDARD COUNTIES...
+    
+At 1021 PM CST, a confirmed tornado was located over Parma, or 7
+miles east of Malden, moving east at 35 mph.
+
+HAZARD...Damaging tornado and quarter size hail.
+
+SOURCE...Weather spotters confirmed a tornado 4 miles east of Malden.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Parma, Risco and Catron. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a tornado is on the ground. TAKE COVER NOW! Move to a
+basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3653 8991 3654 8992 3661 8992 3663 8991
+      3665 8988 3666 8969 3651 8968
+TIME...MOT...LOC 0421Z 269DEG 32KT 3659 8984 
+
+TORNADO...OBSERVED
+HAIL...1.00IN
+
+$$
+
+SP
+
+
+
+312 
+WWUS53 KPAH 030404
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+1004 PM CST Mon Mar 2 2020
+
+ILC127-030414-
+/O.CAN.KPAH.SV.W.0024.000000T0000Z-200303T0415Z/
+Massac IL-
+1004 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN MASSAC COUNTY IS
+CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+LAT...LON 3691 8865 3708 8856 3707 8853 3707 8849
+      3716 8849 3717 8851 3726 8846 3725 8827
+      3686 8842
+TIME...MOT...LOC 0404Z 264DEG 40KT 3723 8842 3700 8852 3693 8861 
+
+$$
+
+ILC151-KYC083-139-145-157-030415-
+/O.CON.KPAH.SV.W.0024.000000T0000Z-200303T0415Z/
+Pope IL-Livingston KY-Marshall KY-McCracken KY-Graves KY-
+1004 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1015 PM CST
+FOR SOUTHEASTERN POPE...SOUTHERN LIVINGSTON...NORTHWESTERN
+MARSHALL...SOUTHEASTERN MCCRACKEN AND NORTHEASTERN GRAVES COUNTIES...
+
+At 1004 PM CST, severe thunderstorms were located along a line
+extending from near Burna to Reidland to 7 miles south of Lone Oak,
+moving east at 45 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Paducah, Calvert City, Reidland, Ledbetter, Smithland, Hamletsburg
+and Symsonia.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3691 8865 3708 8856 3707 8853 3707 8849
+      3716 8849 3717 8851 3726 8846 3725 8827
+      3686 8842
+TIME...MOT...LOC 0404Z 264DEG 40KT 3723 8842 3700 8852 3693 8861 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+SP
+
+
+
+136 
+WWUS53 KPAH 030353
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+953 PM CST Mon Mar 2 2020
+
+KYC007-039-105-030403-
+/O.CAN.KPAH.SV.W.0024.000000T0000Z-200303T0415Z/
+Hickman KY-Carlisle KY-Ballard KY-
+953 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN HICKMAN...
+CARLISLE AND BALLARD COUNTIES IS CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+LAT...LON 3695 8881 3726 8868 3725 8827 3686 8842
+TIME...MOT...LOC 0353Z 271DEG 42KT 3726 8858 3694 8865 3690 8896 
+
+$$
+
+ILC127-151-KYC083-139-145-157-030415-
+/O.CON.KPAH.SV.W.0024.000000T0000Z-200303T0415Z/
+Massac IL-Pope IL-Livingston KY-Marshall KY-McCracken KY-Graves KY-
+953 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 1015 PM CST
+FOR SOUTHEASTERN MASSAC...SOUTHEASTERN POPE...SOUTHERN LIVINGSTON...
+NORTHWESTERN MARSHALL...MCCRACKEN AND NORTHEASTERN GRAVES COUNTIES...
+
+At 953 PM CST, severe thunderstorms were located along a line
+extending from 8 miles southwest of Golconda to 7 miles south of Lone
+Oak to near Bardwell, moving east at 50 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Paducah, Metropolis, Calvert City, Lone Oak, Reidland, Brookport,
+West Paducah, Ledbetter, Barkley Regional Airport, Smithland,
+Hamletsburg and Symsonia.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3695 8881 3726 8868 3725 8827 3686 8842
+TIME...MOT...LOC 0353Z 271DEG 42KT 3726 8858 3694 8865 3690 8896 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+PS
+
+
+
+902 
+WWUS53 KPAH 030351
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+951 PM CST Mon Mar 2 2020
+
+MOC023-030401-
+/O.EXP.KPAH.TO.W.0017.000000T0000Z-200303T0400Z/
+Butler MO-
+951 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN BUTLER COUNTY WILL EXPIRE AT
+1000 PM CST...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3652 9049 3668 9049 3673 9016 3671 9015
+      3670 9015 3669 9014 3668 9015 3666 9014
+      3666 9015 3664 9014 3660 9018 3655 9018
+      3654 9021 3650 9022
+TIME...MOT...LOC 0351Z 277DEG 21KT 3655 9025 
+
+$$
+
+DWS
+
+
+
+072 
+WWUS53 KPAH 030343
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+943 PM CST Mon Mar 2 2020
+
+MOC023-030353-
+/O.EXP.KPAH.SV.W.0022.000000T0000Z-200303T0345Z/
+Butler MO-
+943 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN BUTLER COUNTY
+WILL EXPIRE AT 945 PM CST...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3652 9046 3669 9046 3673 9016 3669 9014
+      3668 9015 3666 9014 3666 9015 3664 9014
+      3660 9018 3655 9018 3654 9021 3650 9022
+TIME...MOT...LOC 0343Z 266DEG 31KT 3662 9023 
+
+$$
+
+DWS
+
+
+
+681 
+WWUS53 KPAH 030330
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+930 PM CST Mon Mar 2 2020
+
+MOC181-030339-
+/O.CAN.KPAH.SV.W.0022.000000T0000Z-200303T0345Z/
+Ripley MO-
+930 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN RIPLEY COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3652 9046 3669 9046 3673 9016 3669 9014
+      3668 9015 3666 9014 3666 9015 3664 9014
+      3660 9018 3655 9018 3654 9021 3650 9022
+TIME...MOT...LOC 0329Z 271DEG 37KT 3661 9036 
+
+$$
+
+MOC023-030345-
+/O.CON.KPAH.SV.W.0022.000000T0000Z-200303T0345Z/
+Butler MO-
+930 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 945 PM CST
+FOR SOUTHEASTERN BUTLER COUNTY...
+
+At 929 PM CST, a severe thunderstorm was located near Qulin, or 11 
+miles south of Poplar Bluff, moving east at 45 mph. A tornado 
+warning is also in effect for southern Butler County. 
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Qulin.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3652 9046 3669 9046 3673 9016 3669 9014
+      3668 9015 3666 9014 3666 9015 3664 9014
+      3660 9018 3655 9018 3654 9021 3650 9022
+TIME...MOT...LOC 0329Z 271DEG 37KT 3661 9036 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+730 
+WWUS53 KPAH 030326
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+926 PM CST Mon Mar 2 2020
+
+MOC181-030336-
+/O.CAN.KPAH.TO.W.0017.000000T0000Z-200303T0400Z/
+Ripley MO-
+926 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR EAST CENTRAL RIPLEY COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3652 9049 3668 9049 3673 9016 3671 9015
+      3670 9015 3669 9014 3668 9015 3666 9014
+      3666 9015 3664 9014 3660 9018 3655 9018
+      3654 9021 3650 9022
+TIME...MOT...LOC 0326Z 279DEG 30KT 3657 9041 
+
+$$
+
+MOC023-030400-
+/O.CON.KPAH.TO.W.0017.000000T0000Z-200303T0400Z/
+Butler MO-
+926 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 1000 PM CST FOR
+SOUTHEASTERN BUTLER COUNTY...
+    
+At 926 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Neelyville, or 12 miles northwest of Chalk Bluff
+Natural Area, moving east at 35 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Qulin around 940 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3652 9049 3668 9049 3673 9016 3671 9015
+      3670 9015 3669 9014 3668 9015 3666 9014
+      3666 9015 3664 9014 3660 9018 3655 9018
+      3654 9021 3650 9022
+TIME...MOT...LOC 0326Z 279DEG 30KT 3657 9041 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+DWS
+
+
+
+162 
+WWUS53 KPAH 030323
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+923 PM CST Mon Mar 2 2020
+
+ILC003-MOC201-030333-
+/O.CAN.KPAH.SV.W.0023.000000T0000Z-200303T0345Z/
+Alexander IL-Scott MO-
+923 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR ALEXANDER AND SOUTHEASTERN
+SCOTT COUNTIES IS CANCELLED...
+
+The storms which prompted the warning have moved out of the warned 
+area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...western Kentucky...and southeastern Missouri.
+
+LAT...LON 3691 8959 3703 8931 3731 8918 3727 8894
+      3698 8883 3677 8897
+TIME...MOT...LOC 0323Z 268DEG 47KT 3728 8904 3707 8905 3697 8919 
+
+$$
+
+ILC153-KYC007-039-145-MOC133-030345-
+/O.CON.KPAH.SV.W.0023.000000T0000Z-200303T0345Z/
+Pulaski IL-Carlisle KY-McCracken KY-Ballard KY-Mississippi MO-
+923 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 945 PM CST
+FOR PULASKI...CARLISLE...NORTHWESTERN MCCRACKEN...BALLARD AND
+NORTHERN MISSISSIPPI COUNTIES...
+
+At 923 PM CST, severe thunderstorms were located along a line
+extending from near Karnak to Barlow to near Cairo, moving east at 55
+mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Charleston, Cairo, La Center, Miner, Bardwell, Wickliffe, Bertrand,
+Mounds, Barlow, Mound City, Wyatt, Ullin, Kevil, Olmsted, Arlington,
+New Grand Chain, Pulaski, Diehlstadt, Wilson City and Blandville.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...western Kentucky...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3691 8959 3703 8931 3731 8918 3727 8894
+      3698 8883 3677 8897
+TIME...MOT...LOC 0323Z 268DEG 47KT 3728 8904 3707 8905 3697 8919 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+PS
+
+
+
+444 
+WWUS53 KPAH 030311
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+911 PM CST Mon Mar 2 2020
+
+MOC023-181-030345-
+/O.CON.KPAH.SV.W.0022.000000T0000Z-200303T0345Z/
+Ripley MO-Butler MO-
+911 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 945 PM CST
+FOR SOUTHEASTERN RIPLEY AND SOUTHERN BUTLER COUNTIES...
+
+At 910 PM CST, a severe thunderstorm was located near Neelyville, or
+13 miles north of Corning, moving east at 35 mph.
+
+HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+SOURCE...Trained weather spotters. At 9:08 PM ping pong ball size 
+         hail was reported in Oxly, MO. 
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Naylor, Neelyville, Qulin, Harviell and Fairdealing. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3653 9068 3667 9068 3673 9016 3669 9014
+      3668 9015 3666 9014 3666 9015 3664 9014
+      3660 9018 3655 9018 3654 9021 3650 9022
+TIME...MOT...LOC 0310Z 266DEG 31KT 3660 9054 
+
+TORNADO...POSSIBLE
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+443 
+WWUS53 KPAH 030250
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+850 PM CST Mon Mar 2 2020
+
+KYC219-030259-
+/O.CAN.KPAH.TO.W.0015.000000T0000Z-200303T0300Z/
+Todd KY-
+850 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN TODD COUNTY IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for south central
+Kentucky.
+
+LAT...LON 3699 8714 3707 8714 3711 8711 3713 8706
+      3715 8693 3713 8692 3713 8691 3712 8691
+      3712 8689 3711 8689 3711 8691 3709 8690
+      3708 8694 3707 8695 3707 8698 3706 8705
+      3698 8706
+TIME...MOT...LOC 0247Z 270DEG 34KT 3703 8696 
+
+$$
+
+DWS
+
+
+
+712 
+WWUS53 KPAH 030249
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+849 PM CST Mon Mar 2 2020
+
+MOC201-207-030258-
+/O.CAN.KPAH.TO.W.0014.000000T0000Z-200303T0300Z/
+Scott MO-Stoddard MO-
+849 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR WEST CENTRAL SCOTT AND NORTHEASTERN
+STODDARD COUNTIES IS CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+A tornado warning remains in effect for central Scott county.
+
+LAT...LON 3703 8988 3713 8987 3713 8966 3700 8965
+TIME...MOT...LOC 0247Z 261DEG 23KT 3712 8963 
+
+$$
+
+PS
+
+
+
+225 
+WWUS53 KPAH 030244
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+844 PM CST Mon Mar 2 2020
+
+ILC003-181-MOC031-201-030253-
+/O.EXP.KPAH.SV.W.0020.000000T0000Z-200303T0245Z/
+Union IL-Alexander IL-Scott MO-Cape Girardeau MO-
+844 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHWESTERN UNION...
+NORTHWESTERN ALEXANDER...NORTH CENTRAL SCOTT AND SOUTHEASTERN CAPE
+GIRARDEAU COUNTIES WILL EXPIRE AT 845 PM CST...
+                
+The storm which prompted the warning has weakened below severe
+limits, and no longer poses an immediate threat to life or property.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and southeastern Missouri.
+
+LAT...LON 3722 8960 3745 8955 3742 8932 3716 8939
+TIME...MOT...LOC 0243Z 283DEG 26KT 3732 8942 
+
+$$
+
+DRS
+
+
+
+766 
+WWUS53 KPAH 030243
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+843 PM CST Mon Mar 2 2020
+
+KYC219-030300-
+/O.CON.KPAH.TO.W.0015.000000T0000Z-200303T0300Z/
+Todd KY-
+843 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CST FOR
+NORTHEASTERN TODD COUNTY...
+    
+At 842 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Dunmor, or 16 miles north of Elkton, moving east at
+35 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This tornadic thunderstorm will remain over mainly rural areas of
+northeastern Todd County.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3699 8714 3707 8714 3711 8711 3713 8706
+      3715 8693 3713 8692 3713 8691 3712 8691
+      3712 8689 3711 8689 3711 8691 3709 8690
+      3708 8694 3707 8695 3707 8698 3706 8705
+      3698 8706
+TIME...MOT...LOC 0242Z 270DEG 31KT 3703 8705 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+DWS
+
+
+
+815 
+WWUS53 KPAH 030240
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+840 PM CST Mon Mar 2 2020
+
+MOC031-030249-
+/O.EXP.KPAH.TO.W.0013.000000T0000Z-200303T0245Z/
+Cape Girardeau MO-
+840 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR CENTRAL CAPE GIRARDEAU COUNTY WILL EXPIRE
+AT 845 PM CST...
+        
+The storm which prompted the warning has weakened below severe
+limits, and has exited the warned area. Therefore, the warning will
+be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and southeastern Missouri.
+
+LAT...LON 3726 8953 3734 8981 3743 8977 3741 8943
+      3737 8942 3734 8944 3734 8948 3731 8951
+      3728 8952 3727 8950 3726 8950
+TIME...MOT...LOC 0239Z 283DEG 25KT 3733 8949 
+
+$$
+
+DRS
+
+
+
+195 
+WWUS53 KPAH 030238
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+838 PM CST Mon Mar 2 2020
+
+MOC017-030248-
+/O.CAN.KPAH.SV.W.0021.000000T0000Z-200303T0300Z/
+Bollinger MO-
+838 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN BOLLINGER COUNTY
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and southeastern Missouri.
+
+LAT...LON 3692 8999 3713 8986 3721 8947 3714 8943
+      3710 8938 3705 8939 3701 8931 3700 8937
+      3697 8937 3697 8941 3694 8943 3694 8946
+      3691 8947 3691 8950 3688 8950 3687 8952
+      3686 8961
+TIME...MOT...LOC 0238Z 263DEG 28KT 3712 8957 
+
+$$
+
+MOC031-201-207-030300-
+/O.CON.KPAH.SV.W.0021.000000T0000Z-200303T0300Z/
+Scott MO-Stoddard MO-Cape Girardeau MO-
+838 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 900 PM CST
+FOR SCOTT...NORTHEASTERN STODDARD AND SOUTHERN CAPE GIRARDEAU
+COUNTIES...
+
+At 838 PM CST, a severe thunderstorm was located over Benton, moving
+east at 30 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Sikeston, Chaffee, Oran, Miner, Benton, Morley, Kelso, Bell City,
+Hay-Wood City, Vanduser, Blodgett, Diehlstadt, Commerce and Lambert.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3692 8999 3713 8986 3721 8947 3714 8943
+      3710 8938 3705 8939 3701 8931 3700 8937
+      3697 8937 3697 8941 3694 8943 3694 8946
+      3691 8947 3691 8950 3688 8950 3687 8952
+      3686 8961
+TIME...MOT...LOC 0238Z 263DEG 28KT 3712 8957 
+
+TORNADO...POSSIBLE
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+PS
+
+
+
+547 
+WWUS53 KPAH 030234
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+834 PM CST Mon Mar 2 2020
+
+ILC003-181-MOC031-201-030245-
+/O.CON.KPAH.SV.W.0020.000000T0000Z-200303T0245Z/
+Union IL-Alexander IL-Scott MO-Cape Girardeau MO-
+834 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 845 PM CST
+FOR SOUTHWESTERN UNION...NORTHWESTERN ALEXANDER...NORTH CENTRAL SCOTT
+AND SOUTHEASTERN CAPE GIRARDEAU COUNTIES...
+
+At 833 PM CST, a severe thunderstorm was located near Cape Girardeau,
+moving east at 30 mph.
+
+HAZARD...60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...Expect damage to roofs, siding, and trees.
+
+Locations impacted include...
+Cape Girardeau, Scott City, Thebes and East Cape Girardeau. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and southeastern Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3722 8960 3745 8955 3742 8932 3716 8939
+TIME...MOT...LOC 0233Z 283DEG 26KT 3733 8950 
+
+HAIL...<.75IN
+WIND...60MPH
+ 
+$$
+
+DRS
+
+
+
+011 
+WWUS53 KPAH 030231
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+831 PM CST Mon Mar 2 2020
+
+KYC047-177-030240-
+/O.CAN.KPAH.TO.W.0015.000000T0000Z-200303T0300Z/
+Muhlenberg KY-Christian KY-
+831 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR SOUTHERN MUHLENBERG AND NORTHEASTERN
+CHRISTIAN COUNTIES IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for south central
+Kentucky.
+
+LAT...LON 3711 8689 3711 8691 3709 8690 3708 8694
+      3707 8695 3707 8698 3706 8705 3698 8706
+      3700 8725 3707 8726 3710 8723 3713 8719
+      3716 8693 3713 8692 3713 8690
+TIME...MOT...LOC 0230Z 272DEG 29KT 3703 8719 
+
+$$
+
+KYC219-030300-
+/O.CON.KPAH.TO.W.0015.000000T0000Z-200303T0300Z/
+Todd KY-
+831 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CST FOR
+NORTHEASTERN TODD COUNTY...
+    
+At 830 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Weir, or 15 miles north of Elkton, moving east at 35
+mph.
+
+HAZARD...Tornado and ping pong ball size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Dunmor around 850 PM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Clifty.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3711 8689 3711 8691 3709 8690 3708 8694
+      3707 8695 3707 8698 3706 8705 3698 8706
+      3700 8725 3707 8726 3710 8723 3713 8719
+      3716 8693 3713 8692 3713 8690
+TIME...MOT...LOC 0230Z 272DEG 29KT 3703 8719 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+DWS
+
+
+
+528 
+WWUS53 KPAH 030223
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+823 PM CST Mon Mar 2 2020
+
+MOC201-207-030300-
+/O.CON.KPAH.TO.W.0014.000000T0000Z-200303T0300Z/
+Scott MO-Stoddard MO-
+823 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 900 PM CST FOR WEST
+CENTRAL SCOTT AND NORTHEASTERN STODDARD COUNTIES...
+    
+At 823 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Bell City, or near Advance, moving east at 25 mph.
+
+HAZARD...Tornado and half dollar size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Oran around 845 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3703 8988 3713 8987 3713 8966 3700 8965
+TIME...MOT...LOC 0223Z 261DEG 23KT 3709 8983 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+PS
+
+
+
+905 
+WWUS53 KPAH 030217
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+817 PM CST Mon Mar 2 2020
+
+MOC223-030227-
+/O.CAN.KPAH.SV.W.0019.000000T0000Z-200303T0230Z/
+Wayne MO-
+817 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN WAYNE COUNTY IS
+CANCELLED...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3718 9046 3716 9022 3709 9022 3708 9011
+      3704 9011 3704 9015 3701 9015 3701 9017
+      3699 9017 3699 9018 3698 9019 3698 9020
+      3697 9020 3696 9022 3700 9048
+TIME...MOT...LOC 0213Z 273DEG 31KT 3707 9001 
+
+$$
+
+PS
+
+
+
+690 
+WWUS53 KPAH 030206
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+806 PM CST Mon Mar 2 2020
+
+KYC107-030215-
+/O.CAN.KPAH.TO.W.0012.000000T0000Z-200303T0230Z/
+Hopkins KY-
+806 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR SOUTHERN HOPKINS COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for south central
+and northwestern Kentucky.
+
+LAT...LON 3692 8729 3699 8752 3712 8750 3713 8749
+      3713 8737 3714 8736 3714 8733 3711 8731
+      3711 8729 3708 8728 3707 8726
+TIME...MOT...LOC 0205Z 278DEG 21KT 3703 8744 
+
+$$
+
+KYC047-030230-
+/O.CON.KPAH.TO.W.0012.000000T0000Z-200303T0230Z/
+Christian KY-
+806 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 830 PM CST FOR
+NORTHEASTERN CHRISTIAN COUNTY...
+    
+At 805 PM CST, a confirmed tornado was located over Crofton, or 12
+miles north of Hopkinsville, moving east at 25 mph.
+
+HAZARD...Damaging tornado and ping pong ball size hail.
+
+SOURCE...At 8:00 PM the public reported damage from a tornado a half 
+         mile south of Crofon. 
+ 
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Crofton.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a tornado is on the ground. TAKE COVER NOW! Move to a
+basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3692 8729 3699 8752 3712 8750 3713 8749
+      3713 8737 3714 8736 3714 8733 3711 8731
+      3711 8729 3708 8728 3707 8726
+TIME...MOT...LOC 0205Z 278DEG 21KT 3703 8744 
+
+TORNADO...OBSERVED
+HAIL...1.50IN
+
+$$
+
+DWS
+
+
+
+552 
+WWUS53 KPAH 030156
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+756 PM CST Mon Mar 2 2020
+
+KYC033-047-107-030206-
+/O.EXP.KPAH.SV.W.0018.000000T0000Z-200303T0200Z/
+Christian KY-Caldwell KY-Hopkins KY-
+756 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHWESTERN CHRISTIAN...
+CALDWELL AND SOUTHWESTERN HOPKINS COUNTIES WILL EXPIRE AT 800 PM
+CST...
+        
+The storm which prompted the warning has moved out of the area.
+Therefore, the warning will be allowed to expire.
+
+A Tornado Watch remains in effect until 100 AM CST for western, south
+central and northwestern Kentucky.
+
+LAT...LON 3698 8761 3699 8771 3700 8773 3699 8775
+      3701 8793 3713 8802 3722 8801 3720 8758
+TIME...MOT...LOC 0156Z 273DEG 27KT 3710 8746 
+
+$$
+
+DWS
+
+
+
+399 
+WWUS53 KPAH 030146
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+746 PM CST Mon Mar 2 2020
+
+KYC033-030156-
+/O.CAN.KPAH.TO.W.0010.000000T0000Z-200303T0200Z/
+Caldwell KY-
+746 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN CALDWELL COUNTY IS
+CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for western, south
+central and northwestern Kentucky.
+
+LAT...LON 3693 8748 3700 8773 3703 8771 3711 8769
+      3713 8768 3712 8758 3710 8752 3712 8750
+      3711 8746
+TIME...MOT...LOC 0146Z 276DEG 24KT 3703 8764 
+
+$$
+
+KYC047-030200-
+/O.CON.KPAH.TO.W.0010.000000T0000Z-200303T0200Z/
+Christian KY-
+746 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CST FOR
+NORTHWESTERN CHRISTIAN COUNTY...
+    
+At 746 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Cobb, or 10 miles south of Dawson Springs, moving
+east at 30 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Crofton around 805 PM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Hawkins.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3693 8748 3700 8773 3703 8771 3711 8769
+      3713 8768 3712 8758 3710 8752 3712 8750
+      3711 8746
+TIME...MOT...LOC 0146Z 276DEG 24KT 3703 8764 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+DWS
+
+
+
+024 
+WWUS53 KPAH 030133
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+733 PM CST Mon Mar 2 2020
+
+KYC221-030143-
+/O.CAN.KPAH.TO.W.0010.000000T0000Z-200303T0200Z/
+Trigg KY-
+733 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR NORTHEASTERN TRIGG COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for western, south
+central and northwestern Kentucky.
+
+LAT...LON 3693 8748 3703 8784 3714 8782 3712 8758
+      3710 8752 3712 8750 3711 8746
+TIME...MOT...LOC 0133Z 276DEG 27KT 3704 8775 
+
+$$
+
+KYC033-047-030200-
+/O.CON.KPAH.TO.W.0010.000000T0000Z-200303T0200Z/
+Christian KY-Caldwell KY-
+733 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 800 PM CST FOR
+NORTHWESTERN CHRISTIAN AND SOUTHEASTERN CALDWELL COUNTIES...
+    
+At 733 PM CST, a severe thunderstorm capable of producing a tornado
+was located over Cobb, or 8 miles southeast of Princeton, moving east
+at 30 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Crofton around 800 PM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Hawkins.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3693 8748 3703 8784 3714 8782 3712 8758
+      3710 8752 3712 8750 3711 8746
+TIME...MOT...LOC 0133Z 276DEG 27KT 3704 8775 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+DWS
+
+
+
+653 
+WWUS53 KPAH 030111
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+711 PM CST Mon Mar 2 2020
+
+MOC223-030145-
+/O.CON.KPAH.TO.W.0009.000000T0000Z-200303T0145Z/
+Wayne MO-
+711 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 745 PM CST FOR WAYNE
+COUNTY...
+    
+At 708 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Piedmont, moving east at 30 mph.
+
+HAZARD...Tornado and half dollar size hail.
+
+SOURCE...Radar indicated rotation. The public reported a possible 
+         tornado between Piedmont and Mill Spring at 705 PM. Another 
+         strong circulation was 9 miles south of Greenville. This 
+         storm was also producing ping pong size hail. 
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+Locations impacted include...
+Piedmont, Greenville, Lake Wappapello State Park, Williamsville,
+Wappapello, Shook and Mill Spring.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3714 9078 3714 9076 3717 9076 3717 9074
+      3723 9073 3719 9022 3709 9022 3708 9011
+      3704 9011 3704 9015 3701 9015 3696 9022
+      3694 9022 3692 9025 3693 9043 3700 9073
+      3705 9073 3705 9078
+TIME...MOT...LOC 0108Z 275DEG 26KT 3707 9062 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+PS
+
+
+
+355 
+WWUS53 KPAH 030052
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+652 PM CST Mon Mar 2 2020
+
+KYC139-030102-
+/O.CAN.KPAH.SV.W.0017.000000T0000Z-200303T0115Z/
+Livingston KY-
+652 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR SOUTHEASTERN LIVINGSTON COUNTY
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+LAT...LON 3705 8822 3708 8823 3710 8821 3713 8821
+      3715 8819 3717 8819 3718 8822 3722 8820
+      3724 8820 3730 8791 3704 8786 3704 8823
+TIME...MOT...LOC 0052Z 267DEG 27KT 3714 8810 
+
+$$
+
+KYC033-055-143-030115-
+/O.CON.KPAH.SV.W.0017.000000T0000Z-200303T0115Z/
+Crittenden KY-Caldwell KY-Lyon KY-
+652 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 715 PM CST
+FOR SOUTH CENTRAL CRITTENDEN...WESTERN CALDWELL AND NORTHERN LYON
+COUNTIES...
+
+At 652 PM CST, a severe thunderstorm was located near Eddyville,
+moving east at 30 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Princeton, Eddyville, Creswell, Farmersville, Kuttawa, Fredonia and
+Dycusburg.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3705 8822 3708 8823 3710 8821 3713 8821
+      3715 8819 3717 8819 3718 8822 3722 8820
+      3724 8820 3730 8791 3704 8786 3704 8823
+TIME...MOT...LOC 0052Z 267DEG 27KT 3714 8810 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+511 
+WWUS53 KPAH 030046
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+646 PM CST Mon Mar 2 2020
+
+MOC023-030055-
+/O.CAN.KPAH.TO.W.0008.000000T0000Z-200303T0100Z/
+Butler MO-
+646 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR NORTHWESTERN BUTLER COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3708 9053 3693 9045 3693 9064 3704 9065
+TIME...MOT...LOC 0045Z 255DEG 16KT 3695 9060 
+
+$$
+
+MOC223-030100-
+/O.CON.KPAH.TO.W.0008.000000T0000Z-200303T0100Z/
+Wayne MO-
+646 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 700 PM CST FOR
+SOUTHWESTERN WAYNE COUNTY...
+    
+At 645 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Williamsville, or 14 miles south of Piedmont, moving
+east at 20 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Williamsville around 655 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3708 9053 3693 9045 3693 9064 3704 9065
+TIME...MOT...LOC 0045Z 255DEG 16KT 3695 9060 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+PS
+
+
+
+205 
+WWUS53 KPAH 030040
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+640 PM CST Mon Mar 2 2020
+
+KYC033-055-139-143-030115-
+/O.CON.KPAH.SV.W.0017.000000T0000Z-200303T0115Z/
+Livingston KY-Crittenden KY-Caldwell KY-Lyon KY-
+640 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 715 PM CST
+FOR SOUTHEASTERN LIVINGSTON...SOUTH CENTRAL CRITTENDEN...WESTERN
+CALDWELL AND NORTHERN LYON COUNTIES...
+
+At 640 PM CST, a severe thunderstorm was located 7 miles northwest of
+Eddyville, moving east at 30 mph.
+
+HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Princeton, Eddyville, Creswell, Farmersville, Kuttawa, Fredonia and
+Dycusburg.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for western
+Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3710 8832 3718 8832 3722 8828 3730 8791
+      3704 8786 3704 8829
+TIME...MOT...LOC 0040Z 261DEG 28KT 3714 8819 
+
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+368 
+WWUS53 KPAH 030036
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+636 PM CST Mon Mar 2 2020
+
+MOC035-030045-
+/O.CAN.KPAH.SV.W.0016.000000T0000Z-200303T0045Z/
+Carter MO-
+636 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR EASTERN CARTER COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3718 9045 3693 9034 3688 9066 3688 9068
+      3693 9068 3693 9070 3697 9070 3697 9072
+      3700 9071 3700 9073 3705 9073 3705 9076
+TIME...MOT...LOC 0035Z 255DEG 17KT 3695 9067 
+
+$$
+
+MOC023-223-030045-
+/O.CON.KPAH.SV.W.0016.000000T0000Z-200303T0045Z/
+Wayne MO-Butler MO-
+636 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 645 PM CST
+FOR SOUTHWESTERN WAYNE AND NORTHWESTERN BUTLER COUNTIES...
+
+At 635 PM CST, a severe thunderstorm was located near Brush Arbor, or
+13 miles south of Piedmont, moving east at 20 mph.
+
+HAZARD...Quarter size hail. 
+
+SOURCE...Trained weather spotters. A tornado warning is in effect 
+         for part of the area as well.
+
+IMPACT...Damage to vehicles is expected.
+
+Locations impacted include...
+Greenville, Williamsville, Brush Arbor and Mill Spring. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3718 9045 3693 9034 3688 9066 3688 9068
+      3693 9068 3693 9070 3697 9070 3697 9072
+      3700 9071 3700 9073 3705 9073 3705 9076
+TIME...MOT...LOC 0035Z 255DEG 17KT 3695 9067 
+
+TORNADO...POSSIBLE
+HAIL...1.00IN
+WIND...<50MPH
+ 
+$$
+
+PS
+
+
+
+894 
+WWUS53 KPAH 030034
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+634 PM CST Mon Mar 2 2020
+
+MOC035-030043-
+/O.CAN.KPAH.TO.W.0008.000000T0000Z-200303T0100Z/
+Carter MO-
+634 PM CST Mon Mar 2 2020
+
+...THE TORNADO WARNING FOR SOUTHEASTERN CARTER COUNTY IS CANCELLED...
+    
+The tornadic thunderstorm which prompted the warning has moved out 
+of the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southeastern
+Missouri.
+
+LAT...LON 3708 9053 3692 9045 3689 9068 3693 9068
+      3693 9070 3697 9070 3697 9072 3700 9071
+      3700 9073 3702 9073
+TIME...MOT...LOC 0033Z 254DEG 17KT 3694 9067 
+
+$$
+
+MOC023-223-030100-
+/O.CON.KPAH.TO.W.0008.000000T0000Z-200303T0100Z/
+Wayne MO-Butler MO-
+634 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 700 PM CST FOR
+SOUTHWESTERN WAYNE AND NORTHWESTERN BUTLER COUNTIES...
+    
+At 633 PM CST, a severe thunderstorm capable of producing a tornado
+was located near Brush Arbor, or 14 miles south of Piedmont, moving
+east at 20 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Williamsville around 655 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3708 9053 3692 9045 3689 9068 3693 9068
+      3693 9070 3697 9070 3697 9072 3700 9071
+      3700 9073 3702 9073
+TIME...MOT...LOC 0033Z 254DEG 17KT 3694 9067 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+PS
+
+
+
+674 
+WWUS53 KPAH 030025
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+625 PM CST Mon Mar 2 2020
+
+MOC023-035-223-030100-
+/O.CON.KPAH.TO.W.0008.000000T0000Z-200303T0100Z/
+Carter MO-Wayne MO-Butler MO-
+625 PM CST Mon Mar 2 2020
+
+...A TORNADO WARNING REMAINS IN EFFECT UNTIL 700 PM CST FOR
+SOUTHEASTERN CARTER...SOUTHWESTERN WAYNE AND NORTHWESTERN BUTLER
+COUNTIES...
+    
+At 624 PM CST, a severe thunderstorm capable of producing a tornado
+was located over Ellsinore, or 14 miles south of Piedmont, moving
+east at 20 mph.
+
+HAZARD...Tornado and quarter size hail.
+
+SOURCE...Radar indicated rotation. A possible tornado was reported 
+         at Highway 21 south and Highway 60 at 620 PM.
+
+IMPACT...Flying debris will be dangerous to those caught without 
+         shelter. Mobile homes will be damaged or destroyed. Damage 
+         to roofs, windows, and vehicles will occur.  Tree damage is 
+         likely.
+
+This dangerous storm will be near...
+  Brush Arbor around 640 PM CST.
+  Williamsville around 700 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3687 9078 3700 9079 3708 9053 3692 9045
+TIME...MOT...LOC 0024Z 255DEG 16KT 3693 9073 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+PS
+
+
+
+819 
+WWUS53 KPAH 030008
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+608 PM CST Mon Mar 2 2020
+
+KYC145-030017-
+/O.CAN.KPAH.SV.W.0015.000000T0000Z-200303T0030Z/
+McCracken KY-
+608 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN MCCRACKEN COUNTY
+IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+LAT...LON 3708 8857 3720 8858 3728 8827 3708 8825
+TIME...MOT...LOC 0007Z 261DEG 24KT 3709 8851 
+
+$$
+
+ILC127-151-KYC139-030030-
+/O.CON.KPAH.SV.W.0015.000000T0000Z-200303T0030Z/
+Massac IL-Pope IL-Livingston KY-
+608 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 630 PM CST
+FOR SOUTHEASTERN MASSAC...SOUTHEASTERN POPE AND CENTRAL LIVINGSTON
+COUNTIES...
+
+At 607 PM CST, a severe thunderstorm was located near Ledbetter, or
+near Reidland, moving east at 30 mph.
+
+HAZARD...60 mph wind gusts and quarter size hail.
+
+SOURCE...Radar indicated.
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Smithland and Hamletsburg. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3708 8857 3720 8858 3728 8827 3708 8825
+TIME...MOT...LOC 0007Z 261DEG 24KT 3709 8851 
+
+HAIL...1.00IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+496 
+WWUS53 KPAH 022337
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+537 PM CST Mon Mar 2 2020
+
+KYC007-022346-
+/O.CAN.KPAH.SV.W.0014.000000T0000Z-200303T0000Z/
+Ballard KY-
+537 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN BALLARD COUNTY IS
+CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+LAT...LON 3704 8885 3717 8887 3720 8860 3699 8858
+TIME...MOT...LOC 2336Z 266DEG 25KT 3710 8874 
+
+$$
+
+ILC127-KYC145-030000-
+/O.CON.KPAH.SV.W.0014.000000T0000Z-200303T0000Z/
+Massac IL-McCracken KY-
+537 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CST
+FOR SOUTH CENTRAL MASSAC AND CENTRAL MCCRACKEN COUNTIES...
+
+At 536 PM CST, a severe thunderstorm was located over West Paducah,
+or near Metropolis, moving east at 30 mph.
+
+HAZARD...60 mph wind gusts and half dollar size hail.
+
+SOURCE...Trained weather spotters. At 5:30 PM trained weather 
+         spotters reported hail up to quarter size and larger in 
+         Kevil in Ballard County. 
+
+IMPACT...Hail damage to vehicles is expected. Expect wind damage to 
+         roofs, siding, and trees.
+
+Locations impacted include...
+Paducah, Metropolis, Lone Oak, Brookport, West Paducah and Barkley
+Regional Airport.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3704 8885 3717 8887 3720 8860 3699 8858
+TIME...MOT...LOC 2336Z 266DEG 25KT 3710 8874 
+
+HAIL...1.25IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+997 
+WWUS53 KPAH 022322
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+522 PM CST Mon Mar 2 2020
+
+ILC127-KYC007-145-030000-
+/O.CON.KPAH.SV.W.0014.000000T0000Z-200303T0000Z/
+Massac IL-McCracken KY-Ballard KY-
+522 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 600 PM CST
+FOR SOUTH CENTRAL MASSAC...CENTRAL MCCRACKEN AND NORTHEASTERN BALLARD
+COUNTIES...
+
+At 522 PM CST, a severe thunderstorm was located near La Center,
+moving east at 25 mph.
+
+HAZARD...Golf ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Paducah, Metropolis, La Center, Lone Oak, Brookport, Barkley Regional
+Airport, West Paducah and Kevil.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+A Tornado Watch remains in effect until 100 AM CST for southern
+Illinois...and western Kentucky.
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3705 8898 3716 8898 3720 8860 3699 8858
+TIME...MOT...LOC 2322Z 266DEG 20KT 3709 8887 
+
+HAIL...1.75IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+078 
+WWUS53 KPAH 022301
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+501 PM CST Mon Mar 2 2020
+
+ILC003-153-022310-
+/O.CAN.KPAH.SV.W.0013.000000T0000Z-200302T2315Z/
+Pulaski IL-Alexander IL-
+501 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR CENTRAL PULASKI AND
+SOUTHEASTERN ALEXANDER COUNTIES IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3699 8914 3701 8917 3703 8918 3705 8918
+      3708 8917 3712 8911 3716 8909 3723 8900
+      3723 8894 3699 8883 3697 8910
+TIME...MOT...LOC 2300Z 258DEG 20KT 3708 8906 
+
+$$
+
+KYC007-022315-
+/O.CON.KPAH.SV.W.0013.000000T0000Z-200302T2315Z/
+Ballard KY-
+501 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 515 PM CST
+FOR BALLARD COUNTY...
+
+At 500 PM CST, a severe thunderstorm was located over Barlow, or near
+La Center, moving east at 25 mph.
+
+HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+La Center, Wickliffe, Barlow, Mound City and Kevil. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+&&
+
+LAT...LON 3699 8914 3701 8917 3703 8918 3705 8918
+      3708 8917 3712 8911 3716 8909 3723 8900
+      3723 8894 3699 8883 3697 8910
+TIME...MOT...LOC 2300Z 258DEG 20KT 3708 8906 
+
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+
+
+083 
+WWUS53 KPAH 022251
+SVSPAH
+
+Severe Weather Statement
+National Weather Service Paducah KY
+451 PM CST Mon Mar 2 2020
+
+MOC133-022301-
+/O.CAN.KPAH.SV.W.0013.000000T0000Z-200302T2315Z/
+Mississippi MO-
+451 PM CST Mon Mar 2 2020
+
+...THE SEVERE THUNDERSTORM WARNING FOR NORTHEASTERN MISSISSIPPI
+COUNTY IS CANCELLED...
+    
+The severe thunderstorm which prompted the warning has moved out of 
+the warned area. Therefore, the warning has been cancelled.
+
+LAT...LON 3698 8919 3702 8920 3704 8923 3707 8925
+      3707 8926 3712 8929 3730 8897 3699 8883
+      3697 8911 3698 8912 3697 8918
+TIME...MOT...LOC 2251Z 258DEG 18KT 3707 8913 
+
+$$
+
+ILC003-153-KYC007-022315-
+/O.CON.KPAH.SV.W.0013.000000T0000Z-200302T2315Z/
+Pulaski IL-Alexander IL-Ballard KY-
+451 PM CST Mon Mar 2 2020
+
+...A SEVERE THUNDERSTORM WARNING REMAINS IN EFFECT UNTIL 515 PM CST
+FOR CENTRAL PULASKI...SOUTHEASTERN ALEXANDER AND BALLARD COUNTIES...
+
+At 451 PM CST, a severe thunderstorm was located over Mound City, or
+near Cairo, moving east at 20 mph.
+
+HAZARD...Ping pong ball size hail and 60 mph wind gusts.
+
+SOURCE...Radar indicated.
+
+IMPACT...People and animals outdoors will be injured. Expect hail 
+         damage to roofs, siding, windows, and vehicles. Expect wind 
+         damage to roofs, siding, and trees.
+
+Locations impacted include...
+Cairo, La Center, Mounds, Barlow, Mound City, Karnak, Kevil, Olmsted
+and New Grand Chain.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+For your protection move to an interior room on the lowest floor of a
+building.
+
+Continuous cloud to ground lightning is occurring with this storm.
+Move indoors immediately. Lightning is one of nature's leading
+killers. Remember, if you can hear thunder, you are close enough to
+be struck by lightning.
+
+&&
+
+LAT...LON 3698 8919 3702 8920 3704 8923 3707 8925
+      3707 8926 3712 8929 3730 8897 3699 8883
+      3697 8911 3698 8912 3697 8918
+TIME...MOT...LOC 2251Z 258DEG 18KT 3707 8913 
+
+HAIL...1.50IN
+WIND...60MPH
+ 
+$$
+
+DWS
+
+

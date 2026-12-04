@@ -1,0 +1,25 @@
+{
+ "run_started_epoch": 1796196272.271085,
+ "E12": "not run: by design (comparability with MLX large-v3 cannot be verified before the freeze)",
+ "decode_deadline_utc": "2026-12-02T14:54:32Z",
+ "gate_P": {
+  "passed": true,
+  "checks": {
+   "A0B0_reproduces_frozen_probe": true,
+   "A0B0_window0_active_only_reproduces_frozen": true,
+   "A0B0_window1_active_only_reproduces_frozen": true,
+   "A0B0_window2_active_only_reproduces_frozen": true,
+   "A1B1_identical_twice": true,
+   "A1B1_words_spell_text": true,
+   "A1B1_finite_gt20_words": true,
+   "A0B1_identical_twice": true,
+   "A0B1_words_spell_text": true,
+   "A0B1_finite_gt20_words": true
+  }
+ },
+ "E10a": "complete (0.88 h in the last session)",
+ "E10b": "complete (0.37 h in the last session)",
+ "E11": "not run: no non-finite output remains under the corrected decoder (pre-specified)",
+ "E10c": "complete (0.81 h in the last session)",
+ "E10d": "complete (0.97 h in the last session)"
+}

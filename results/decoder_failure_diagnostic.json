@@ -1,0 +1,42 @@
+{
+ "pairs": 28,
+ "summary": {
+  "orig": {
+   "decodes": 28,
+   "nonfinite": 28,
+   "with_all_masked_or_nan_step": 28,
+   "first_bad_is_all_masked": 28,
+   "first_bad_after_closed_pair": 18,
+   "prefilter_nan_any": 0,
+   "prefilter_nan_at_or_before_first_bad": 0,
+   "reproduces_frozen_text": 28
+  },
+  "A": {
+   "decodes": 28,
+   "nonfinite": 27,
+   "with_all_masked_or_nan_step": 27,
+   "first_bad_is_all_masked": 27,
+   "first_bad_after_closed_pair": 17,
+   "prefilter_nan_any": 0,
+   "prefilter_nan_at_or_before_first_bad": 0
+  },
+  "B": {
+   "decodes": 28,
+   "nonfinite": 0,
+   "with_all_masked_or_nan_step": 0,
+   "first_bad_is_all_masked": 0,
+   "first_bad_after_closed_pair": 0,
+   "prefilter_nan_any": 0,
+   "prefilter_nan_at_or_before_first_bad": 0
+  },
+  "AB": {
+   "decodes": 28,
+   "nonfinite": 0,
+   "with_all_masked_or_nan_step": 0,
+   "first_bad_is_all_masked": 0,
+   "first_bad_after_closed_pair": 0,
+   "prefilter_nan_any": 0,
+   "prefilter_nan_at_or_before_first_bad": 0
+  }
+ }
+}

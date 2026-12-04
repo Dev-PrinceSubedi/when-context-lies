@@ -1,0 +1,542 @@
+
+686 
+WFUS54 KOHX 030812
+TOROHX
+TNC035-049-133-141-030845-
+/O.NEW.KOHX.TO.W.0011.200303T0812Z-200303T0845Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+212 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  Southeastern Overton County in Middle Tennessee...
+  Northern Cumberland County in Middle Tennessee...
+  East central Putnam County in Middle Tennessee...
+  Southwestern Fentress County in Middle Tennessee...
+
+* Until 245 AM CST.
+    
+* At 212 AM CST, a severe thunderstorm capable of producing a tornado
+  was located near Monterey, or 11 miles east of Cookeville, moving
+  east at 60 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This tornadic thunderstorm will remain over mainly rural areas of
+  southeastern Overton, northern Cumberland, east central Putnam and
+  southwestern Fentress Counties, including the following
+  locations... Clarkrange.
+
+This includes Interstate 40 between mile markers 296 and 308.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3607 8536 3620 8536 3624 8489 3623 8489
+      3621 8491 3618 8490 3615 8491 3613 8487
+      3608 8483 3610 8482 3609 8480 3606 8479
+      3604 8477
+TIME...MOT...LOC 0812Z 267DEG 51KT 3613 8531 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+068 
+WFUS54 KOHX 030756
+TOROHX
+TNC035-141-185-030830-
+/O.NEW.KOHX.TO.W.0010.200303T0756Z-200303T0830Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+156 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  Northwestern Cumberland County in Middle Tennessee...
+  Northern White County in Middle Tennessee...
+  Southern Putnam County in Middle Tennessee...
+
+* Until 230 AM CST.
+    
+* At 156 AM CST, a severe thunderstorm capable of producing a tornado
+  was located near Baxter, or near Cookeville, moving east at 45 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Cookeville around 200 AM CST.
+  Monterey around 220 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Burgess Falls State Park, Hamptons Crossroads, Bakers Crossroads and
+Pleasant Hill.
+
+This includes Interstate 40 between mile markers 278 and 310.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3595 8522 3601 8565 3606 8568 3617 8566
+      3615 8521 3614 8510
+TIME...MOT...LOC 0756Z 278DEG 40KT 3610 8558 
+
+TORNADO...RADAR INDICATED
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+101 
+WFUS54 KOHX 030748
+TOROHX
+TNC087-133-141-030815-
+/O.NEW.KOHX.TO.W.0009.200303T0748Z-200303T0815Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+148 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  Southern Overton County in Middle Tennessee...
+  Southeastern Jackson County in Middle Tennessee...
+  Central Putnam County in Middle Tennessee...
+
+* Until 215 AM CST.
+    
+* At 148 AM CST, a severe thunderstorm capable of producing a tornado
+  was located over Baxter, or near Cookeville, moving east at 60 mph.
+
+  HAZARD...Tornado and half dollar size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Algood around 200 AM CST.
+  Monterey around 210 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Crawford, Rickman and Cummins Falls State Park.
+
+This includes Interstate 40 between mile markers 281 and 302.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3612 8514 3614 8569 3625 8567 3632 8514
+      3617 8510 3614 8512 3614 8510
+TIME...MOT...LOC 0748Z 265DEG 50KT 3619 8561 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+Schaper
+
+
+
+473 
+WFUS54 KOHX 030717
+TOROHX
+TNC087-159-189-030745-
+/O.NEW.KOHX.TO.W.0008.200303T0717Z-200303T0745Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+117 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  Central Smith County in Middle Tennessee...
+  Southwestern Jackson County in Middle Tennessee...
+  East central Wilson County in Middle Tennessee...
+
+* Until 145 AM CST.
+
+* At 116 AM CST, a confirmed large and extremely dangerous tornado
+  was located 7 miles east of Lebanon, moving east at 50 mph.
+
+  This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+  HAZARD...Damaging tornado.
+
+  SOURCE...Weather spotters confirmed tornado.
+
+  IMPACT...You are in a life-threatening situation. Flying debris 
+           may be deadly to those caught without shelter. Mobile 
+           homes will be destroyed. Considerable damage to homes, 
+           businesses, and vehicles is likely and complete 
+           destruction is possible.
+
+* The tornado will be near...
+  Carthage and Gordonsville around 135 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Granville, South Carthage and Tuckers Crossroads.
+
+This includes Interstate 40 between mile markers 243 and 264.
+ 
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. Take
+immediate tornado precautions. This is an emergency situation.
+
+&&
+
+LAT...LON 3626 8578 3621 8578 3621 8581 3620 8580
+      3618 8581 3618 8579 3617 8579 3617 8581
+      3614 8580 3616 8622 3625 8623 3633 8582
+TIME...MOT...LOC 0716Z 265DEG 42KT 3620 8619 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.00IN
+
+$$
+
+Schaper
+
+
+
+388 
+WFUS54 KOHX 030653
+TOROHX
+TNC037-189-030730-
+/O.NEW.KOHX.TO.W.0007.200303T0653Z-200303T0730Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+1253 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  East central Davidson County in Middle Tennessee...
+  Central Wilson County in Middle Tennessee...
+
+* Until 130 AM CST.
+    
+* At 1253 AM CST, a confirmed large and extremely dangerous tornado
+  was located over Hermitage, or 10 miles east of Nashville, moving
+  east at 45 mph.
+
+  This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+  HAZARD...Damaging tornado.
+
+  SOURCE...Radar confirmed tornado.
+
+  IMPACT...You are in a life-threatening situation. Flying debris 
+           may be deadly to those caught without shelter. Mobile 
+           homes will be destroyed. Considerable damage to homes, 
+           businesses, and vehicles is likely and complete 
+           destruction is possible.
+
+* The tornado will be near...
+  Belinda City around 100 AM CST.
+  Lebanon around 105 AM CST.
+
+This includes the following highways...
+ Interstate 40 between mile markers 218 and 243.
+ Interstate 840 between mile markers 73 and 76.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+To repeat, a large, extremely dangerous and potentially deadly
+tornado is on the ground. To protect your life, TAKE COVER NOW! Move
+to a basement or an interior room on the lowest floor of a sturdy
+building. Avoid windows. If you are outdoors, in a mobile home, or in
+a vehicle, move to the closest substantial shelter and protect
+yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+A large and extremely dangerous tornado is on the ground. Take
+immediate tornado precautions. This is an emergency situation.
+
+&&
+
+LAT...LON 3614 8619 3614 8665 3624 8665 3630 8620
+TIME...MOT...LOC 0653Z 263DEG 40KT 3619 8659 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+HAIL...1.50IN
+
+$$
+
+Schaper
+
+
+
+492 
+WFUS54 KOHX 030635
+TOROHX
+TNC037-165-189-030700-
+/O.NEW.KOHX.TO.W.0006.200303T0635Z-200303T0700Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+1235 AM CST Tue Mar 3 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  Central Davidson County in Middle Tennessee...
+  South central Sumner County in Middle Tennessee...
+  West central Wilson County in Middle Tennessee...
+
+* Until 100 AM CST.
+    
+* At 1235 AM CST, a severe thunderstorm capable of producing a
+  tornado was located near Nashville, moving east at 45 mph.
+
+  HAZARD...Tornado and half dollar size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Nashville around 1240 AM CST.
+  Madison around 1250 AM CST.
+  Lakewood, Hermitage and Old Hickory around 1255 AM CST.
+  Mount Juliet and Rural Hill around 100 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include Berry
+Hill, Percy Priest Lake and Bells Bend.
+
+This includes the following highways...
+ Interstate 40 between mile markers 201 and 225.
+ Interstate 65 between mile markers 81 and 92.
+ Interstate 24 between mile markers 43 and 53.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3613 8694 3623 8692 3631 8652 3610 8651
+TIME...MOT...LOC 0635Z 264DEG 39KT 3619 8689 
+
+TORNADO...RADAR INDICATED
+HAIL...1.25IN
+
+$$
+
+Schaper
+
+
+
+831 
+WFUS54 KOHX 030540
+TOROHX
+TNC043-083-085-030615-
+/O.NEW.KOHX.TO.W.0005.200303T0540Z-200303T0615Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+1140 PM CST Mon Mar 2 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  Dickson County in Middle Tennessee...
+  Southeastern Houston County in Middle Tennessee...
+  Northeastern Humphreys County in Middle Tennessee...
+
+* Until 1215 AM CST.
+    
+* At 1140 PM CST, a severe thunderstorm capable of producing a
+  tornado was located near McEwen, or 11 miles northeast of Waverly,
+  moving east at 45 mph.
+
+  HAZARD...Tornado and ping pong ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Dickson around 1155 PM CST.
+  White Bluff around 1205 AM CST.
+
+Other locations impacted by this tornadic thunderstorm include
+Charlotte and Vanleer.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3623 8768 3631 8718 3631 8716 3629 8714
+      3629 8717 3627 8715 3625 8719 3623 8717
+      3621 8719 3619 8715 3617 8716 3617 8717
+      3607 8717 3603 8719 3609 8768
+TIME...MOT...LOC 0540Z 263DEG 41KT 3616 8760 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+Schaper
+
+
+
+396 
+WFUS54 KOHX 030513
+TOROHX
+TNC083-085-030545-
+/O.NEW.KOHX.TO.W.0004.200303T0513Z-200303T0545Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Nashville TN
+1113 PM CST Mon Mar 2 2020
+
+The National Weather Service in Nashville has issued a
+
+* Tornado Warning for...
+  Southern Houston County in Middle Tennessee...
+  Northern Humphreys County in Middle Tennessee...
+
+* Until 1145 PM CST.
+    
+* At 1112 PM CST, a severe thunderstorm capable of producing a
+  tornado was located 8 miles north of New Johnsonville, or 8 miles
+  northeast of Camden, moving east at 50 mph.
+
+  HAZARD...Tornado and ping pong ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* This dangerous storm will be near...
+  Waverly around 1125 PM CST.
+  McEwen around 1135 PM CST.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a basement or an interior room on the lowest
+floor of a sturdy building. Avoid windows. If you are outdoors, in a
+mobile home, or in a vehicle, move to the closest substantial shelter
+and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3613 8792 3617 8792 3622 8795 3625 8795
+      3631 8754 3622 8754 3618 8757 3610 8754
+      3604 8755 3604 8799
+TIME...MOT...LOC 0512Z 262DEG 42KT 3614 8798 
+
+TORNADO...RADAR INDICATED
+HAIL...1.50IN
+
+$$
+
+Schaper
+
+

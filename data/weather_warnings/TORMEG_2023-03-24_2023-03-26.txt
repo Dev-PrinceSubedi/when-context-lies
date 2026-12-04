@@ -1,0 +1,531 @@
+
+816 
+WFUS54 KMEG 250412
+TORMEG
+MSC057-250430-
+/O.NEW.KMEG.TO.W.0032.230325T0412Z-230325T0430Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+Issued by National Weather Service Memphis TN
+1112 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Southeastern Itawamba County in northeastern Mississippi...
+
+* Until 1130 PM CDT.
+    
+* At 1112 PM CDT, a confirmed large and extremely dangerous tornado
+  was located near Tremont, or 11 miles southeast of Fulton, moving
+  northeast at 60 mph.
+
+  This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+  HAZARD...Damaging tornado.
+
+  SOURCE...Radar confirmed tornado.
+
+  IMPACT...You are in a life-threatening situation. Flying debris 
+           may be deadly to those caught without shelter. Mobile 
+           homes will be destroyed. Considerable damage to homes, 
+           businesses, and vehicles is likely and complete 
+           destruction is possible.
+
+* Locations impacted include...
+  New Salem, Cadamy and Turon. 
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3409 8820 3409 8835 3416 8835 3424 8819
+TIME...MOT...LOC 0412Z 231DEG 52KT 3415 8825 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+571 
+WFUS54 KMEG 250337
+TORMEG
+MSC017-057-095-250415-
+/O.NEW.KMEG.TO.W.0031.230325T0337Z-230325T0415Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+1037 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Southeastern Chickasaw County in northeastern Mississippi...
+  Southern Itawamba County in northeastern Mississippi...
+  Monroe County in northeastern Mississippi...
+
+* Until 1115 PM CDT.
+    
+* At 1037 PM CDT, a severe thunderstorm capable of producing a
+  tornado was located near Trebloc, or 9 miles south of Okolona,
+  moving east at 65 mph.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Amory, Aberdeen, Okolona, Smithville, Prairie, New Salem, New Wren,
+  Hatley, Gattman, Quincy, Turon, Egypt, Wise Gap, Wren, McCondy,
+  Buena Vista, Sipsey Fork, Becker, Splunge and Athens.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3381 8872 3381 8884 3396 8889 3423 8819
+      3381 8824 3375 8872
+TIME...MOT...LOC 0337Z 248DEG 57KT 3386 8876 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+584 
+WFUS54 KMEG 250254
+TORMEG
+MSC057-081-117-141-250345-
+/O.NEW.KMEG.TO.W.0030.230325T0254Z-230325T0345Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+954 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Northwestern Itawamba County in northeastern Mississippi...
+  Northeastern Lee County in northeastern Mississippi...
+  Southern Tishomingo County in northeastern Mississippi...
+  Southeastern Prentiss County in northeastern Mississippi...
+
+* Until 1045 PM CDT.
+    
+* At 954 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located over Baldwyn, moving east at 55 mph.
+
+  HAZARD...Tornado and golf ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Booneville, Tishomingo State Park, Belmont, Tishomingo, Sandy
+  Springs, Burton, Midway, Marietta, Golden, Paden, Thrasher, Dennis,
+  Moores Mill, Bloody Springs, Kirkville, Carter Branch, Mingo, Hobo
+  Station, Petertown and Neil.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3448 8815 3439 8857 3463 8860 3477 8811
+TIME...MOT...LOC 0254Z 254DEG 49KT 3454 8863 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+
+
+346 
+WFUS54 KMEG 250243
+TORMEG
+MSC013-017-095-250330-
+/O.NEW.KMEG.TO.W.0029.230325T0243Z-230325T0330Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+943 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Chickasaw County in northeastern Mississippi...
+  Southern Calhoun County in northeastern Mississippi...
+  West central Monroe County in northeastern Mississippi...
+
+* Until 1030 PM CDT.
+    
+* At 942 PM CDT, a confirmed large and extremely dangerous tornado
+  was located over Lodi, or 11 miles northeast of Winona, moving
+  northeast at 65 mph.
+
+  This is a PARTICULARLY DANGEROUS SITUATION. TAKE COVER NOW!
+
+  HAZARD...Damaging tornado.
+
+  SOURCE...Radar confirmed tornado.
+
+  IMPACT...You are in a life-threatening situation. Flying debris 
+           may be deadly to those caught without shelter. Mobile 
+           homes will be destroyed. Considerable damage to homes, 
+           businesses, and vehicles is likely and complete 
+           destruction is possible.
+
+* Locations impacted include...
+  Houston, Calhoun City, Vardaman, Derma, Slate Springs, Prairie,
+  Pyland, Trebloc, Houlka, New Houlka, Woodland, Sparta, Thorn, Van
+  Vleet, Parkersburg, Thelma, Tabbville, McCondy, Anchor and Atlanta.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3374 8951 3408 8897 3408 8888 3376 8862
+      3373 8872 3381 8872 3381 8893 3375 8893
+      3374 8919 3372 8919 3372 8951
+TIME...MOT...LOC 0242Z 240DEG 58KT 3356 8956 
+
+TORNADO...OBSERVED
+TORNADO DAMAGE THREAT...CONSIDERABLE
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+600 
+WFUS54 KMEG 250237
+TORMEG
+MSC057-081-117-145-250300-
+/O.NEW.KMEG.TO.W.0028.230325T0237Z-230325T0300Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+937 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Eastern Union County in northeastern Mississippi...
+  Northwestern Itawamba County in northeastern Mississippi...
+  Northern Lee County in northeastern Mississippi...
+  Southwestern Prentiss County in northeastern Mississippi...
+
+* Until 1000 PM CDT.
+    
+* At 937 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located near New Harmony, or 7 miles east of New Albany, moving
+  east at 45 mph.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  New Albany, Baldwyn, Saltillo, Guntown, Mantachie, Keownville, New
+  Harmony, Pratts Friendship, Blair, Sherman, Marietta, Blue Springs,
+  Graham, Jericho, Branyan, Ellistown, Eggville, Kirkville, Jug Fork
+  and Baker.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3430 8845 3434 8882 3436 8883 3436 8893
+      3438 8893 3438 8899 3455 8898 3458 8843
+TIME...MOT...LOC 0237Z 273DEG 40KT 3446 8889 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+856 
+WFUS54 KMEG 250150
+TORMEG
+MSC071-093-115-145-250230-
+/O.NEW.KMEG.TO.W.0027.230325T0150Z-230325T0230Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+850 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Lafayette County in northwestern Mississippi...
+  Western Union County in northeastern Mississippi...
+  Northwestern Pontotoc County in northeastern Mississippi...
+  Southeastern Marshall County in northwestern Mississippi...
+
+* Until 930 PM CDT.
+    
+* At 849 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located near Springdale, or near Water Valley, moving northeast
+  at 50 mph.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Oxford, New Albany, Holly Springs National Forest, Ecru, Cambridge,
+  Etta, Denmark, Pinedale, Thaxton, Myrtle, Shari, Hortontown, Keel,
+  Poolville, Esperanza, Cherry Creek, Old Myrtle, Pumpkin Center,
+  Delay and College Hill Station.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3438 8962 3460 8922 3460 8906 3436 8889
+      3421 8951
+TIME...MOT...LOC 0149Z 243DEG 45KT 3423 8968 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
+
+532 
+WFUS54 KMEG 250117
+TORMEG
+MSC071-107-135-161-250200-
+/O.NEW.KMEG.TO.W.0026.230325T0117Z-230325T0200Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+817 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Western Lafayette County in northwestern Mississippi...
+  Northern Yalobusha County in northwestern Mississippi...
+  Northeastern Tallahatchie County in northwestern Mississippi...
+  Southeastern Panola County in northwestern Mississippi...
+
+* Until 900 PM CDT.
+    
+* At 817 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located near Charleston, moving northeast at 55 mph.
+
+  HAZARD...Tornado and quarter size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Oxford, Batesville, Water Valley, George Payne State Park, Holly
+  Springs National Forest, Crowder, Pope, Springdale, Burgess, Enid,
+  Oakland, Courtland, Taylor, Shuford, College Hill and Eureka
+  Springs.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+Tornadoes are extremely difficult to see and confirm at night. Do not
+wait to see or hear the tornado. TAKE COVER NOW!
+
+&&
+
+LAT...LON 3417 9014 3451 8963 3424 8938 3397 8999
+TIME...MOT...LOC 0117Z 237DEG 46KT 3404 9016 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.00 IN
+
+$$
+
+
+
+416 
+WFUS54 KMEG 250045
+TORMEG
+MSC119-135-250130-
+/O.NEW.KMEG.TO.W.0025.230325T0045Z-230325T0130Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+745 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Tallahatchie County in northwestern Mississippi...
+  Southeastern Quitman County in northwestern Mississippi...
+
+* Until 830 PM CDT.
+    
+* At 744 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located near Ruleville, moving northeast at 60 mph.
+
+  HAZARD...Tornado and golf ball size hail.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Charleston, Webb, Sumner, Paynes, Glendora, Distall, Swan Lake,
+  Mikoma, Tippo, Stover, Leverett, Waverly, Whitehead, Brazil, Albin
+  and Effie.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3381 9018 3381 9045 3398 9045 3416 9014
+      3416 9011 3389 8992 3389 8993 3380 9018
+TIME...MOT...LOC 0044Z 242DEG 51KT 3377 9059 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...1.75 IN
+
+$$
+
+
+
+357 
+WFUS54 KMEG 250016
+TORMEG
+ARC093-TNC097-250100-
+/O.NEW.KMEG.TO.W.0024.230325T0016Z-230325T0100Z/
+
+BULLETIN - EAS ACTIVATION REQUESTED
+Tornado Warning
+National Weather Service Memphis TN
+716 PM CDT Fri Mar 24 2023
+
+The National Weather Service in Memphis has issued a
+
+* Tornado Warning for...
+  Central Mississippi County in eastern Arkansas...
+  Central Lauderdale County in west Tennessee...
+
+* Until 800 PM CDT.
+    
+* At 716 PM CDT, a severe thunderstorm capable of producing a tornado
+  was located over Osceola, moving northeast at 45 mph.
+
+  HAZARD...Tornado.
+
+  SOURCE...Radar indicated rotation.
+
+  IMPACT...Flying debris will be dangerous to those caught without 
+           shelter. Mobile homes will be damaged or destroyed. 
+           Damage to roofs, windows, and vehicles will occur.  Tree 
+           damage is likely.
+
+* Locations impacted include...
+  Blytheville, Ripley, Osceola, Luxora, Keiser, Fort Pillow State
+  Park, Burdette, Fulton, Ashport, Ft Pillow, Victoria, Barr,
+  Eastview, Barfield, Driver, O'Donnell Bend, Grider, Tomato,
+  Tuckertown and Rosa.
+
+PRECAUTIONARY/PREPAREDNESS ACTIONS...
+
+TAKE COVER NOW! Move to a storm shelter or an interior room on the
+lowest floor of a sturdy building. Avoid windows. If you are
+outdoors, in a mobile home, or in a vehicle, move to the closest
+substantial shelter and protect yourself from flying debris.
+
+&&
+
+LAT...LON 3599 8972 3597 8972 3592 8965 3590 8965
+      3591 8964 3592 8964 3592 8963 3577 8947
+      3556 9001 3571 9014 3600 8975 3600 8973
+TIME...MOT...LOC 0016Z 234DEG 40KT 3567 9002 
+
+TORNADO...RADAR INDICATED
+MAX HAIL SIZE...<.75 IN
+
+$$
+
+
